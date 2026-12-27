@@ -1,0 +1,33 @@
+MISSION 1 - BREAKOUT / REVIEW CHECKLIST
+
+VISUAL TARGET
+Cream/terracotta coastal architecture, turquoise details, coral awnings,
+green landscaping and warm daylight. Teal protagonist, coral enemies.
+No real-country branding, Dhaka/Bangladesh wording or Bengali text.
+These are generated design concepts. The Unity scene and APK have not
+been changed by this preview task.
+
+GAMEPLAY SCREEN
+Corner-only health/ammo, compact mission tag, map/pause icons.
+Joystick left, attack/dodge/reload right. No tutorial paragraph overlays.
+Enemy health bars only during combat. Strong readable character silhouettes.
+The preview shows a mid-mission armed moment; the mission still starts unarmed.
+Boss bar and contextual interactions appear only when needed.
+
+MAP SCREEN
+Illustrated district with route alternatives, player marker, checkpoint,
+Captain courtyard, exit and separate locked future mission nodes.
+The drawing is an art-direction reference, not a final collision/navigation map.
+
+IMPLEMENTATION HANDOFF
+Use the visual palette and compact HUD proportions as targets.
+Build reusable modular scenery and rigged characters for the existing Unity
+camera; do not treat a painted image as a functioning 3D game environment.
+Keep both routes traversable and leave clear firing/escape lanes.
+Implement the illustration map with real current progress and unlocked missions.
+Replace visible local branding across menus, signs and mission descriptions.
+Original/licensed human callouts and animation are later implementation work.
+Validate actual thumb reach, readable enemies, collisions and phone frame time.
+
+The user requested this visual review before the implementation stage.
+Review the character style, environment, HUD size and illustrated map together.

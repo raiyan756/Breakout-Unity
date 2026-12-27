@@ -1,0 +1,35 @@
+TOUR 3-3 graphics=Direct3D11 dt=0.03333334
+FIXTURE separate mission setup 3
+STEP 3.0 t=0.0 PIER wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Secure the launch
+PROBE 3.0 t=1.0 PIER wp=0 hero=(0.0, 1.0, 8.9) hp=100 obj=Secure the launch ctx= note=MISSION 3  /  RIVER OF FURY hpAmmo=8/72
+PHOTO 03-000-play.png 3.0 t=1.0 PIER wp=0 hero=(0.0, 1.0, 8.9) hp=100 obj=Secure the launch
+PROBE 3.0 t=8.0 PIER wp=0 hero=(0.9, 1.0, 27.6) hp=91 obj=Secure the launch ctx= note=MISSION 3  /  RIVER OF FURY hpAmmo=2/60
+PHOTO 03-001-play.png 3.0 t=8.0 PIER wp=0 hero=(0.9, 1.0, 27.6) hp=91 obj=Secure the launch
+STEP 3.1 t=11.8 BUOY RUN wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Pass the shoals
+PHOTO 03-002-step.png 3.1 t=11.8 BUOY RUN wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Pass the shoals
+PROBE 3.1 t=15.0 BUOY RUN wp=0 hero=(-1.9, 1.0, 31.2) hp=100 obj=Pass the shoals ctx= note=Checkpoint   /   BUOY RUN hpAmmo=12/72
+PHOTO 03-003-play.png 3.1 t=15.0 BUOY RUN wp=0 hero=(-1.9, 1.0, 31.2) hp=100 obj=Pass the shoals
+PROBE 3.1 t=22.0 BUOY RUN wp=0 hero=(-4.5, 1.0, 98.9) hp=89 obj=Pass the shoals ctx= note=Move out of the amber lane hpAmmo=12/72
+PHOTO 03-004-play.png 3.1 t=22.0 BUOY RUN wp=0 hero=(-4.5, 1.0, 98.9) hp=89 obj=Pass the shoals
+PROBE 3.1 t=29.0 BUOY RUN wp=0 hero=(4.5, 1.0, 163.7) hp=100 obj=Pass the shoals ctx= note=Hull repaired   /   Boost ready hpAmmo=12/72
+PHOTO 03-005-play.png 3.1 t=29.0 BUOY RUN wp=0 hero=(4.5, 1.0, 163.7) hp=100 obj=Pass the shoals
+STEP 3.2 t=31.5 FREIGHTER wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Find the side channel
+PHOTO 03-006-step.png 3.2 t=31.5 FREIGHTER wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Find the side channel
+PROBE 3.2 t=36.0 FREIGHTER wp=0 hero=(-4.5, 1.0, 43.8) hp=100 obj=Find the side channel ctx= note=Checkpoint   /   FREIGHTER hpAmmo=12/72
+PHOTO 03-007-play.png 3.2 t=36.0 FREIGHTER wp=0 hero=(-4.5, 1.0, 43.8) hp=100 obj=Find the side channel
+PROBE 3.2 t=43.0 FREIGHTER wp=0 hero=(-7.7, 1.0, 111.3) hp=100 obj=Keep left of the ship ctx= note=Checkpoint   /   FREIGHTER hpAmmo=12/72
+PHOTO 03-008-play.png 3.2 t=43.0 FREIGHTER wp=0 hero=(-7.7, 1.0, 111.3) hp=100 obj=Keep left of the ship
+PROBE 3.2 t=50.0 FREIGHTER wp=0 hero=(-4.4, 1.0, 177.9) hp=100 obj=Find the side channel ctx= note=Checkpoint   /   FREIGHTER hpAmmo=12/72
+PHOTO 03-009-play.png 3.2 t=50.0 FREIGHTER wp=0 hero=(-4.4, 1.0, 177.9) hp=100 obj=Find the side channel
+STEP 3.3 t=55.2 DELTA wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Beach at the jungle
+PHOTO 03-010-step.png 3.3 t=55.2 DELTA wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Beach at the jungle
+PROBE 3.3 t=57.0 DELTA wp=0 hero=(4.5, 1.0, 18.2) hp=100 obj=Beach at the jungle ctx= note=Checkpoint   /   DELTA hpAmmo=12/72
+PHOTO 03-011-play.png 3.3 t=57.0 DELTA wp=0 hero=(4.5, 1.0, 18.2) hp=100 obj=Beach at the jungle
+PROBE 3.3 t=64.0 DELTA wp=0 hero=(-4.5, 1.0, 82.9) hp=100 obj=Beach at the jungle ctx= note=Checkpoint   /   DELTA hpAmmo=12/72
+PHOTO 03-012-play.png 3.3 t=64.0 DELTA wp=0 hero=(-4.5, 1.0, 82.9) hp=100 obj=Beach at the jungle
+PROBE 3.3 t=71.0 DELTA wp=0 hero=(-5.8, 1.0, 150.6) hp=100 obj=Hold FIRE on Barracuda ctx= note=Barracuda   /   DELTA hpAmmo=12/72
+PHOTO 03-013-play.png 3.3 t=71.0 DELTA wp=0 hero=(-5.8, 1.0, 150.6) hp=100 obj=Hold FIRE on Barracuda
+PROBE 3.3 t=78.0 DELTA wp=0 hero=(-2.4, 1.0, 163.8) hp=100 obj=Hold FIRE on Barracuda ctx= note=Barracuda   /   DELTA hpAmmo=12/72
+PHOTO 03-014-play.png 3.3 t=78.0 DELTA wp=0 hero=(-2.4, 1.0, 163.8) hp=100 obj=Hold FIRE on Barracuda
+RESULT 3 Won seconds=82.9 losses=0 refills=0 stalls=0 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.54 overlap=0/344 max=0.00 npcs=0 
+FINISH 3-3

@@ -1,0 +1,64 @@
+BREAKOUT - PLAYABLE CAMPAIGN
+10 December 2026 / version 0.10.0
+
+Fresh M1-M2 launcher: C:\A Day in Dhaka\Builds\Breakout-Fresh-M1-M2\Play Fresh M1-M2.cmd
+The fresh launcher uses a separate new save; older progress is preserved.
+Unity project: C:\A Day in Dhaka\Game
+Scene: Assets/Scenes/Adventure.unity
+Keep Breakout.exe together with its Data folder and Unity runtime files.
+APK packaging remains deferred. Existing v0.7 APKs do not include these updates.
+
+MISSION RADIO AND GUIDANCE
+A short English radio conversation introduces each fresh mission. NEXT advances, BACK repeats a line, SKIP begins play. Gameplay pauses during the briefing.
+MISSION BRIEFING in the pause menu replays the conversation.
+A short objective stays on screen. Instructions appear when the task changes; tap ? to show them again. The gold world marker and distance indicator point toward the next task.
+The map pauses gameplay, displays unlocked chapters and shows the Harbor Terminal layout for Mission 2.
+
+MISSION 1 - BREAKOUT
+Vault the alley barrier or use its gap. Defeat the guard and explicitly pick up his weapon.
+Choose the traffic crossing or open the shutter alley. Survive the ambush.
+Activate the courtyard gate terminal, clear reinforcements and wait for the gate.
+The Captain actively hunts you, fires bursts, charges and creates a warned shockwave.
+Dodge across his burst/charge direction. Leave the orange circle before the shockwave.
+Attack during EXPOSED recovery or from behind to bypass armor. Ammunition is available on both sides of the arena. Sprint through the final crossing.
+
+MISSION 2 - OPERATION LIFELINE
+1. DOCK ASSAULT: two armed patrols attack immediately. Grab the ammo beside the starting point, use container cover and push toward POWER. Gunfire/detection brings an alarm responder.
+2. POWER: at FEED, isolate the live water. Isolating the feed triggers a counterattack. At ROUTE, select BRIDGE. At BRIDGE, raise the crossing. Wait for the barrier to lower, then cross.
+3. CARGO YARD: two interceptors pressure the crossing. Time both moving forklifts and the hanging load; the conveyor pushes sideways. The west maintenance path has two timed steam jets: wait for the green lamp, then sprint through.
+4. LOCATE: scan MANIFEST beside the white office. The optional medical crate heals you and contributes to the best rating.
+5. KEYCARD: defeat the blue-uniformed access officer, then explicitly collect the dropped gold card.
+6. RESCUE: find the container code shown in your objective. Use its white front door. The pilot follows a protected route; you clear the way.
+7. WARDEN: take the CRANE REMOTE. Lure the Warden onto the striped loading zone. Drop the crane weight and dodge clear. Fire during the exposed window. Two crane strikes are required to remove both shield plates. The crane recharges between drops.
+8. ESCAPE: reach extraction within 32 seconds before lockdown. Use each side OVERRIDE control to hold its shutter open for 7 seconds, even before it closes. A shutter cannot close on an occupied doorway.
+Checkpoints save after the bridge, rescue and Warden. Retry restores the current checkpoint and its ammunition.
+Completion unlocks Mission 3 and records your best rank/time. Rank S requires the medical kit, under 90 damage and under 10 minutes. It awards the visible Rescue Ace uniform patch.
+
+ENEMY COMBAT
+Ground enemies pursue around solid cover, strafe, warn then fire bursts, and detect visible targets up to 25 metres away. Gunfire alerts nearby guards. Bullet impacts no longer hold ranged enemies in permanent stun.
+Regular Mission 1 shooters have 330-380 health; Mission 2 sentries/patrols have 330-360 and its officer has 450. The Captain has 1,350 health with armor and an enraged phase. Warden has 900 health and two environmental shield phases.
+Use cover, dodge and reload deliberately. Health/ammunition pickups remain available.
+
+MOBILE CONTROLS
+Left joystick moves; full push sprints. Ground movement follows the camera in Missions 1 and 2.
+Hold fist/crosshair to punch/fire. Arrow: dodge. Circular arrow: reload. Small fist: melee while armed.
+The contextual button shows a nearby pickup/control; with the crane remote it triggers DROP LOAD.
+Upper-right map/pause and +/- zoom. ? repeats the current instruction.
+
+PC CONTROLS
+WASD or arrows: move. Shift: sprint. Mouse: aim/fire. F: melee. E: use. R: reload. Space: dodge/vault.
+M: map. Escape: pause or close briefing. Mouse wheel / +/-: zoom.
+
+VISUALS AND LIMITS
+Stylized 3D characters, bent-arm weapon grip, detailed carbines, recoil/muzzle flashes, role-specific enemy clothing, helmet/headset details and armor.
+Solid scenery stays fully opaque. The camera changes pitch to avoid foreground obstructions. Containers have collision, including the moving load. High-speed movement uses smaller collision steps; boss collision size matches its larger body. The crane weight strikes above the Warden instead of passing through his body. Boss camera framing keeps more of the encounter visible. All campaign guidance is English; internal Dhaka filenames/save IDs remain for compatibility.
+This is a development preview. Physical Android performance and a new APK remain pending. Missions 4 and 5 remain future entries.
+
+MISSION 3 - HAVEN FLIGHT ROUTE
+Direct preview: C:\A Day in Dhaka\Builds\Breakout-M3\Play Mission 3.cmd
+Uses its own preview save. Campaign launcher in that folder continues your fresh campaign.
+Clear 18 soldiers, collect the access card, defeat the commander, open the runway and board. Takeoff is assisted.
+Steer with the joystick or WASD/arrows. Cannon: crosshair/left mouse. Missile: labelled button/R/right mouse, full lock required. Flare: labelled button/Q. Roll: arrow/Space. Boost: BOOST/Shift.
+Follow route progress to Haven. Stay below 38 m or west of blue beacons in the radar zone. Defeat the Ace to obtain landing clearance. Center the jet, descend below 25 m, release steering and use LAND when ready.
+Missiles replenish one every six seconds. Cannon must cool after overheating. Flare, roll and boost have cooldowns.
+M2 regular enemy squads now contain three times as many soldiers.

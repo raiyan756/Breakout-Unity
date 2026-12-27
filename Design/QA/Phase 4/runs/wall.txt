@@ -1,0 +1,45 @@
+TOUR 2-2 graphics=Direct3D11 dt=0.03333334
+FIXTURE separate mission setup 2
+EDGE 2.0 t=0.0 Infiltrate wp=0 hero=(0.0, 1.0, 4.0) hp=100 obj=Reach the power station phase=0 radius=0.5
+PHOTO 02-000-edge.png 2.0 t=0.0 Infiltrate wp=0 hero=(0.0, 1.0, 4.0) hp=100 obj=Reach the power station
+EDGE 2.0 t=0.4 Infiltrate wp=0 hero=(-2.7, 1.0, 4.0) hp=100 obj=Reach the power station phase=0 radius=0.5
+PHOTO 02-001-edge.png 2.0 t=0.4 Infiltrate wp=0 hero=(-2.7, 1.0, 4.0) hp=100 obj=Reach the power station
+EDGE 2.0 t=0.8 Infiltrate wp=0 hero=(-4.9, 1.0, 4.0) hp=100 obj=Reach the power station phase=0 radius=0.5
+PHOTO 02-002-edge.png 2.0 t=0.8 Infiltrate wp=0 hero=(-4.9, 1.0, 4.0) hp=100 obj=Reach the power station
+EDGE 2.0 t=0.8 Infiltrate wp=0 hero=(-5.0, 1.0, 4.0) hp=100 obj=Reach the power station phase=1 radius=0.5
+PHOTO 02-003-edge.png 2.0 t=0.8 Infiltrate wp=0 hero=(-5.0, 1.0, 4.0) hp=100 obj=Reach the power station
+EDGE 2.0 t=1.2 Infiltrate wp=0 hero=(-5.0, 1.0, 6.5) hp=91 obj=Reach the power station phase=1 radius=0.5
+PHOTO 02-004-edge.png 2.0 t=1.2 Infiltrate wp=0 hero=(-5.0, 1.0, 6.5) hp=91 obj=Reach the power station
+EDGE 2.0 t=1.6 Infiltrate wp=0 hero=(-5.0, 1.0, 7.5) hp=91 obj=Reach the power station phase=1 radius=0.5
+PHOTO 02-005-edge.png 2.0 t=1.6 Infiltrate wp=0 hero=(-5.0, 1.0, 7.5) hp=91 obj=Reach the power station
+EDGE 2.0 t=2.0 Infiltrate wp=0 hero=(-5.0, 1.0, 7.5) hp=91 obj=Reach the power station phase=1 radius=0.5
+PHOTO 02-006-edge.png 2.0 t=2.0 Infiltrate wp=0 hero=(-5.0, 1.0, 7.5) hp=91 obj=Reach the power station
+EDGE 2.0 t=2.0 Infiltrate wp=0 hero=(-5.0, 1.0, 7.5) hp=91 obj=Reach the power station phase=2 radius=0.5
+PHOTO 02-007-edge.png 2.0 t=2.0 Infiltrate wp=0 hero=(-5.0, 1.0, 7.5) hp=91 obj=Reach the power station
+EDGE 2.0 t=2.4 Infiltrate wp=0 hero=(-2.9, 1.0, 7.5) hp=91 obj=Reach the power station phase=2 radius=0.5
+PHOTO 02-008-edge.png 2.0 t=2.4 Infiltrate wp=0 hero=(-2.9, 1.0, 7.5) hp=91 obj=Reach the power station
+EDGE 2.0 t=2.8 Infiltrate wp=0 hero=(-0.6, 1.0, 8.6) hp=91 obj=Reach the power station phase=2 radius=0.5
+PHOTO 02-009-edge.png 2.0 t=2.8 Infiltrate wp=0 hero=(-0.6, 1.0, 8.6) hp=91 obj=Reach the power station
+EDGE 2.0 t=3.0 Infiltrate wp=0 hero=(-0.2, 1.0, 8.5) hp=82 obj=Reach the power station phase=3 radius=0.5
+PHOTO 02-010-edge.png 2.0 t=3.0 Infiltrate wp=0 hero=(-0.2, 1.0, 8.5) hp=82 obj=Reach the power station
+EDGE 2.0 t=3.2 Infiltrate wp=0 hero=(-0.6, 1.0, 9.4) hp=73 obj=Reach the power station phase=3 radius=0.5
+PHOTO 02-011-edge.png 2.0 t=3.2 Infiltrate wp=0 hero=(-0.6, 1.0, 9.4) hp=73 obj=Reach the power station
+EDGE 2.0 t=3.6 Infiltrate wp=0 hero=(-1.0, 1.0, 12.1) hp=73 obj=Reach the power station phase=3 radius=0.5
+PHOTO 02-012-edge.png 2.0 t=3.6 Infiltrate wp=0 hero=(-1.0, 1.0, 12.1) hp=73 obj=Reach the power station
+EDGE 2.0 t=4.0 Infiltrate wp=0 hero=(-1.4, 1.0, 14.7) hp=73 obj=Reach the power station phase=3 radius=0.5
+PHOTO 02-013-edge.png 2.0 t=4.0 Infiltrate wp=0 hero=(-1.4, 1.0, 14.7) hp=73 obj=Reach the power station
+EDGE 2.0 t=4.4 Infiltrate wp=0 hero=(-1.8, 1.0, 17.3) hp=73 obj=Reach the power station phase=3 radius=0.5
+PHOTO 02-014-edge.png 2.0 t=4.4 Infiltrate wp=0 hero=(-1.8, 1.0, 17.3) hp=73 obj=Reach the power station
+EDGE 2.0 t=4.5 Infiltrate wp=0 hero=(-1.8, 1.0, 17.4) hp=73 obj=Reach the power station phase=4 radius=0.5
+PHOTO 02-015-edge.png 2.0 t=4.5 Infiltrate wp=0 hero=(-1.8, 1.0, 17.4) hp=73 obj=Reach the power station
+PHOTO 02-016-angle.png 2.0 t=4.6 Infiltrate wp=0 hero=(-2.3, 1.0, 17.5) hp=73 obj=Reach the power station
+PAN 2.0 t=4.6 Infiltrate wp=0 hero=(-2.3, 1.0, 17.5) hp=73 obj=Reach the power station angle=5.24 old=(44.00, 10.00, 0.00) new=(49.24, 10.00, 0.00)
+EDGE 2.0 t=4.8 Infiltrate wp=0 hero=(-3.9, 1.0, 17.5) hp=73 obj=Reach the power station phase=4 radius=0.5
+PHOTO 02-017-edge.png 2.0 t=4.8 Infiltrate wp=0 hero=(-3.9, 1.0, 17.5) hp=73 obj=Reach the power station
+EDGE 2.0 t=5.2 Infiltrate wp=0 hero=(-5.0, 1.0, 17.5) hp=73 obj=Reach the power station phase=5 radius=0.5
+PHOTO 02-018-edge.png 2.0 t=5.2 Infiltrate wp=0 hero=(-5.0, 1.0, 17.5) hp=73 obj=Reach the power station
+EDGE 2.0 t=5.2 Infiltrate wp=0 hero=(-5.0, 1.0, 17.2) hp=73 obj=Reach the power station phase=5 radius=0.5
+PHOTO 02-019-edge.png 2.0 t=5.2 Infiltrate wp=0 hero=(-5.0, 1.0, 17.2) hp=73 obj=Reach the power station
+EDGE 2.0 t=5.6 Infiltrate wp=0 hero=(-5.0, 1.0, 16.5) hp=73 obj=Reach the power station phase=5 radius=0.5
+PHOTO 02-020-edge.png 2.0 t=5.6 Infiltrate wp=0 hero=(-5.0, 1.0, 16.5) hp=73 obj=Reach the power station
+EDGE END 2.0 t=6.0 Infiltrate wp=0 hero=(-5.0, 1.0, 16.5) hp=73 obj=Reach the power station peakZ=7.465012 samples=180 overlap=0 enemy=0 maxAngle=5.236315

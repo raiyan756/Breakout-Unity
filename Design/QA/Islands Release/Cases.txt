@@ -1,0 +1,96 @@
+MOBILE_CONTROL_CHECK case setup 11
+MOBILE_CONTROL_CHECK M11 prevent skipping 32
+MOBILE_CONTROL_CHECK no crossing before task 32
+MOBILE_CONTROL_CHECK recover missing objective 32
+MOBILE_CONTROL_CHECK reachable objective 32
+MOBILE_CONTROL_CHECK crossing available 32
+MOBILE_CONTROL_CHECK crossing started 32
+MOBILE_CONTROL_CHECK truck silhouettes
+ISLANDS CASES 11 OK
+MOBILE_CONTROL_CHECK case setup 12
+MOBILE_CONTROL_CHECK cabin blocks diagonal approach -1
+MOBILE_CONTROL_CHECK cabin blocks front -1
+MOBILE_CONTROL_CHECK heater reachable -1
+MOBILE_CONTROL_CHECK cabin blocks diagonal approach 1
+MOBILE_CONTROL_CHECK cabin blocks front 1
+MOBILE_CONTROL_CHECK heater reachable 1
+MOBILE_CONTROL_CHECK cabin blocks diagonal approach -1
+MOBILE_CONTROL_CHECK cabin blocks front -1
+MOBILE_CONTROL_CHECK heater reachable -1
+MOBILE_CONTROL_CHECK cabin blocks diagonal approach 1
+MOBILE_CONTROL_CHECK cabin blocks front 1
+MOBILE_CONTROL_CHECK heater reachable 1
+ISLANDS CASES 12 OK
+MOBILE_CONTROL_CHECK case setup 13
+MOBILE_CONTROL_CHECK alarm precedes patrol
+MOBILE_CONTROL_CHECK response respects patrol cap
+MOBILE_CONTROL_CHECK first free slot used
+MOBILE_CONTROL_CHECK response complete
+ISLANDS CASES 13 OK
+MOBILE_CONTROL_CHECK case setup 14
+MOBILE_CONTROL_CHECK slow ramp warning
+MOBILE_CONTROL_CHECK ramp ready
+MOBILE_CONTROL_CHECK brake cancels prompt
+ISLANDS CASES 14 OK
+MOBILE_CONTROL_CHECK case setup 15
+MOBILE_CONTROL_CHECK wreck present
+MOBILE_CONTROL_CHECK hull and gradual approach 0
+MOBILE_CONTROL_CHECK recorder access 0
+MOBILE_CONTROL_CHECK wreck present
+MOBILE_CONTROL_CHECK hull and gradual approach 1
+MOBILE_CONTROL_CHECK recorder access 1
+MOBILE_CONTROL_CHECK wreck present
+MOBILE_CONTROL_CHECK hull and gradual approach 3
+MOBILE_CONTROL_CHECK recorder access 3
+MOBILE_CONTROL_CHECK independent altitude 15
+ISLANDS CASES 15 OK
+MOBILE_CONTROL_CHECK case setup 16
+MOBILE_CONTROL_CHECK hold timer 0
+MOBILE_CONTROL_CHECK crew aboard 1
+MOBILE_CONTROL_CHECK crew aboard 2
+MOBILE_CONTROL_CHECK hold timer 1
+MOBILE_CONTROL_CHECK crew aboard 1
+MOBILE_CONTROL_CHECK crew aboard 2
+ISLANDS CASES 16 OK
+MOBILE_CONTROL_CHECK case setup 17
+MOBILE_CONTROL_CHECK low approach 0
+MOBILE_CONTROL_CHECK climb and hover 0
+MOBILE_CONTROL_CHECK roof descent guard 0
+MOBILE_CONTROL_CHECK low approach 1
+MOBILE_CONTROL_CHECK climb and hover 1
+MOBILE_CONTROL_CHECK roof descent guard 1
+MOBILE_CONTROL_CHECK low approach 2
+MOBILE_CONTROL_CHECK climb and hover 2
+MOBILE_CONTROL_CHECK roof descent guard 2
+MOBILE_CONTROL_CHECK independent altitude 17
+ISLANDS CASES 17 OK
+MOBILE_CONTROL_CHECK case setup 18
+MOBILE_CONTROL_CHECK swing accepted
+MOBILE_CONTROL_CHECK boulder and vine advance mid-swing
+MOBILE_CONTROL_CHECK foreground arch fades
+MOBILE_CONTROL_CHECK clear arch restores
+ISLANDS CASES 18 OK
+MOBILE_CONTROL_CHECK case setup 19
+MOBILE_CONTROL_CHECK sinking warning precedes fall
+MOBILE_CONTROL_CHECK stone disappears at fall
+MOBILE_CONTROL_CHECK active flow damages
+MOBILE_CONTROL_CHECK both flows clear after defeat
+ISLANDS CASES 19 OK
+MOBILE_CONTROL_CHECK case setup 20
+MOBILE_CONTROL_CHECK M20 prevent skipping 39
+MOBILE_CONTROL_CHECK no crossing before task 39
+MOBILE_CONTROL_CHECK recover missing objective 39
+MOBILE_CONTROL_CHECK reachable objective 39
+MOBILE_CONTROL_CHECK crossing available 39
+MOBILE_CONTROL_CHECK crossing started 39
+MOBILE_CONTROL_CHECK M20 prevent skipping 74
+MOBILE_CONTROL_CHECK no crossing before task 74
+MOBILE_CONTROL_CHECK recover missing objective 74
+MOBILE_CONTROL_CHECK reachable objective 74
+MOBILE_CONTROL_CHECK crossing available 74
+MOBILE_CONTROL_CHECK crossing started 74
+MOBILE_CONTROL_CHECK independent altitude 20
+MOBILE_CONTROL_CHECK final chase approach
+MOBILE_CONTROL_CHECK Raven appears before pad
+ISLANDS CASES 20 OK
+ISLANDS CASES PASSED 85

@@ -1,0 +1,18 @@
+RESULT 3 Won seconds=143.3 losses=3 refills=0 stalls=0 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.37 overlap=0/2094 max=0.00 npcs=0 
+RESULT 4 Won seconds=109.3 losses=0 refills=0 stalls=1 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.38 overlap=0/3278 max=0.00 npcs=0 
+RESULT 5 Won seconds=61.7 losses=0 refills=0 stalls=0 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.45 overlap=0/1850 max=0.00 npcs=0 
+RESULT 6 Won seconds=84.6 losses=0 refills=0 stalls=2 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=1.38 overlap=0/2537 max=0.00 npcs=0 
+RESULT 7 Won seconds=96.5 losses=0 refills=0 stalls=0 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.45 overlap=0/800 max=0.00 npcs=0 
+RESULT 8 Won seconds=128.8 losses=0 refills=1 stalls=2 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.22 overlap=0/3865 max=0.00 npcs=0 
+RESULT 9 Won seconds=133.7 losses=0 refills=0 stalls=4 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.40 overlap=0/4012 max=0.00 npcs=0 
+RESULT 10 Won seconds=341.9 losses=0 refills=2 stalls=0 off=0.00 hidden=0.00 longest=0.00 angle=1.24 flips=0 jump=1.51 overlap=0/4004 max=0.00 npcs=0 travel=6820.878 shots=508 missiles=36 waves=15
+MOBILE_CONTROL_CHECK missing the bridge is fatal
+MOBILE_CONTROL_CHECK missing a jump is fatal
+MOBILE_CONTROL_CHECK train edge fall
+MOBILE_CONTROL_CHECK shield breaker 0
+MOBILE_CONTROL_CHECK shield breaker 1
+MOBILE_CONTROL_CHECK shield breaker 2
+TEN_PASSED checks=355
+MOBILE_CONTROL_CHECK short FIRE tap while sprinting
+MOBILE_CONTROL_CHECK second sprint tap during cooldown fires once, shots=2
+MOBILE_CONTROL_PASSED checks=44

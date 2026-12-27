@@ -1,0 +1,9 @@
+# Preserve the original bytes of Unity assets and project settings across platforms.
+* -text
+*.png binary
+*.jpg binary
+*.fbx binary
+*.ogg binary
+*.bytes binary
+*.ttf binary
+*.wav binary

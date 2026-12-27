@@ -1,0 +1,65 @@
+TOUR 1-1 graphics=Direct3D11 dt=0.03333334
+STEP 1.0 t=0.0 Escape wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Leave the alley
+PROBE 1.0 t=1.0 Escape wp=0 hero=(0.0, 2.1, 10.4) hp=100 obj=Leave the alley ctx= note=MISSION 1  /  BREAKOUT hpAmmo=0/0
+PHOTO 01-000-play.png 1.0 t=1.0 Escape wp=0 hero=(0.0, 2.1, 10.4) hp=100 obj=Leave the alley
+STEP 1.0 t=1.6 Guard wp=0 hero=(0.0, 1.0, 14.2) hp=100 obj=Disarm the guard
+PHOTO 01-001-step.png 1.0 t=1.6 Guard wp=0 hero=(0.0, 1.0, 14.2) hp=100 obj=Disarm the guard
+STOP 1.0 t=2.9 Guard wp=0 hero=(0.0, 1.0, 16.3) hp=89 obj=Disarm the guard stick=(0.00, 1.00) prompt= notice=Disarm the guard
+PHOTO 01-002-blocked.png 1.0 t=2.9 Guard wp=0 hero=(0.0, 1.0, 16.3) hp=89 obj=Disarm the guard
+STEP 1.0 t=4.8 Weapon wp=0 hero=(0.0, 1.0, 16.3) hp=78 obj=Collect the weapon
+PHOTO 01-003-step.png 1.0 t=4.8 Weapon wp=0 hero=(0.0, 1.0, 16.3) hp=78 obj=Collect the weapon
+STEP 1.1 t=4.8 Route wp=2 hero=(0.0, 1.0, 16.6) hp=100 obj=Choose your route
+PHOTO 01-004-step.png 1.1 t=4.8 Route wp=2 hero=(0.0, 1.0, 16.6) hp=100 obj=Choose your route
+PHOTO 01-005-angle.png 1.1 t=5.9 Route wp=2 hero=(-5.6, 1.0, 20.5) hp=100 obj=Choose your route
+PAN 1.1 t=5.9 Route wp=2 hero=(-5.6, 1.0, 20.5) hp=100 obj=Choose your route angle=4.45 old=(45.82, 14.00, 0.00) new=(50.27, 14.00, 0.00)
+PHOTO 01-006-angle.png 1.1 t=6.0 Route wp=2 hero=(-5.9, 1.0, 20.7) hp=100 obj=Choose your route
+PAN 1.1 t=6.0 Route wp=2 hero=(-5.9, 1.0, 20.7) hp=100 obj=Choose your route angle=5.37 old=(50.27, 14.00, 0.00) new=(55.65, 14.00, 0.00)
+PHOTO 01-007-angle.png 1.1 t=6.0 Route wp=2 hero=(-6.1, 1.0, 20.9) hp=100 obj=Choose your route
+PAN 1.1 t=6.0 Route wp=2 hero=(-6.1, 1.0, 20.9) hp=100 obj=Choose your route angle=6.82 old=(55.65, 14.00, 0.00) new=(62.47, 14.00, 0.00)
+STEP 1.1 t=7.2 Route wp=3 hero=(-11.8, 1.0, 24.9) hp=100 obj=Choose your route
+PHOTO 01-008-step.png 1.1 t=7.2 Route wp=3 hero=(-11.8, 1.0, 24.9) hp=100 obj=Choose your route
+PROBE 1.1 t=8.0 Route wp=3 hero=(-12.6, 1.0, 30.2) hp=100 obj=Choose your route ctx= note=Alley unlocked hpAmmo=12/24
+PHOTO 01-009-play.png 1.1 t=8.0 Route wp=3 hero=(-12.6, 1.0, 30.2) hp=100 obj=Choose your route
+PHOTO 01-010-motion.png 1.1 t=9.2 Route wp=3 hero=(-12.3, 1.0, 38.1) hp=100 obj=Choose your route
+PHOTO 01-011-motion.png 1.1 t=9.4 Route wp=3 hero=(-12.2, 1.0, 39.2) hp=100 obj=Choose your route
+PHOTO 01-012-motion.png 1.1 t=9.6 Route wp=3 hero=(-12.2, 1.0, 40.3) hp=100 obj=Choose your route
+PHOTO 01-013-motion.png 1.1 t=9.7 Route wp=3 hero=(-12.2, 1.0, 41.5) hp=100 obj=Choose your route
+STEP 1.1 t=10.9 Ambush wp=3 hero=(-11.9, 1.0, 49.1) hp=100 obj=Survive the ambush
+PHOTO 01-014-step.png 1.1 t=10.9 Ambush wp=3 hero=(-11.9, 1.0, 49.1) hp=100 obj=Survive the ambush
+PROBE 1.1 t=15.0 Ambush wp=3 hero=(-10.4, 1.0, 53.1) hp=82 obj=Survive the ambush ctx= note=Ambush! hpAmmo=11/12
+PHOTO 01-015-play.png 1.1 t=15.0 Ambush wp=3 hero=(-10.4, 1.0, 53.1) hp=82 obj=Survive the ambush
+STEP 1.1 t=17.1 Terminal wp=3 hero=(-10.4, 1.0, 53.1) hp=73 obj=Activate the gate
+PHOTO 01-016-step.png 1.1 t=17.1 Terminal wp=3 hero=(-10.4, 1.0, 53.1) hp=73 obj=Activate the gate
+STEP 1.1 t=20.4 Defense wp=3 hero=(4.7, 1.0, 67.8) hp=73 obj=Hold the courtyard
+PHOTO 01-017-step.png 1.1 t=20.4 Defense wp=3 hero=(4.7, 1.0, 67.8) hp=73 obj=Hold the courtyard
+PROBE 1.1 t=22.0 Defense wp=3 hero=(-2.2, 1.0, 70.0) hp=68 obj=Hold the courtyard ctx= note=Hold the courtyard hpAmmo=4/0
+PHOTO 01-018-play.png 1.1 t=22.0 Defense wp=3 hero=(-2.2, 1.0, 70.0) hp=68 obj=Hold the courtyard
+PROBE 1.1 t=29.0 Defense wp=3 hero=(3.2, 1.0, 69.6) hp=52 obj=Hold the courtyard ctx= note=Ammo replenished hpAmmo=2/36
+PHOTO 01-019-play.png 1.1 t=29.0 Defense wp=3 hero=(3.2, 1.0, 69.6) hp=52 obj=Hold the courtyard
+STEP 1.1 t=34.5 Opening wp=3 hero=(3.1, 1.0, 70.0) hp=43 obj=Gate opening
+PHOTO 01-020-step.png 1.1 t=34.5 Opening wp=3 hero=(3.1, 1.0, 70.0) hp=43 obj=Gate opening
+PROBE 1.1 t=36.0 Opening wp=3 hero=(0.0, 1.0, 74.0) hp=45 obj=Gate opening ctx= note=Gate opening hpAmmo=9/26
+PHOTO 01-021-play.png 1.1 t=36.0 Opening wp=3 hero=(0.0, 1.0, 74.0) hp=45 obj=Gate opening
+STEP 1.2 t=36.4 Captain wp=0 hero=(0.0, 1.0, 74.0) hp=100 obj=Defeat the Captain
+PHOTO 01-022-step.png 1.2 t=36.4 Captain wp=0 hero=(0.0, 1.0, 74.0) hp=100 obj=Defeat the Captain
+PHOTO 01-023-motion.png 1.2 t=36.8 Captain wp=0 hero=(0.0, 1.0, 76.1) hp=100 obj=Defeat the Captain
+PHOTO 01-024-motion.png 1.2 t=36.9 Captain wp=0 hero=(0.0, 1.0, 77.2) hp=100 obj=Defeat the Captain
+PHOTO 01-025-angle.png 1.2 t=37.0 Captain wp=0 hero=(0.0, 1.0, 77.6) hp=100 obj=Defeat the Captain
+PAN 1.2 t=37.0 Captain wp=0 hero=(0.0, 1.0, 77.6) hp=100 obj=Defeat the Captain angle=8.81 old=(39.00, 14.00, 0.00) new=(47.81, 14.00, 0.00)
+SHIFT 1.2 t=37.0 Captain wp=0 hero=(0.0, 1.0, 77.6) hp=100 obj=Defeat the Captain dist=2.967556
+PHOTO 01-026-angle.png 1.2 t=37.0 Captain wp=0 hero=(0.0, 1.0, 77.9) hp=100 obj=Defeat the Captain
+PAN 1.2 t=37.0 Captain wp=0 hero=(0.0, 1.0, 77.9) hp=100 obj=Defeat the Captain angle=8.91 old=(47.81, 14.00, 0.00) new=(56.72, 14.00, 0.00)
+SHIFT 1.2 t=37.0 Captain wp=0 hero=(0.0, 1.0, 77.9) hp=100 obj=Defeat the Captain dist=3.106931
+PHOTO 01-027-motion.png 1.2 t=37.1 Captain wp=0 hero=(0.0, 1.0, 78.4) hp=100 obj=Defeat the Captain
+PHOTO 01-028-motion.png 1.2 t=37.3 Captain wp=0 hero=(0.0, 1.0, 79.4) hp=100 obj=Defeat the Captain
+PROBE 1.2 t=43.0 Captain wp=0 hero=(0.3, 1.0, 101.8) hp=86 obj=Defeat the Captain ctx= note=Checkpoint saved hpAmmo=8/14
+PHOTO 01-029-play.png 1.2 t=43.0 Captain wp=0 hero=(0.3, 1.0, 101.8) hp=86 obj=Defeat the Captain
+PROBE 1.2 t=50.0 Captain wp=0 hero=(4.6, 1.0, 99.8) hp=72 obj=Defeat the Captain ctx= note=Checkpoint saved hpAmmo=0/2
+PHOTO 01-030-play.png 1.2 t=50.0 Captain wp=0 hero=(4.6, 1.0, 99.8) hp=72 obj=Defeat the Captain
+STEP 1.2 t=56.3 Exit wp=0 hero=(5.3, 1.0, 99.2) hp=61 obj=Reach the escape point
+PHOTO 01-031-step.png 1.2 t=56.3 Exit wp=0 hero=(5.3, 1.0, 99.2) hp=61 obj=Reach the escape point
+PROBE 1.2 t=57.0 Exit wp=0 hero=(5.2, 1.0, 102.7) hp=64 obj=Reach the escape point ctx= note=Captain defeated. Get out! hpAmmo=2/37
+PHOTO 01-032-play.png 1.2 t=57.0 Exit wp=0 hero=(5.2, 1.0, 102.7) hp=64 obj=Reach the escape point
+SHIFT 1.2 t=61.4 Exit wp=0 hero=(1.8, 1.0, 121.4) hp=80 obj=Reach the escape point dist=2.966496
+RESULT 1 Won seconds=64.0 losses=0 refills=2 stalls=1 off=0.00 hidden=0.21 longest=0.14 angle=8.91 flips=13 jump=3.11 overlap=0/1890 max=0.00 npcs=0 
+FINISH 1-1

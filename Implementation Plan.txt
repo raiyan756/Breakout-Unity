@@ -1,0 +1,265 @@
+A DAY IN DHAKA
+Initial Implementation Plan
+Prepared 30 November 2026
+Status — Windows prototype v0.2.0 implemented. See Implementation Status.txt for current verification and remaining work.
+
+1. PRODUCT GOAL
+
+Build a small, complete, replayable Dhaka survival journey using Unity and C#.
+The first release targets Android and Windows PC. iOS is a later milestone.
+Prioritize meaningful choices, resource management and the feeling of Dhaka.
+Use simple stylized 3D blocks, basic characters, readable Bangla signs and light ambient sound.
+
+A successful prototype lets a player arrive, choose transport, handle trouble,
+earn emergency money and reach an office with documents before the deadline.
+Target one playthrough of approximately 15–20 minutes.
+
+2. WORKING DESIGN DECISIONS
+
+Engine — Installed Unity 6000.6.11f1, with its exact version pinned in the project.
+Language — C#.
+View — Fixed angled top-down 3D camera.
+Rendering — Universal Render Pipeline with a lightweight mobile configuration.
+Orientation — Landscape on mobile.
+Gameplay — Single-player, offline.
+Controls — Keyboard/mouse on PC and virtual joystick/buttons on Android.
+Language — Bangla dialogue and readable interface, with text stored separately from gameplay logic.
+Initial performance target — Stable 30 FPS on an agreed physical Android test device.
+These are initial implementation choices and can be adjusted after the first device test.
+
+3. FIRST PLAYABLE JOURNEY
+
+Start at a fictionalized Gabtoli bus terminal.
+Travel through a market and alley area to a nearby office district.
+The map compresses distances for gameplay and does not reproduce real roads exactly.
+
+Initial tuning values
+- Start at 10 AM in game time.
+- Office deadline at 5 PM in game time.
+- Starting cash of 500 taka.
+- Phone battery of 40 percent.
+- Stamina of 100.
+- Backpack with documents, charger and one water bottle.
+
+Tune time scale, fares and resource consumption together after a complete run.
+Dialogue and choice screens pause the journey clock.
+Travel explicitly advances the clock by its quoted duration.
+Pausing or putting the app in the background pauses the journey.
+
+4. MVP FEATURE SCOPE
+
+World
+- One compact scene containing three connected areas.
+- Bus terminal, market/alley and office.
+- Main road, one shortcut, transport stops, tea stall and charging point.
+- Simple collisions and destination markers.
+
+Player
+- Walking, running and a follow camera.
+- One contextual interact button.
+- Stamina drains during exertion and recovers through rest or purchases.
+- At zero stamina the player can still move slowly and recover.
+
+Resources
+- Cash, journey time, stamina and phone battery.
+- Small fixed-slot inventory.
+- Phone map and destination information.
+- Battery consumption linked to phone use.
+- NPC directions and physical signs remain useful at zero battery.
+- Avoid extra health, hunger and stress meters in this first version.
+
+Transport
+- Walking with direct player control.
+- Rickshaw with a short fare negotiation.
+- Bus with route information and a choice of destination.
+- Paid journeys use a short transition, then move the player to a stop.
+- Display expected cost and time before confirming.
+- Apply payment and arrival once, including across save/reload.
+- A traffic event can change the quoted journey time with a visible explanation.
+
+Interactions and earning
+- Tea stall with rest/food purchase.
+- Phone charging point.
+- One repeatable delivery job with a single active parcel at a time.
+- A limited set of NPCs providing directions, transport or services.
+- Delivery rewards only apply once per completed job.
+- Emergency work remains reachable on foot.
+
+Six encounter definitions
+- Traffic delay with wait or walk choices.
+- Wrong bus, with route-checking opportunities before boarding.
+- Rickshaw negotiation.
+- Crowded-area bag risk with warning cues.
+- Low phone battery with charging or asking directions.
+- Helpful stranger offering useful information or a shortcut.
+
+Encounter rules
+- Use location, resources and mission state as conditions.
+- Use weighted selection, cooldowns and per-run limits.
+- Allow approximately three to four events per run.
+- Mix useful encounters with problems.
+- Never remove critical documents without an avoidable warning or recovery path.
+- Persist event history to prevent reloads rerolling resolved choices.
+
+Objective and endings
+- Bring documents to the office.
+- On-time completion with documents.
+- Late arrival with documents.
+- Incomplete delivery if documents remain missing when the day ends.
+- Recoverable lost documents get a simple recovery objective.
+- An explicit end-of-day cutoff resolves unfinished runs.
+- End report includes time, remaining cash, jobs, transport choices and encounters.
+
+Saving
+- One local save slot.
+- Save at safe locations and after completed transactions or encounters.
+- Pause/save handling for Android app suspension.
+- Atomic file replacement and a previous-save backup.
+- Save schema version, resource values, position, inventory, mission state and event history.
+- Loading a damaged save offers a clear restart path.
+- Restart creates a new run and resets all run-specific state.
+
+5. IMPLEMENTATION ORDER AND COMPLETION CHECKS
+
+M0 — Project and build foundation
+[ ] Create the Unity project under C:\A Day in Dhaka\Game.
+[ ] Set up Git with Unity ignore rules and commit project settings/package versions.
+[ ] Add Android Build Support, SDK & NDK Tools and OpenJDK through Unity Hub.
+[ ] Add the Visual Studio Unity workload identified as missing in the earlier PC check.
+[ ] Configure Android and Windows build profiles.
+[ ] Add input actions for movement, run, interact, phone and pause.
+[ ] Create a simple test scene and a readable mobile-safe HUD.
+[ ] Check Bangla font coverage and joined-letter rendering on an actual Android device.
+[ ] Produce and launch a Windows test build and an Android APK.
+Completion gate — The same test scene launches and accepts input on PC and a physical Android phone.
+An Android phone or suitable connected test device is required to confirm device behavior.
+
+M1 — Complete walking journey
+[ ] Block out the three areas, main path and shortcut.
+[ ] Implement player movement, collisions and fixed camera.
+[ ] Add mission start, destination trigger and journey clock.
+[ ] Add temporary success and timeout screens.
+[ ] Add restart and pause.
+Completion gate — A player can start, walk to the office, finish and restart on both control schemes.
+
+M2 — Resource and transport decisions
+[ ] Add cash and stamina values with a clear HUD.
+[ ] Add tea stall purchasing and resting.
+[ ] Add bus stops and route choices.
+[ ] Add rickshaw negotiation.
+[ ] Add travel transition, time costs and one-time transactions.
+Completion gate — Walking, bus and rickshaw each produce understandable differences in money and arrival time.
+Insufficient money is handled clearly without breaking the journey.
+
+M3 — Phone, inventory and earning
+[ ] Add the phone map, destination details and battery behavior.
+[ ] Add charging and NPC directions.
+[ ] Add the small backpack interface and documents.
+[ ] Add delivery acceptance, pickup, handoff and payment.
+Completion gate — A player with zero cash or zero phone battery can recover and keep progressing.
+Full inventory and repeated interaction cannot duplicate items or rewards.
+
+M4 — Encounters and replayability
+[ ] Add reusable event definitions with conditions, choices and outcomes.
+[ ] Implement the six scoped encounters.
+[ ] Add warning cues, cooldowns and event history.
+[ ] Add document recovery.
+[ ] Add the three outcomes and end-of-day report.
+Completion gate — Several runs produce different situations while player decisions visibly affect the result.
+
+M5 — Saving and mobile reliability
+[ ] Add versioned save/load and backup recovery.
+[ ] Resume safely after transport, job completion or encounter resolution.
+[ ] Handle app pause/resume, touch cancellation and safe screen areas.
+[ ] Verify loading cannot repeat rewards, charges or completed events.
+Completion gate — A saved run can be resumed with consistent resources and mission progress.
+
+M6 — Balance and prototype delivery
+[ ] Tune time scale, fares, battery, stamina, job reward and encounter weights.
+[ ] Test walking-only and mixed-transport approaches.
+[ ] Test zero cash, zero battery, exhausted stamina, missing documents and timeout.
+[ ] Profile on the selected Android test phone and the Windows PC.
+[ ] Reduce shadows, materials, active NPCs and UI overhead as needed.
+[ ] Export a Windows build and Android test APK.
+[ ] Record tested hardware, known issues and install instructions.
+Completion gate — Complete runs work on PC and Android, with usable touch controls and acceptable performance.
+
+6. FIRST IMPLEMENTATION SESSION DELIVERABLES
+
+Start with M0 and the smallest part of M1.
+- Unity project that opens with no compile errors.
+- Ground, a few block buildings, a player and an office marker.
+- Fixed angled camera.
+- Keyboard movement and touch joystick using shared input actions.
+- Interact, pause and restart.
+- One objective with a basic completion screen.
+- Windows test build.
+- Android build and physical-device smoke test when a device is available.
+
+Do not treat the entire MVP as a one-session build.
+Continue to the next milestone after its completion checks pass.
+
+7. SIMPLE CODE ORGANIZATION
+
+Create these areas as each feature is implemented.
+- Player — movement and interaction.
+- Journey — clock, resources, objective and run lifecycle.
+- Transport — route offers, fares and travel.
+- Encounters — definitions, eligibility and choice outcomes.
+- UI — HUD, dialogue, phone, inventory and result screen.
+- Persistence — save/load.
+- Content — scene, prefabs, dialogue and event data.
+
+Use ordinary C# components and ScriptableObject content definitions where useful.
+Keep each run's changing values separate from reusable content definitions.
+Keep currency and item transactions in a shared place to avoid inconsistent updates.
+Separate visuals from game rules so graphics can improve without replacing gameplay.
+Use persistent IDs for missions, inventory items and encounters referenced by saves.
+
+8. MOBILE AND PC REQUIREMENTS
+
+Use the same gameplay logic and content for both platforms.
+- PC movement with WASD and contextual keyboard interaction.
+- Android movement with a joystick and large touch buttons.
+- Pause movement when menus open.
+- Handle simultaneous movement and button input.
+- Keep HUD and controls inside the display safe area.
+- Test wide phone screens and common PC resolutions.
+- Use Application.persistentDataPath for platform-specific save locations.
+- Use simple geometry, limited dynamic shadows and modest crowd counts.
+- Establish an actual Android test phone before making compatibility claims.
+- Choose minimum Android OS and graphics settings after checking the selected Unity version and test hardware.
+- Recheck store target SDK requirements when preparing publication.
+
+9. FUTURE IOS PATH
+
+Preserve shared input, portable saves and platform-neutral gameplay.
+Later add iOS Build Support, validate mobile plugins and test on an iPhone.
+Unity generates an Xcode project. Final iOS builds require a macOS/Xcode build environment or a suitable cloud build service.
+Signing and App Store distribution require Apple account/provisioning setup at that stage.
+Android success alone does not verify iOS compatibility.
+iOS is outside the first prototype's completion criteria.
+
+10. LATER EXPANSION
+
+After the first journey is fun and stable, expand in this order.
+1. Improve models, lighting, street sound and character animation.
+2. Add rain and more route obstacles.
+3. Expand encounters, jobs and transport destinations.
+4. Add another district and longer progression.
+5. Add iOS builds and physical iPhone testing.
+
+11. CURRENT STATUS AND NEXT ACTION
+
+Windows prototype v0.2.0 is implemented and verified.
+See Implementation Status.txt for the completed stages, test evidence and limitations.
+The main scene is now Assets/Scenes/Adventure.unity.
+Android module setup, physical-device checks, Bengali UI and broader balancing remain pending.
+The milestone list above records the original plan. Current completion evidence is in the status file.
+Official setup references
+Unity Android environment setup
+https://docs.unity3d.com/6000.0/Documentation/Manual/android-sdksetup.html
+Unity iOS environment setup
+https://docs.unity3d.com/6000.0/Documentation/Manual/ios-environment-setup.html
+
+

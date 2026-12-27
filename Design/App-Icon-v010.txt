@@ -1,0 +1,6 @@
+BREAKOUT ANDROID ICON - 0.10.0
+Generated with the built-in image_gen tool on 10 December 2026.
+Project asset: C:\A Day in Dhaka\Game\Assets\Art\App\Breakout-Icon-v010.png
+
+FINAL PROMPT
+Use case: stylized-concept. Asset type: square Android launcher icon for an original action-adventure game named Breakout. Create a polished, vivid stylized 3D game icon, not a screenshot. A confident male escape pilot in a teal flight jacket is the central bust silhouette, with a silver-and-teal swept-wing fighter jet banking diagonally behind him above a sunlit coastal airfield. Energetic warm orange rim lighting, clear turquoise sky, cream highlights, rich readable colors. Strong simple silhouettes and premium illustrated mobile-game finish, readable at tiny launcher sizes. Keep all important subjects within the central 60% safe circle; full-bleed background extends to all four square edges for Android circular/squircle cropping. No words, no letters, no watermark, no logos, no rounded border, no black background, no gore. Output one square icon.

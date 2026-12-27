@@ -1,0 +1,56 @@
+TOUR 10-10 graphics=Direct3D11 dt=0.03333334
+FIXTURE separate mission setup 10
+STEP 10.0 t=0.0 Entry wp=0 hero=(0.0, 1.0, 4.0) hp=100 obj=Secure runway · 18 / 18 hostiles
+PROBE 10.0 t=1.0 Entry wp=0 hero=(-0.2, 1.0, 6.4) hp=100 obj=Secure runway · 18 / 18 hostiles ctx= note=MISSION 10  /  WINGS OF FREEDOM hpAmmo=11/24
+PHOTO 10-000-play.png 10.0 t=1.0 Entry wp=0 hero=(-0.2, 1.0, 6.4) hp=100 obj=Secure runway · 18 / 18 hostiles
+PROBE 10.0 t=8.0 Entry wp=0 hero=(5.6, 1.0, 7.0) hp=100 obj=Secure runway · 17 / 18 hostiles ctx=HEAL note=MISSION 10  /  WINGS OF FREEDOM hpAmmo=0/12
+PHOTO 10-001-play.png 10.0 t=8.0 Entry wp=0 hero=(5.6, 1.0, 7.0) hp=100 obj=Secure runway · 17 / 18 hostiles
+PROBE 10.0 t=15.0 Entry wp=0 hero=(4.4, 1.0, 7.0) hp=82 obj=Secure runway · 15 / 18 hostiles ctx= note=Ammo replenished hpAmmo=0/48
+PHOTO 10-002-play.png 10.0 t=15.0 Entry wp=0 hero=(4.4, 1.0, 7.0) hp=82 obj=Secure runway · 15 / 18 hostiles
+PROBE 10.0 t=22.0 Entry wp=0 hero=(-3.0, 1.0, 7.9) hp=82 obj=Secure runway · 13 / 18 hostiles ctx= note=Ammo replenished hpAmmo=4/26
+PHOTO 10-003-play.png 10.0 t=22.0 Entry wp=0 hero=(-3.0, 1.0, 7.9) hp=82 obj=Secure runway · 13 / 18 hostiles
+STEP 10.0 t=22.1 Depot wp=0 hero=(-2.6, 1.0, 7.8) hp=82 obj=Clear the access depot (6)
+PHOTO 10-004-step.png 10.0 t=22.1 Depot wp=0 hero=(-2.6, 1.0, 7.8) hp=82 obj=Clear the access depot (6)
+PROBE 10.0 t=29.0 Depot wp=0 hero=(-1.7, 1.0, 29.0) hp=64 obj=Clear the access depot (5) ctx= note=ENTRY CLEAR / Advance to the access depot hpAmmo=9/6
+PHOTO 10-005-play.png 10.0 t=29.0 Depot wp=0 hero=(-1.7, 1.0, 29.0) hp=64 obj=Clear the access depot (5)
+PROBE 10.0 t=36.0 Depot wp=0 hero=(-2.9, 1.0, 29.0) hp=46 obj=Clear the access depot (3) ctx=PICK UP note=Ammo replenished hpAmmo=0/48
+PHOTO 10-006-play.png 10.0 t=36.0 Depot wp=0 hero=(-2.9, 1.0, 29.0) hp=46 obj=Clear the access depot (3)
+STEP 10.0 t=42.6 Card wp=0 hero=(-6.6, 1.0, 29.0) hp=56 obj=Collect the hangar access card
+PHOTO 10-007-step.png 10.0 t=42.6 Card wp=0 hero=(-6.6, 1.0, 29.0) hp=56 obj=Collect the hangar access card
+PROBE 10.0 t=43.0 Card wp=0 hero=(-3.8, 1.0, 29.0) hp=58 obj=Collect the hangar access card ctx= note=DEPOT CLEAR / Collect the access card hpAmmo=5/24
+PHOTO 10-008-play.png 10.0 t=43.0 Card wp=0 hero=(-3.8, 1.0, 29.0) hp=58 obj=Collect the hangar access card
+STEP 10.1 t=47.8 Hangar wp=4 hero=(3.6, 1.0, 54.6) hp=100 obj=Defeat hangar defenders (6)
+PHOTO 10-009-step.png 10.1 t=47.8 Hangar wp=4 hero=(3.6, 1.0, 54.6) hp=100 obj=Defeat hangar defenders (6)
+PROBE 10.1 t=50.0 Hangar wp=4 hero=(3.1, 1.0, 57.6) hp=100 obj=Defeat hangar defenders (6) ctx= note=CHECKPOINT 1 SAVED hpAmmo=9/16
+PHOTO 10-010-play.png 10.1 t=50.0 Hangar wp=4 hero=(3.1, 1.0, 57.6) hp=100 obj=Defeat hangar defenders (6)
+PROBE 10.1 t=57.0 Hangar wp=4 hero=(7.1, 1.0, 59.8) hp=100 obj=Defeat hangar defenders (5) ctx=HEAL note=CHECKPOINT 1 SAVED hpAmmo=0/4
+PHOTO 10-011-play.png 10.1 t=57.0 Hangar wp=4 hero=(7.1, 1.0, 59.8) hp=100 obj=Defeat hangar defenders (5)
+PROBE 10.1 t=64.0 Hangar wp=4 hero=(8.8, 1.0, 58.0) hp=91 obj=Defeat hangar defenders (3) ctx=HEAL note=Ammo replenished hpAmmo=0/37
+PHOTO 10-012-play.png 10.1 t=64.0 Hangar wp=4 hero=(8.8, 1.0, 58.0) hp=91 obj=Defeat hangar defenders (3)
+PROBE 10.1 t=71.0 Hangar wp=4 hero=(8.7, 1.0, 58.0) hp=91 obj=Defeat hangar defenders (2) ctx=HEAL note=Ammo replenished hpAmmo=4/13
+PHOTO 10-013-play.png 10.1 t=71.0 Hangar wp=4 hero=(8.7, 1.0, 58.0) hp=91 obj=Defeat hangar defenders (2)
+PROBE 10.1 t=78.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1) ctx= note=Ammo replenished hpAmmo=12/4
+PHOTO 10-014-play.png 10.1 t=78.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1)
+PROBE 10.1 t=85.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1) ctx= note=Ammo replenished hpAmmo=12/4
+PHOTO 10-015-play.png 10.1 t=85.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1)
+PROBE 10.1 t=92.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1) ctx= note=Ammo replenished hpAmmo=12/4
+PHOTO 10-016-play.png 10.1 t=92.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1)
+PROBE 10.1 t=99.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1) ctx= note=Ammo replenished hpAmmo=12/4
+PHOTO 10-017-play.png 10.1 t=99.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1)
+PROBE 10.1 t=106.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1) ctx= note=Ammo replenished hpAmmo=12/4
+PHOTO 10-018-play.png 10.1 t=106.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1)
+PROBE 10.1 t=113.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1) ctx= note=Ammo replenished hpAmmo=12/4
+PHOTO 10-019-play.png 10.1 t=113.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1)
+PROBE 10.1 t=120.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1) ctx= note=Ammo replenished hpAmmo=12/4
+PHOTO 10-020-play.png 10.1 t=120.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1)
+PROBE 10.1 t=127.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1) ctx= note=Ammo replenished hpAmmo=12/4
+PHOTO 10-021-play.png 10.1 t=127.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1)
+PROBE 10.1 t=134.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1) ctx= note=Ammo replenished hpAmmo=12/4
+PHOTO 10-022-play.png 10.1 t=134.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1)
+PROBE 10.1 t=141.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1) ctx= note=Ammo replenished hpAmmo=12/4
+PHOTO 10-023-play.png 10.1 t=141.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1)
+PROBE 10.1 t=148.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1) ctx= note=Ammo replenished hpAmmo=12/4
+PHOTO 10-024-play.png 10.1 t=148.0 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1)
+BLOCK 10.1 t=152.9 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1) notice=Ammo replenished
+PHOTO 10-025-stop.png 10.1 t=152.9 Hangar wp=4 hero=(-9.7, 1.0, 74.0) hp=91 obj=Defeat hangar defenders (1)
+RESULT 10 Unarmed seconds=152.9 losses=0 refills=3 stalls=0 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.41 overlap=0/4569 max=0.00 npcs=0 travel=0 shots=0 missiles=0 waves=0

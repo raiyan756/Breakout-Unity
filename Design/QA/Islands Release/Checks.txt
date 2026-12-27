@@ -1,0 +1,579 @@
+BREAKOUT / Windows verification · Unity 6000.6.11f1
+
+All20  ISLANDS FULL PASSED 115
+Final355  TEN_PASSED checks=355
+FinalCases  ISLANDS CASES PASSED 85
+FinalControls  MOBILE_CONTROL_PASSED checks=47
+FinalMap  EC MAP PASSED
+FinalDiscovery  ISLANDS DISCOVERY PASSED 61
+Restore  EC RESTORE PASSED checks=58
+Views  ISLANDS GALLERY PASSED 40
+
+42 checkpoint scenes restored in a separate test. Controlled data was used for screen captures and isolated checks.
+The headless campaign driver uses simulated commands and checkpoint retries. Timing uses simulated seconds and section ticks at 30 Hz, including retries. This is not a measured frame rate.
+Hidden in the log counts camera rays intersecting geometry. The foreground shader can cut through those surfaces. Stalls flag movement attempts without displacement, including timed holds. Neither count alone establishes a bug.
+The vehicle spacing check compares position and scaled dimensions on the driven path. It cannot rule out every possible collision.
+No physical Android run, store upload, thermal profile or manual full playthrough in this pass.
+
+FinalControls
+MOBILE_CONTROL_CHECK joystick bounds (x:38.00, y:460.00, width:184.00, height:184.00) lower inset 76
+MOBILE_CONTROL_CHECK touch target attack
+MOBILE_CONTROL_CHECK touch target interact
+MOBILE_CONTROL_CHECK touch target dodge
+MOBILE_CONTROL_CHECK touch target reload
+MOBILE_CONTROL_CHECK touch target melee
+MOBILE_CONTROL_CHECK captured joystick turns outside ring while firing (0.00, 1.00)
+MOBILE_CONTROL_CHECK captured joystick turns outside ring while firing (1.00, 0.00)
+MOBILE_CONTROL_CHECK captured joystick turns outside ring while firing (0.00, -1.00)
+MOBILE_CONTROL_CHECK captured joystick turns outside ring while firing (-1.00, 0.00)
+MOBILE_CONTROL_CHECK move plus fire does not activate pinch
+MOBILE_CONTROL_CHECK cancel releases joystick and attack
+MOBILE_CONTROL_CHECK short FIRE tap while sprinting
+MOBILE_CONTROL_CHECK second sprint tap during cooldown fires once, shots=2
+MOBILE_CONTROL_CHECK three sprint taps across a single cooldown are all consumed
+MOBILE_CONTROL_CHECK held sprint fire stops on release
+MOBILE_CONTROL_CHECK slow movement uses speed-matched walk
+MOBILE_CONTROL_CHECK run stays animated after repeated cycles
+MOBILE_CONTROL_CHECK running legs continue moving instead of freezing
+MOBILE_CONTROL_CHECK releasing movement returns to idle
+MOBILE_CONTROL_CHECK bullet trail remains visible beyond old 60ms lifetime
+MOBILE_CONTROL_CHECK bullet trails clean themselves up
+MOBILE_CONTROL_CHECK walking over supplies restores ammo and caps health without a tap
+MOBILE_CONTROL_CHECK full health keeps spare kit and consumed ammo is counted once
+MOBILE_CONTROL_CHECK M2 opening reduced from six guards to five
+MOBILE_CONTROL_CHECK M2 waits for detection at spawn
+MOBILE_CONTROL_CHECK nearby player behind guard is not automatically detected
+MOBILE_CONTROL_CHECK solid cover blocks first detection
+MOBILE_CONTROL_CHECK guard spots and fires when player is in clear view
+MOBILE_CONTROL_CHECK cargo squad also reduced modestly
+MOBILE_CONTROL_CHECK damage prevents immediate healing
+MOBILE_CONTROL_CHECK pause freezes regeneration
+MOBILE_CONTROL_CHECK four HP after one second of recovery
+MOBILE_CONTROL_CHECK new hit interrupts healing
+MOBILE_CONTROL_CHECK recovery caps at eighty
+MOBILE_CONTROL_CHECK medical health above cap preserved
+MOBILE_CONTROL_CHECK reserve uses timed reload
+MOBILE_CONTROL_CHECK reload transfers remaining rounds
+MOBILE_CONTROL_CHECK empty refill works
+MOBILE_CONTROL_CHECK checkpoint and time survive disk round trip
+MOBILE_CONTROL_CHECK boarding checkpoint restores flight
+MOBILE_CONTROL_CHECK final landing opens chapter results
+MOBILE_CONTROL_CHECK landing button opens second map at mission 11
+MOBILE_CONTROL_CHECK replay resets run and preserves best score
+MOBILE_CONTROL_CHECK weaker replay preserves stars and best time
+MOBILE_CONTROL_CHECK retry loses only M1 challenge star
+MOBILE_CONTROL_CHECK alarm loses only M2 challenge star
+
+FinalMap
+MOBILE_CONTROL_CHECK chapter gate
+MOBILE_CONTROL_CHECK old completion opens only 11
+MOBILE_CONTROL_CHECK chapter two pins
+MOBILE_CONTROL_CHECK chapter art
+MOBILE_CONTROL_CHECK map touch area mission-20
+MOBILE_CONTROL_CHECK mission selection changes preview
+MOBILE_CONTROL_CHECK locked final pin
+MOBILE_CONTROL_CHECK map touch area mission-19
+MOBILE_CONTROL_CHECK map touch area chapter-1
+MOBILE_CONTROL_CHECK return to chapter one
+MOBILE_CONTROL_CHECK map touch area mission-2
+MOBILE_CONTROL_CHECK select a chapter one pin
+MOBILE_CONTROL_CHECK map touch area chapter-2
+MOBILE_CONTROL_CHECK skip stale locked mission and select first available mission
+MOBILE_CONTROL_CHECK map touch area atlas-in
+MOBILE_CONTROL_CHECK zoom in
+MOBILE_CONTROL_CHECK map touch area atlas-out
+MOBILE_CONTROL_CHECK map touch area atlas-fit
+MOBILE_CONTROL_CHECK restore map scale
+MOBILE_CONTROL_CHECK map touch area map-start
+MOBILE_CONTROL_CHECK map starts airport
+MOBILE_CONTROL_CHECK map touch area close-map
+MOBILE_CONTROL_CHECK close map
+
+FinalDiscovery
+MOBILE_CONTROL_CHECK fresh game
+MOBILE_CONTROL_CHECK home label 
+MOBILE_CONTROL_CHECK home label 
+MOBILE_CONTROL_CHECK home label 
+MOBILE_CONTROL_CHECK home label 
+MOBILE_CONTROL_CHECK home label 
+MOBILE_CONTROL_CHECK home label 
+MOBILE_CONTROL_CHECK home label primary
+MOBILE_CONTROL_CHECK home label menu-map
+MOBILE_CONTROL_CHECK home label briefing-replay
+MOBILE_CONTROL_CHECK home label options
+MOBILE_CONTROL_CHECK home label hero
+MOBILE_CONTROL_CHECK map touch area hero
+MOBILE_CONTROL_CHECK hero label 
+MOBILE_CONTROL_CHECK hero label 
+MOBILE_CONTROL_CHECK hero label 
+MOBILE_CONTROL_CHECK hero label 
+MOBILE_CONTROL_CHECK hero label 
+MOBILE_CONTROL_CHECK hero label 
+MOBILE_CONTROL_CHECK hero label primary
+MOBILE_CONTROL_CHECK hero label menu-map
+MOBILE_CONTROL_CHECK hero label briefing-replay
+MOBILE_CONTROL_CHECK hero label options
+MOBILE_CONTROL_CHECK hero label hero
+MOBILE_CONTROL_CHECK hero label 
+MOBILE_CONTROL_CHECK hero label 
+MOBILE_CONTROL_CHECK hero label 
+MOBILE_CONTROL_CHECK hero label turn-left
+MOBILE_CONTROL_CHECK hero label turn-right
+MOBILE_CONTROL_CHECK hero label profile-back
+MOBILE_CONTROL_CHECK map touch area profile-back
+MOBILE_CONTROL_CHECK map touch area menu-map
+MOBILE_CONTROL_CHECK map label 
+MOBILE_CONTROL_CHECK map label 
+MOBILE_CONTROL_CHECK map label atlas-out
+MOBILE_CONTROL_CHECK map label atlas-in
+MOBILE_CONTROL_CHECK map label atlas-fit
+MOBILE_CONTROL_CHECK map label close-map
+MOBILE_CONTROL_CHECK map label mission-1
+MOBILE_CONTROL_CHECK map label 
+MOBILE_CONTROL_CHECK map label 
+MOBILE_CONTROL_CHECK map label 
+MOBILE_CONTROL_CHECK map label 
+MOBILE_CONTROL_CHECK map label 
+MOBILE_CONTROL_CHECK map label 
+MOBILE_CONTROL_CHECK map label 
+MOBILE_CONTROL_CHECK map label 
+MOBILE_CONTROL_CHECK map label map-start
+MOBILE_CONTROL_CHECK first stop
+MOBILE_CONTROL_CHECK undiscovered 2
+MOBILE_CONTROL_CHECK undiscovered 3
+MOBILE_CONTROL_CHECK undiscovered 4
+MOBILE_CONTROL_CHECK undiscovered 5
+MOBILE_CONTROL_CHECK undiscovered 6
+MOBILE_CONTROL_CHECK undiscovered 7
+MOBILE_CONTROL_CHECK undiscovered 8
+MOBILE_CONTROL_CHECK undiscovered 9
+MOBILE_CONTROL_CHECK undiscovered 10
+MOBILE_CONTROL_CHECK region hidden
+MOBILE_CONTROL_CHECK stale pin blocked
+MOBILE_CONTROL_CHECK next stop only
+
+Restore
+MOBILE_CONTROL_CHECK chapter gate
+MOBILE_CONTROL_CHECK old completion opens only 11
+MOBILE_CONTROL_CHECK load 11
+MOBILE_CONTROL_CHECK restore 11.0
+MOBILE_CONTROL_CHECK restore 11.1
+MOBILE_CONTROL_CHECK restore 11.2
+MOBILE_CONTROL_CHECK restore 11.3
+MOBILE_CONTROL_CHECK load 12
+MOBILE_CONTROL_CHECK restore 12.0
+MOBILE_CONTROL_CHECK restore 12.1
+MOBILE_CONTROL_CHECK restore 12.2
+MOBILE_CONTROL_CHECK restore 12.3
+MOBILE_CONTROL_CHECK load 13
+MOBILE_CONTROL_CHECK restore 13.0
+MOBILE_CONTROL_CHECK restore 13.1
+MOBILE_CONTROL_CHECK restore 13.2
+MOBILE_CONTROL_CHECK restore 13.3
+MOBILE_CONTROL_CHECK load 14
+MOBILE_CONTROL_CHECK restore 14.0
+MOBILE_CONTROL_CHECK restore 14.1
+MOBILE_CONTROL_CHECK restore 14.2
+MOBILE_CONTROL_CHECK restore 14.3
+MOBILE_CONTROL_CHECK load 15
+MOBILE_CONTROL_CHECK restore 15.0
+MOBILE_CONTROL_CHECK restore 15.1
+MOBILE_CONTROL_CHECK restore 15.2
+MOBILE_CONTROL_CHECK restore 15.3
+MOBILE_CONTROL_CHECK load 16
+MOBILE_CONTROL_CHECK restore 16.0
+MOBILE_CONTROL_CHECK restore 16.1
+MOBILE_CONTROL_CHECK restore 16.2
+MOBILE_CONTROL_CHECK restore 16.3
+MOBILE_CONTROL_CHECK load 17
+MOBILE_CONTROL_CHECK restore 17.0
+MOBILE_CONTROL_CHECK restore 17.1
+MOBILE_CONTROL_CHECK restore 17.2
+MOBILE_CONTROL_CHECK restore 17.3
+MOBILE_CONTROL_CHECK load 18
+MOBILE_CONTROL_CHECK restore 18.0
+MOBILE_CONTROL_CHECK restore 18.1
+MOBILE_CONTROL_CHECK restore 18.2
+MOBILE_CONTROL_CHECK restore 18.3
+MOBILE_CONTROL_CHECK load 19
+MOBILE_CONTROL_CHECK restore 19.0
+MOBILE_CONTROL_CHECK restore 19.1
+MOBILE_CONTROL_CHECK restore 19.2
+MOBILE_CONTROL_CHECK restore 19.3
+MOBILE_CONTROL_CHECK load 20
+MOBILE_CONTROL_CHECK restore 20.0
+MOBILE_CONTROL_CHECK restore 20.1
+MOBILE_CONTROL_CHECK restore 20.2
+MOBILE_CONTROL_CHECK restore 20.3
+MOBILE_CONTROL_CHECK restore 20.4
+MOBILE_CONTROL_CHECK restore 20.5
+MOBILE_CONTROL_CHECK vehicle retry restored
+MOBILE_CONTROL_CHECK final chapter button
+MOBILE_CONTROL_CHECK final checkpoint roundtrip
+MOBILE_CONTROL_CHECK return to chapter one
+
+Final355
+MOBILE_CONTROL_CHECK flight and river records are independent
+MOBILE_CONTROL_CHECK map slot 1
+MOBILE_CONTROL_CHECK map slot 2
+MOBILE_CONTROL_CHECK map slot 3
+MOBILE_CONTROL_CHECK map slot 4
+MOBILE_CONTROL_CHECK map slot 5
+MOBILE_CONTROL_CHECK map slot 6
+MOBILE_CONTROL_CHECK map slot 7
+MOBILE_CONTROL_CHECK map slot 8
+MOBILE_CONTROL_CHECK map slot 9
+MOBILE_CONTROL_CHECK map slot 10
+MOBILE_CONTROL_CHECK steady perspective 1
+MOBILE_CONTROL_CHECK closer zoom 1
+MOBILE_CONTROL_CHECK fixed camera height through cover 1
+MOBILE_CONTROL_CHECK unchanged angle at gate or container 1 0
+MOBILE_CONTROL_CHECK moving camera framing 1 0.09027956
+MOBILE_CONTROL_CHECK steady perspective 2
+MOBILE_CONTROL_CHECK closer zoom 2
+MOBILE_CONTROL_CHECK fixed camera height through cover 2
+MOBILE_CONTROL_CHECK unchanged angle at gate or container 2 0
+MOBILE_CONTROL_CHECK moving camera framing 2 0.09027953
+MOBILE_CONTROL_CHECK container preserves aim angle
+MOBILE_CONTROL_CHECK pinch finger handoff
+MOBILE_CONTROL_CHECK start 3 in order
+MOBILE_CONTROL_CHECK map returns to 3
+MOBILE_CONTROL_CHECK M3.1 checkpoint entry
+MOBILE_CONTROL_CHECK M3.1 player in frame (0.50, 0.40, 7.27)
+MOBILE_CONTROL_CHECK M3.1 disk checkpoint
+MOBILE_CONTROL_CHECK M3.1 action BOARD expected BOARD
+MOBILE_CONTROL_CHECK M3.1 encounter count 8 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M3.1 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M3.2 checkpoint entry
+MOBILE_CONTROL_CHECK M3.2 player in frame (0.50, 0.40, 10.57)
+MOBILE_CONTROL_CHECK M3.2 disk checkpoint
+MOBILE_CONTROL_CHECK M3.2 retry
+MOBILE_CONTROL_CHECK boat surge
+MOBILE_CONTROL_CHECK boat pause freezes boost
+MOBILE_CONTROL_CHECK brake cancels surge and preserves cooldown
+MOBILE_CONTROL_CHECK repair restores hull and boost
+MOBILE_CONTROL_CHECK repair only collected once
+MOBILE_CONTROL_CHECK slide off shoal once (-2.73, 1.04, 26.83) hp 85
+MOBILE_CONTROL_CHECK M3.2 encounter count 7 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M3.2 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M3.3 checkpoint entry
+MOBILE_CONTROL_CHECK M3.3 player in frame (0.50, 0.40, 10.57)
+MOBILE_CONTROL_CHECK M3.3 disk checkpoint
+MOBILE_CONTROL_CHECK freighter blocks crossfire
+MOBILE_CONTROL_CHECK left channel remains open
+MOBILE_CONTROL_CHECK bow impact slides out of freighter path
+MOBILE_CONTROL_CHECK M3.3 encounter count 7 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M3.3 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M3.4 checkpoint entry
+MOBILE_CONTROL_CHECK M3.4 player in frame (0.50, 0.40, 10.57)
+MOBILE_CONTROL_CHECK M3.4 disk checkpoint
+MOBILE_CONTROL_CHECK Barracuda shield cycle and second phase
+MOBILE_CONTROL_CHECK missed landing stays playable until centered
+MOBILE_CONTROL_CHECK M3.4 encounter count 8 hp 43 position (243.97, 1.04, 180.00) state Won
+MOBILE_CONTROL_CHECK M3.4 exit, state Won z=180
+MOBILE_CONTROL_CHECK stars 3
+MOBILE_CONTROL_CHECK start 4 in order
+MOBILE_CONTROL_CHECK map returns to 4
+MOBILE_CONTROL_CHECK M4.1 checkpoint entry
+MOBILE_CONTROL_CHECK M4.1 player in frame (0.50, 0.40, 7.27)
+MOBILE_CONTROL_CHECK M4.1 disk checkpoint
+MOBILE_CONTROL_CHECK M4.1 cannot skip trail tasks
+MOBILE_CONTROL_CHECK M4.1 out of order ignored
+MOBILE_CONTROL_CHECK M4.1 marked task 0
+MOBILE_CONTROL_CHECK M4.1 repeated tap ignored 0
+MOBILE_CONTROL_CHECK M4.1 marked task 1
+MOBILE_CONTROL_CHECK M4.1 repeated tap ignored 1
+MOBILE_CONTROL_CHECK M4.1 marked task 2
+MOBILE_CONTROL_CHECK M4.1 repeated tap ignored 2
+MOBILE_CONTROL_CHECK M4.1 action TRACK expected TRACK
+MOBILE_CONTROL_CHECK M4.1 encounter count 10 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M4.1 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M4.2 checkpoint entry
+MOBILE_CONTROL_CHECK M4.2 player in frame (0.50, 0.40, 7.28)
+MOBILE_CONTROL_CHECK M4.2 disk checkpoint
+MOBILE_CONTROL_CHECK M4.2 retry
+MOBILE_CONTROL_CHECK M4.2 cannot skip trail tasks
+MOBILE_CONTROL_CHECK M4.2 out of order ignored
+MOBILE_CONTROL_CHECK M4.2 marked task 0
+MOBILE_CONTROL_CHECK M4.2 repeated tap ignored 0
+MOBILE_CONTROL_CHECK M4.2 marked task 1
+MOBILE_CONTROL_CHECK M4.2 repeated tap ignored 1
+MOBILE_CONTROL_CHECK M4.2 action LOWER expected LOWER
+MOBILE_CONTROL_CHECK bridge lowering pauses and ignores duplicate input
+MOBILE_CONTROL_CHECK M4.2 encounter count 10 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M4.2 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M4.3 checkpoint entry
+MOBILE_CONTROL_CHECK M4.3 player in frame (0.50, 0.40, 7.28)
+MOBILE_CONTROL_CHECK M4.3 disk checkpoint
+MOBILE_CONTROL_CHECK missing the bridge is fatal
+MOBILE_CONTROL_CHECK trunk prompt
+MOBILE_CONTROL_CHECK sprint under trunk
+MOBILE_CONTROL_CHECK flood catches idle player
+MOBILE_CONTROL_CHECK both bank guards arrive
+MOBILE_CONTROL_CHECK bank guard stays off water
+MOBILE_CONTROL_CHECK bank guard stays off water
+MOBILE_CONTROL_CHECK flood stops below high ground Unarmed Retry this section. Sprint over the bridge. Duck at the trunk. Reach the flags before the flood.
+MOBILE_CONTROL_CHECK M4.3 action CLIMB expected CLIMB
+MOBILE_CONTROL_CHECK M4.3 climbing blocks repeat input
+MOBILE_CONTROL_CHECK M4.3 climb pauses
+MOBILE_CONTROL_CHECK M4.3 encounter count 2 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M4.3 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M4.4 checkpoint entry
+MOBILE_CONTROL_CHECK M4.4 player in frame (0.50, 0.40, 7.28)
+MOBILE_CONTROL_CHECK M4.4 disk checkpoint
+MOBILE_CONTROL_CHECK Hunter moves, marks, then rushes
+MOBILE_CONTROL_CHECK M4.4 action SEARCH expected SEARCH
+MOBILE_CONTROL_CHECK M4.4 encounter count 11 hp 67 position (244.00, 1.05, 73.00) state Won
+MOBILE_CONTROL_CHECK M4.4 exit, state Won z=73
+MOBILE_CONTROL_CHECK stars 4
+MOBILE_CONTROL_CHECK start 5 in order
+MOBILE_CONTROL_CHECK map returns to 5
+MOBILE_CONTROL_CHECK M5.1 checkpoint entry
+MOBILE_CONTROL_CHECK M5.1 player in frame (0.50, 0.34, 17.98)
+MOBILE_CONTROL_CHECK M5.1 disk checkpoint
+MOBILE_CONTROL_CHECK jump requires marked lane
+MOBILE_CONTROL_CHECK missing a jump is fatal
+MOBILE_CONTROL_CHECK jump visible
+MOBILE_CONTROL_CHECK jump pause and duplicate tap
+MOBILE_CONTROL_CHECK jump crosses ravine
+MOBILE_CONTROL_CHECK guard stays on its shelf
+MOBILE_CONTROL_CHECK guard stays on its shelf
+MOBILE_CONTROL_CHECK cannot strand a guard across a gap
+MOBILE_CONTROL_CHECK M5.1 action HOOK IN expected HOOK IN
+MOBILE_CONTROL_CHECK M5.1 encounter count 4 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M5.1 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M5.2 checkpoint entry
+MOBILE_CONTROL_CHECK M5.2 player in frame (0.50, 0.34, 17.99)
+MOBILE_CONTROL_CHECK M5.2 disk checkpoint
+MOBILE_CONTROL_CHECK M5.2 retry
+MOBILE_CONTROL_CHECK rock warning precedes impact
+MOBILE_CONTROL_CHECK one impact per rolling rock
+MOBILE_CONTROL_CHECK rescue required
+MOBILE_CONTROL_CHECK rescue and recovery once
+MOBILE_CONTROL_CHECK M5.2 action CLIMB expected CLIMB
+MOBILE_CONTROL_CHECK M5.2 climbing blocks repeat input
+MOBILE_CONTROL_CHECK M5.2 climb pauses
+MOBILE_CONTROL_CHECK M5.2 encounter count 4 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M5.2 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M5.3 checkpoint entry
+MOBILE_CONTROL_CHECK M5.3 player in frame (0.50, 0.34, 17.99)
+MOBILE_CONTROL_CHECK M5.3 disk checkpoint
+MOBILE_CONTROL_CHECK zipline latch
+MOBILE_CONTROL_CHECK zipline catches both misses once 52
+MOBILE_CONTROL_CHECK restart resets cable state
+MOBILE_CONTROL_CHECK M5.3 action ZIPLINE expected ZIPLINE
+MOBILE_CONTROL_CHECK cable input locked while paused
+MOBILE_CONTROL_CHECK cleared both cable gates
+MOBILE_CONTROL_CHECK M5.3 encounter count 4 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M5.3 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M5.4 checkpoint entry
+MOBILE_CONTROL_CHECK M5.4 player in frame (0.50, 0.34, 17.99)
+MOBILE_CONTROL_CHECK M5.4 disk checkpoint
+MOBILE_CONTROL_CHECK M5.4 avalanche catches idle player
+MOBILE_CONTROL_CHECK snow gantry duck
+MOBILE_CONTROL_CHECK clear low gantry
+MOBILE_CONTROL_CHECK safe beyond station flags
+MOBILE_CONTROL_CHECK M5.4 action BOARD expected BOARD
+MOBILE_CONTROL_CHECK M5.4 encounter count 0 hp 100 position (241.80, 1.38, 77.75) state Won
+MOBILE_CONTROL_CHECK M5.4 exit, state Won z=77.75
+MOBILE_CONTROL_CHECK stars 5
+MOBILE_CONTROL_CHECK start 6 in order
+MOBILE_CONTROL_CHECK map returns to 6
+MOBILE_CONTROL_CHECK M6.1 checkpoint entry
+MOBILE_CONTROL_CHECK M6.1 player in frame (0.50, 0.31, 14.26)
+MOBILE_CONTROL_CHECK M6.1 disk checkpoint
+MOBILE_CONTROL_CHECK train edge fall
+MOBILE_CONTROL_CHECK tunnel prompt
+MOBILE_CONTROL_CHECK passes moving signal
+MOBILE_CONTROL_CHECK one signal hit while stationary 78
+MOBILE_CONTROL_CHECK M6.1 cannot skip coach objectives
+MOBILE_CONTROL_CHECK M6.1 action TAKE 0 actual TAKE
+MOBILE_CONTROL_CHECK M6.1 completed task 0 once
+MOBILE_CONTROL_CHECK M6.1 action UNLOCK expected UNLOCK
+MOBILE_CONTROL_CHECK M6.1 encounter count 6 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M6.1 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M6.2 checkpoint entry
+MOBILE_CONTROL_CHECK M6.2 player in frame (0.50, 0.31, 14.27)
+MOBILE_CONTROL_CHECK M6.2 disk checkpoint
+MOBILE_CONTROL_CHECK M6.2 retry
+MOBILE_CONTROL_CHECK M6.2 cannot skip coach objectives
+MOBILE_CONTROL_CHECK M6.2 action GUIDE 0 actual GUIDE
+MOBILE_CONTROL_CHECK M6.2 completed task 0 once
+MOBILE_CONTROL_CHECK M6.2 action GUIDE 1 actual GUIDE
+MOBILE_CONTROL_CHECK M6.2 completed task 1 once
+MOBILE_CONTROL_CHECK M6.2 action GUIDE 2 actual GUIDE
+MOBILE_CONTROL_CHECK M6.2 completed task 2 once
+MOBILE_CONTROL_CHECK M6.2 action SEAL expected SEAL
+MOBILE_CONTROL_CHECK M6.2 encounter count 7 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M6.2 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M6.3 checkpoint entry
+MOBILE_CONTROL_CHECK M6.3 player in frame (0.50, 0.31, 14.27)
+MOBILE_CONTROL_CHECK M6.3 disk checkpoint
+MOBILE_CONTROL_CHECK M6.3 cannot skip coach objectives
+MOBILE_CONTROL_CHECK M6.3 action RELEASE 0 actual RELEASE
+MOBILE_CONTROL_CHECK M6.3 mistimed release stays playable
+MOBILE_CONTROL_CHECK M6.3 release window opens
+MOBILE_CONTROL_CHECK M6.3 completed task 0 once
+MOBILE_CONTROL_CHECK M6.3 action RELEASE 1 actual RELEASE
+MOBILE_CONTROL_CHECK M6.3 mistimed release stays playable
+MOBILE_CONTROL_CHECK M6.3 release window opens
+MOBILE_CONTROL_CHECK M6.3 completed task 1 once
+MOBILE_CONTROL_CHECK M6.3 action DETACH expected DETACH
+MOBILE_CONTROL_CHECK M6.3 finish blocks duplicate input
+MOBILE_CONTROL_CHECK M6.3 transition pauses
+MOBILE_CONTROL_CHECK M6.3 encounter count 6 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M6.3 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M6.4 checkpoint entry
+MOBILE_CONTROL_CHECK M6.4 player in frame (0.50, 0.31, 14.27)
+MOBILE_CONTROL_CHECK M6.4 disk checkpoint
+MOBILE_CONTROL_CHECK engine timer waits for input
+MOBILE_CONTROL_CHECK engine countdown pauses
+MOBILE_CONTROL_CHECK engine timeout loses at the bridge
+MOBILE_CONTROL_CHECK Conductor windup, rest and second phase True True True
+MOBILE_CONTROL_CHECK Conductor moves across roof
+MOBILE_CONTROL_CHECK M6.4 action BRAKE expected BRAKE
+MOBILE_CONTROL_CHECK M6.4 finish blocks duplicate input
+MOBILE_CONTROL_CHECK M6.4 transition pauses
+MOBILE_CONTROL_CHECK M6.4 encounter count 7 hp 48 position (240.00, 1.05, 66.00) state Won
+MOBILE_CONTROL_CHECK M6.4 exit, state Won z=66
+MOBILE_CONTROL_CHECK stars 6
+MOBILE_CONTROL_CHECK start 7 in order
+MOBILE_CONTROL_CHECK map returns to 7
+MOBILE_CONTROL_CHECK M7.1 checkpoint entry
+MOBILE_CONTROL_CHECK M7.1 player in frame (0.50, 0.40, 15.95)
+MOBILE_CONTROL_CHECK M7.1 disk checkpoint
+MOBILE_CONTROL_CHECK depot requires fuel
+MOBILE_CONTROL_CHECK fuel pickup once
+MOBILE_CONTROL_CHECK M7.1 action DRIVE expected DRIVE
+MOBILE_CONTROL_CHECK M7.1 encounter count 8 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M7.1 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M7.2 checkpoint entry
+MOBILE_CONTROL_CHECK M7.2 player in frame (0.50, 0.25, 16.78)
+MOBILE_CONTROL_CHECK M7.2 disk checkpoint
+MOBILE_CONTROL_CHECK M7.2 retry
+MOBILE_CONTROL_CHECK off-road boost
+MOBILE_CONTROL_CHECK off-road brake
+MOBILE_CONTROL_CHECK road kit restores vehicle
+MOBILE_CONTROL_CHECK M7.2 encounter count 8 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M7.2 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M7.3 checkpoint entry
+MOBILE_CONTROL_CHECK M7.3 player in frame (0.50, 0.25, 16.78)
+MOBILE_CONTROL_CHECK M7.3 disk checkpoint
+MOBILE_CONTROL_CHECK M7.3 encounter count 9 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M7.3 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M7.4 checkpoint entry
+MOBILE_CONTROL_CHECK M7.4 player in frame (0.50, 0.25, 16.78)
+MOBILE_CONTROL_CHECK M7.4 disk checkpoint
+MOBILE_CONTROL_CHECK Road King separation 5.899994
+MOBILE_CONTROL_CHECK M7.4 encounter count 9 hp 55 position (243.97, 1.04, 200.00) state Won
+MOBILE_CONTROL_CHECK M7.4 exit, state Won z=200
+MOBILE_CONTROL_CHECK stars 7
+MOBILE_CONTROL_CHECK start 8 in order
+MOBILE_CONTROL_CHECK map returns to 8
+MOBILE_CONTROL_CHECK M8.1 checkpoint entry
+MOBILE_CONTROL_CHECK M8.1 player in frame (0.50, 0.39, 15.97)
+MOBILE_CONTROL_CHECK M8.1 disk checkpoint
+MOBILE_CONTROL_CHECK live gate holds the threshold
+MOBILE_CONTROL_CHECK gate opens on green
+MOBILE_CONTROL_CHECK lab gate requires all steps M8.1
+MOBILE_CONTROL_CHECK lab interaction once M8.1.0
+MOBILE_CONTROL_CHECK lab interaction once M8.1.1
+MOBILE_CONTROL_CHECK M8.1 action POWER A expected POWER A
+MOBILE_CONTROL_CHECK M8.1 encounter count 8 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M8.1 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M8.2 checkpoint entry
+MOBILE_CONTROL_CHECK M8.2 player in frame (0.50, 0.39, 15.98)
+MOBILE_CONTROL_CHECK M8.2 disk checkpoint
+MOBILE_CONTROL_CHECK M8.2 retry
+MOBILE_CONTROL_CHECK out-of-order relay rejected
+MOBILE_CONTROL_CHECK M8.2 action LINK expected LINK
+MOBILE_CONTROL_CHECK M8.2 encounter count 8 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M8.2 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M8.3 checkpoint entry
+MOBILE_CONTROL_CHECK M8.3 player in frame (0.50, 0.39, 15.98)
+MOBILE_CONTROL_CHECK M8.3 disk checkpoint
+MOBILE_CONTROL_CHECK lab air depletion
+MOBILE_CONTROL_CHECK lab gate requires all steps M8.3
+MOBILE_CONTROL_CHECK lab interaction once M8.3.0
+MOBILE_CONTROL_CHECK oxygen restored
+MOBILE_CONTROL_CHECK M8.3 action PUMP expected PUMP
+MOBILE_CONTROL_CHECK lab transition ignores repeat tap
+MOBILE_CONTROL_CHECK M8.3 encounter count 4 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M8.3 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M8.4 checkpoint entry
+MOBILE_CONTROL_CHECK M8.4 player in frame (0.50, 0.39, 15.98)
+MOBILE_CONTROL_CHECK M8.4 disk checkpoint
+MOBILE_CONTROL_CHECK Sentinel shield protects core
+MOBILE_CONTROL_CHECK shield breaker 0
+MOBILE_CONTROL_CHECK shield breaker 1
+MOBILE_CONTROL_CHECK shield breaker 2
+MOBILE_CONTROL_CHECK Sentinel opens after pulse
+MOBILE_CONTROL_CHECK M8.4 action RELEASE expected RELEASE
+MOBILE_CONTROL_CHECK lab transition ignores repeat tap
+MOBILE_CONTROL_CHECK M8.4 encounter count 10 hp 100 position (235.00, 1.05, 72.00) state Won
+MOBILE_CONTROL_CHECK M8.4 exit, state Won z=72
+MOBILE_CONTROL_CHECK stars 8
+MOBILE_CONTROL_CHECK start 9 in order
+MOBILE_CONTROL_CHECK map returns to 9
+MOBILE_CONTROL_CHECK M9.1 checkpoint entry
+MOBILE_CONTROL_CHECK M9.1 player in frame (0.50, 0.40, 15.95)
+MOBILE_CONTROL_CHECK M9.1 disk checkpoint
+MOBILE_CONTROL_CHECK M9.1 cannot skip the city tasks
+MOBILE_CONTROL_CHECK M9.1 city task 0
+MOBILE_CONTROL_CHECK M9.1 city task 1
+MOBILE_CONTROL_CHECK M9.1 city task 2
+MOBILE_CONTROL_CHECK M9.1 action RESCUE expected RESCUE
+MOBILE_CONTROL_CHECK M9.1 encounter count 12 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M9.1 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M9.2 checkpoint entry
+MOBILE_CONTROL_CHECK M9.2 player in frame (0.50, 0.38, 16.07)
+MOBILE_CONTROL_CHECK M9.2 disk checkpoint
+MOBILE_CONTROL_CHECK M9.2 retry
+MOBILE_CONTROL_CHECK M9.2 action ZIPLINE expected ZIPLINE
+MOBILE_CONTROL_CHECK M9.2 encounter count 3 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M9.2 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M9.3 checkpoint entry
+MOBILE_CONTROL_CHECK M9.3 player in frame (0.50, 0.39, 15.96)
+MOBILE_CONTROL_CHECK M9.3 disk checkpoint
+MOBILE_CONTROL_CHECK M9.3 cannot skip the city tasks
+MOBILE_CONTROL_CHECK M9.3 city task 0
+MOBILE_CONTROL_CHECK M9.3 city task 1
+MOBILE_CONTROL_CHECK M9.3 action OVERRIDE expected OVERRIDE
+MOBILE_CONTROL_CHECK extraction cannot be triggered twice
+MOBILE_CONTROL_CHECK M9.3 encounter count 12 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M9.3 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M9.4 checkpoint entry
+MOBILE_CONTROL_CHECK M9.4 player in frame (0.50, 0.39, 15.96)
+MOBILE_CONTROL_CHECK M9.4 disk checkpoint
+MOBILE_CONTROL_CHECK M9.4 action EXTRACT expected EXTRACT
+MOBILE_CONTROL_CHECK extraction cannot be triggered twice
+MOBILE_CONTROL_CHECK M9.4 encounter count 14 hp 100 position (240.00, 1.05, 82.00) state Won
+MOBILE_CONTROL_CHECK M9.4 exit, state Won z=82
+MOBILE_CONTROL_CHECK stars 9
+MOBILE_CONTROL_CHECK M10 runway
+MOBILE_CONTROL_CHECK runway requires all objectives
+MOBILE_CONTROL_CHECK depot card saved
+MOBILE_CONTROL_CHECK gate blocks early boarding
+MOBILE_CONTROL_CHECK board plane
+MOBILE_CONTROL_CHECK assisted takeoff
+MOBILE_CONTROL_CHECK flight commands and lock
+MOBILE_CONTROL_CHECK next wave and steering
+MOBILE_CONTROL_CHECK gate applies once
+MOBILE_CONTROL_CHECK midway autosave
+MOBILE_CONTROL_CHECK resume in flight
+MOBILE_CONTROL_CHECK ace stays defeated through late waves
+MOBILE_CONTROL_CHECK missed rings never block approach
+MOBILE_CONTROL_CHECK missed approach redirects
+MOBILE_CONTROL_CHECK landing corridor via steering
+MOBILE_CONTROL_CHECK touchdown completes chapter
+MOBILE_CONTROL_CHECK ten mission round trip
+MOBILE_CONTROL_CHECK replay retains unlocks and scores
+
+
+Windows build and release limits
+
+Unity built the development QA player and a standalone non-development player from the same game source with BuildOptions.None for the latter. The full scripted run and fixtures used the QA player. The packaged Windows player started under Direct3D 11, initialized input and exited with code 0 on a close request. The first smoke session had no visible window handle and was stopped by the harness. The second session used the hidden Unity window to request a normal shutdown. No runtime exception appeared in either log. The production player assembly lacks the MobileControlCheck type. The compiler logged CS0618 obsolete API warnings.
+
+The first control attempt ran before the joystick had layout bounds. A cold retry passed, then the final fixture was updated to wait for layout and passed all 47 checks. The original touch size assertions are intact.
+
+The source archive includes the original Unity project settings. Unity normalized whitespace in Eclipse.png.meta and appended two renderer settings references to its isolated build copy. The original production settings and asset metadata were preserved. No Android package was made in this pass.

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breakout · Visual review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111d29;color:#edf4f7;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1260px;padding:24px 4vw;margin:auto}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h1{font-size:clamp(24px,4vw,44px);margin:8px 0;letter-spacing:-.04em}small{letter-spacing:.14em;color:#8edcd4;text-transform:uppercase;font-weight:700}p{color:#aec2d2}
+select,button{padding:12px 16px;font:inherit;background:#263747;color:white;border:1px solid #496174;border-radius:8px;cursor:pointer}
+select{max-width:100%}button:hover,button[aria-pressed=true]{background:#97e4d5;color:#092129}
+#stage{position:relative;overflow:hidden;border-radius:12px;aspect-ratio:1066/500;background:#1c3242;margin:18px 0}
+#stage img{width:100%;height:100%;position:absolute;inset:0;display:block}
+#old{clip-path:inset(0 50% 0 0)}
+#bar{position:absolute;top:0;bottom:0;width:3px;background:white;left:50%;box-shadow:0 0 7px #102135}
+label{font-size:13px;position:absolute;top:12px;left:12px;background:#0a2235db;padding:5px 10px;border-radius:5px}
+label+label{left:auto;right:12px}input{width:100%;accent-color:#8edcd4;cursor:ew-resize}
+#plates{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}a{color:#d6e6ee;text-decoration:none}a img{width:100%;border-radius:6px;display:block;margin-bottom:4px}
+</style></head>
+<body><main><header><small>Breakout / Chapter 01</small><small>Unity · 14 Dec 2026</small></header>
+<h1>Visual review</h1>
+<nav><select aria-label="Select scene" id="scene"></select><div class="row"><button id="prev">←</button><button id="next">→</button></div></nav>
+<section id="stage"><img id="fresh" alt="Updated scene"><img id="old" alt="Previous version"><div id="bar"></div><label>Before</label><label>After</label></section>
+<input id="wipe" type="range" min="0" max="100" value="50" aria-label="Reveal before and after">
+<div class="row"><button data-at="100">Before</button><button data-at="50">Compare</button><button data-at="0">After</button></div>
+<p>Drag the slider to compare the same locations. Camera perspectives differ. These staged Unity renders omit the touch interface.</p>
+<h2>Details and motion</h2><section id="plates"></section>
+<script>
+const byId=id=>document.getElementById(id),scene=byId('scene'),wipe=byId('wipe')
+const scenes=['01  Breakout','02  Operation Lifeline','03  River of Fury','04  The Lost Jungle','05  Edge of Death','06  Midnight Express','07  Dust Storm','08  Underground Zero','09  City Under Siege','10  Wings of Freedom · Airfield','10  Wings of Freedom · Flight']
+scenes.forEach((name,i)=>scene.add(new Option(name,i)))
+function draw(){
+ const x=+wipe.value
+ byId('old').style.clipPath='inset(0 '+(100-x)+'% 0 0)'
+ byId('bar').style.left=x+'%'
+ document.querySelectorAll('#stage label').forEach((label,i)=>label.hidden=i?x>86:x<14)
+ document.querySelectorAll('[data-at]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.at===x))
+}
+function load(i){
+ scene.selectedIndex=(i+scenes.length)%scenes.length
+ const file='/route-'+scene.value+'.png'
+ byId('fresh').src='After'+file
+ byId('old').src='Before'+file
+ draw()
+}
+byId('prev').onclick=()=>load(scene.selectedIndex-1)
+byId('next').onclick=()=>load(scene.selectedIndex+1)
+scene.onchange=()=>load(scene.selectedIndex)
+wipe.oninput=draw
+document.querySelectorAll('[data-at]').forEach(b=>b.onclick=()=>{wipe.value=b.dataset.at;draw()})
+const details=['Trail pack','Convoy','River channel','City rooftops','Flooded lab','Jungle canopy','Mountain pass','Flight approach','Camera behind cargo','Courtyard','Rail tunnel','Running','Jump','Rope bridge','Climb']
+details.forEach((name,i)=>{
+ const a=document.createElement('a'),img=new Image()
+ a.href=img.src='After/route-'+(11+i)+'.png'
+ img.loading='lazy'
+ img.alt=name
+ a.append(img,document.createTextNode(name))
+ byId('plates').append(a)
+})
+load(2)
+</script></main></body></html>

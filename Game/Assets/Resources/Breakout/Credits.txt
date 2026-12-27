@@ -1,0 +1,10 @@
+BREAKOUT RUNTIME ASSET CREDITS
+
+Map.png, Portrait.png, Paving.png: original AI-generated images made with the built-in image_gen tool on 2026-12-10. Map is an edit of the approved concept; other two images are new generations. Exact prompts are in Design/Mission-1-Visual-Review/Runtime Asset Prompts.json. No command-line image generation was used.
+
+Voice/fight.ogg and Voice/victory.ogg: Kenney Voiceover Pack: Fighter. victory.ogg is the original you_win.ogg, renamed for the game cue. CC0 license is included alongside the assets. Professional voice actor source statement and download:
+https://opengameart.org/content/voiceover-pack-fighter-40-taunts
+https://opengameart.org/sites/default/files/kenney_voiceoverFighter.zip
+https://kenney.nl/assets/voiceover-pack-fighter
+
+Architecture, character geometry, animations, UI icons, music and effects: project-authored procedural assets. Map painting is a stylized route illustration; chapter buttons and current player marker are live Unity UI.

@@ -1,0 +1,41 @@
+BREAKOUT    /    CHAPTER 1    /    ANDROID 1.0.1
+
+Install Breakout-v1.0.1.apk on a 64-bit ARM Android device running Android 8 or later.
+This release is a separate app from the earlier prototype. Its progress starts fresh.
+The Android App Bundle is for Play Console. It cannot be installed by tapping it.
+
+TOUCH CONTROLS
+Push the left stick to the rim to sprint. Slide around the rim to change direction.
+Hold the large teal crosshair to attack. Before collecting a weapon, use the fist.
+The yellow action appears near a pickup, gate, terminal or aircraft.
+Use the arrow to dodge. Pinch on open ground to zoom. Tap ? for the current hint.
+
+At three rounds or less, the ammo count changes color. When empty, tap the pulsing
+reload button and watch the ring fill. Holding fire also reloads if reserves remain.
+When both counts are zero, REFILL AMMO restores 12 rounds plus 48 in reserve.
+After five seconds without injury, recover four HP per second up to 80 HP.
+Use health pickups to reach 100. The aircraft has its own hull and missile supply.
+
+MISSION 01    BREAKOUT
+Escape the alley, collect the guard's weapon and choose a route to the gate.
+Survive the courtyard and defeat the Captain. Bonuses for 5:00 or less and no retry.
+
+MISSION 02    OPERATION LIFELINE
+Reach POWER without triggering the alarm for a bonus star. Finish in 10:00 for another.
+Orange sparks mean live water. Isolate FEED, route power to BRIDGE and raise the deck.
+Wait for green lights before crossing. Scan the manifest to find the pilot, collect
+the officer's card and use the crane against the Warden. Escape before lockdown.
+
+MISSION 03    WINGS OF FREEDOM
+Secure the runway, take the card, open the gate and board. Steer and change altitude
+with the stick. Hold the crosshair to fire. Wait for LOCKED to use MISSILE.
+FLARE counters missiles, ROLL evades and BOOST adds speed. At the radar zone, fly
+below 38 m or west of the blue beacons. Defeat the Ace and follow the Haven marker.
+Center the aircraft below 25 m, release steering and tap LAND.
+Earn bonuses for finishing in 9:00 and landing with at least half the hull remaining.
+
+Complete any mission for one star. The other two stars are independent.
+Use MISSION MAP to revisit unlocked missions. Replay keeps best times, scores and stars.
+Music, sound effects, vibration and the frame rate setting are saved on this device.
+
+Characters and voice cues by Kenney (CC0). See the in-project asset credits for details.

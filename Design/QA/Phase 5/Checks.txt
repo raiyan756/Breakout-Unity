@@ -1,0 +1,584 @@
+-- campaign --
+STEP 1.0 t=0.0 Escape wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Leave the alley
+STEP 1.0 t=1.3 Guard wp=0 hero=(0.0, 1.0, 14.2) hp=100 obj=Disarm the guard
+STOP 1.0 t=2.6 Guard wp=0 hero=(0.0, 1.0, 16.4) hp=89 obj=Disarm the guard stick=(0.00, 1.00) prompt= notice=Disarm the guard
+STEP 1.0 t=4.5 Weapon wp=0 hero=(0.0, 1.0, 16.4) hp=78 obj=Collect the weapon
+STEP 1.1 t=4.5 Route wp=2 hero=(0.0, 1.0, 16.6) hp=100 obj=Choose your route
+STEP 1.1 t=6.8 Route wp=3 hero=(-11.7, 1.0, 24.8) hp=100 obj=Choose your route
+STEP 1.1 t=10.6 Ambush wp=3 hero=(-11.9, 1.0, 49.1) hp=100 obj=Survive the ambush
+STEP 1.1 t=16.7 Terminal wp=3 hero=(-10.3, 1.0, 53.2) hp=82 obj=Activate the gate
+STEP 1.1 t=20.1 Defense wp=3 hero=(4.8, 1.0, 67.8) hp=82 obj=Hold the courtyard
+LOST 1.1 t=28.5 Defense wp=3 hero=(4.8, 1.0, 67.8) hp=0 obj=Hold the courtyard stage=Lost msg=Ammo replenished
+STEP 1.1 t=28.5 Route wp=2 hero=(0.0, 1.0, 25.0) hp=100 obj=Choose your route
+STEP 1.1 t=30.3 Route wp=3 hero=(-11.7, 1.0, 25.0) hp=100 obj=Choose your route
+STEP 1.1 t=34.0 Ambush wp=3 hero=(-11.8, 1.0, 49.0) hp=100 obj=Survive the ambush
+STEP 1.1 t=40.2 Terminal wp=3 hero=(-10.1, 1.0, 53.2) hp=82 obj=Activate the gate
+STEP 1.1 t=43.5 Defense wp=3 hero=(4.7, 1.0, 67.8) hp=82 obj=Hold the courtyard
+STEP 1.1 t=57.4 Opening wp=3 hero=(0.0, 1.0, 71.0) hp=1 obj=Gate opening
+STEP 1.2 t=59.4 Captain wp=0 hero=(0.0, 1.0, 74.0) hp=100 obj=Defeat the Captain
+STEP 1.2 t=78.4 Exit wp=0 hero=(-1.1, 1.0, 101.6) hp=59 obj=Reach the escape point
+RESULT 1 Won seconds=84.1 losses=1 refills=3 stalls=1 off=0.00 hidden=0.07 longest=0.07 angle=2.80 flips=0 jump=0.99 overlap=0/2522 max=0.00 npcs=0 
+STEP 2.0 t=0.0 Infiltrate wp=0 hero=(0.0, 1.0, 4.0) hp=100 obj=Reach the power station
+STEP 2.0 t=2.1 Infiltrate wp=1 hero=(-15.2, 1.0, 4.0) hp=100 obj=Reach the power station
+STEP 2.0 t=5.8 Power wp=1 hero=(-15.9, 1.0, 29.2) hp=100 obj=Isolate the water feed
+STEP 2.0 t=8.0 Bridge wp=1 hero=(-2.0, 1.0, 31.6) hp=100 obj=Bridge deploying
+STEP 2.1 t=10.0 Cargo wp=5 hero=(1.5, 1.0, 31.2) hp=100 obj=Cross the cargo yard
+STEP 2.1 t=15.8 Cargo wp=6 hero=(-16.8, 1.0, 53.0) hp=91 obj=Cross the cargo yard
+STEP 2.1 t=21.5 Cargo wp=7 hero=(-17.0, 1.0, 61.0) hp=10 obj=Cross the cargo yard
+STEP 2.1 t=22.7 Cargo wp=8 hero=(-17.0, 1.0, 68.8) hp=10 obj=Cross the cargo yard
+LOST 2.1 t=24.5 Cargo wp=8 hero=(-17.0, 1.0, 73.0) hp=0 obj=Cross the cargo yard stage=Lost msg=Ammo replenished
+STEP 2.1 t=24.5 Cargo wp=5 hero=(0.0, 1.0, 52.0) hp=100 obj=Cross the cargo yard
+STEP 2.1 t=27.1 Cargo wp=6 hero=(-16.8, 1.0, 53.0) hp=100 obj=Cross the cargo yard
+STEP 2.1 t=28.3 Cargo wp=7 hero=(-17.0, 1.0, 60.9) hp=100 obj=Cross the cargo yard
+STEP 2.1 t=29.5 Cargo wp=8 hero=(-17.0, 1.0, 68.8) hp=100 obj=Cross the cargo yard
+STEP 2.1 t=31.3 Cargo wp=9 hero=(-17.0, 1.0, 73.0) hp=100 obj=Cross the cargo yard
+STEP 2.1 t=33.0 Manifest wp=9 hero=(-17.0, 1.0, 84.0) hp=100 obj=Scan the cargo manifest
+STEP 2.1 t=36.3 Keycard wp=9 hero=(3.7, 1.0, 85.0) hp=100 obj=Recover the officer's keycard
+STEP 2.1 t=62.6 Rescue wp=9 hero=(-2.2, 1.0, 91.7) hp=73 obj=Free the pilot · B7
+STEP 2.2 t=63.1 Warden wp=16 hero=(-0.6, 1.0, 94.5) hp=100 obj=Collect the crane remote
+STEP 2.3 t=78.6 Escape wp=20 hero=(-2.6, 1.0, 124.3) hp=100 obj=Escape lockdown · 32s
+STEP 2.3 t=82.5 Escape wp=21 hero=(6.5, 1.0, 147.8) hp=100 obj=Escape lockdown · 29s
+STEP 2.3 t=83.1 Escape wp=22 hero=(5.5, 1.0, 151.3) hp=100 obj=Escape lockdown · 28s
+STEP 2.3 t=84.0 Escape wp=23 hero=(0.2, 1.0, 153.2) hp=100 obj=Escape lockdown · 27s
+STEP 2.3 t=84.8 Escape wp=24 hero=(0.0, 1.0, 158.8) hp=100 obj=Escape lockdown · 26s
+STEP 2.3 t=86.8 Escape wp=25 hero=(3.4, 1.0, 169.9) hp=100 obj=Escape lockdown · 24s
+STEP 2.3 t=87.3 Escape wp=26 hero=(0.2, 1.0, 171.2) hp=100 obj=Escape lockdown · 24s
+STEP 2.3 t=88.2 Escape wp=27 hero=(0.0, 1.0, 176.8) hp=100 obj=Escape lockdown · 23s
+STEP 2.3 t=89.6 Escape wp=28 hero=(4.0, 1.0, 184.5) hp=100 obj=Escape lockdown · 22s
+STEP 2.3 t=90.2 Escape wp=29 hero=(0.3, 1.0, 186.1) hp=100 obj=Escape lockdown · 21s
+STEP 2.3 t=91.1 Escape wp=30 hero=(0.0, 1.0, 191.8) hp=100 obj=Escape lockdown · 20s
+RESULT 2 Won seconds=92.2 losses=1 refills=3 stalls=0 off=0.00 hidden=0.00 longest=0.00 angle=2.80 flips=0 jump=0.95 overlap=0/2766 max=0.00 npcs=0 
+STEP 3.0 t=0.0 PIER wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Secure the launch
+STEP 3.1 t=11.5 BUOY RUN wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Pass the shoals
+STEP 3.2 t=31.3 FREIGHTER wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Find the side channel
+STEP 3.3 t=55.0 DELTA wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Beach at the jungle
+RESULT 3 Won seconds=82.7 losses=0 refills=0 stalls=0 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.37 overlap=0/346 max=0.00 npcs=0 
+STEP 4.0 t=0.0 TRACKS wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Read tracks   0 / 3
+STEP 4.1 t=14.1 WINCH wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Release locks   0 / 2
+STOP 4.1 t=32.4 WINCH wp=0 hero=(5.0, 1.0, 65.3) hp=78 obj=Lowering bridge stick=(0.01, 1.00) prompt= notice=Both locks open. Reach the winch.
+STEP 4.2 t=33.0 FALLS wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the bridge
+STEP 4.3 t=44.1 RIDGE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Find the Hunter
+RESULT 4 Won seconds=72.6 losses=0 refills=0 stalls=1 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.38 overlap=0/2178 max=0.00 npcs=0 
+STEP 5.0 t=0.0 CLIFF wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Cross the broken ridge
+STEP 5.1 t=7.4 PASS wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Find the climber
+STEP 5.2 t=20.6 CABLE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the zipline
+STEP 5.3 t=35.6 STATION wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Outrun the avalanche
+RESULT 5 Won seconds=45.8 losses=0 refills=0 stalls=0 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.45 overlap=0/1375 max=0.00 npcs=0 
+STEP 6.0 t=0.0 COACH 8 wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Find the key carrier
+STEP 6.1 t=10.2 SLEEPER wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Passengers safe   0 / 3
+STEP 6.2 t=23.6 COUPLING wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Release locks   0 / 2
+STOP 6.2 t=35.9 COUPLING wp=0 hero=(-0.6, 1.0, 57.5) hp=73 obj=Rear cars released stick=(-0.16, 0.99) prompt= notice=Both locks free. Reach the coupler.
+STEP 6.3 t=36.7 ENGINE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the engine
+STOP 6.3 t=65.3 ENGINE wp=0 hero=(0.1, 1.0, 63.4) hp=91 obj=Stopping the express stick=(-0.02, 1.00) prompt= notice=Conductor   /   ENGINE
+RESULT 6 Won seconds=66.8 losses=0 refills=0 stalls=2 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=1.38 overlap=0/2005 max=0.00 npcs=0 
+STEP 7.0 t=0.0 DEPOT wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Collect fuel
+STEP 7.1 t=15.3 SALT FLATS wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Break through the convoy
+STEP 7.2 t=34.3 SANDSTORM wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Follow the road lamps
+STEP 7.3 t=58.0 SHELTER wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the bunker
+RESULT 7 Won seconds=81.6 losses=0 refills=0 stalls=0 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.44 overlap=0/459 max=0.00 npcs=0 
+STEP 8.0 t=0.0 POWER wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Restore power   0 / 2
+STEP 8.1 t=14.0 RELAY wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Relays   0 / 3
+STEP 8.2 t=30.3 PUMP wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Open the blue valve
+STOP 8.2 t=42.7 PUMP wp=0 hero=(2.5, 1.0, 73.4) hp=100 obj=Draining the lab stick=(0.17, 0.99) prompt= notice=Air restored. Sprint past the last pipe.
+STEP 8.3 t=43.5 WARD wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Free your brother
+STOP 8.3 t=86.0 WARD wp=0 hero=(-4.1, 1.0, 69.5) hp=80 obj=Cell open stick=(-0.34, 0.94) prompt= notice=Sentinel   /   WARD
+RESULT 8 Won seconds=86.8 losses=0 refills=0 stalls=2 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.22 overlap=0/2603 max=0.00 npcs=0 
+STEP 9.0 t=0.0 PLAZA wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Civilians safe   0 / 3
+STEP 9.1 t=20.0 SKYBRIDGE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Cross the roofs
+STOP 9.1 t=26.1 SKYBRIDGE wp=0 hero=(-4.1, 1.0, 34.4) hp=100 obj=Clear this rooftop stick=(-0.95, 0.32) prompt= notice=Checkpoint   /   SKYBRIDGE
+STEP 9.2 t=32.5 GARAGE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Stop traffic   0 / 2
+STOP 9.2 t=53.1 GARAGE wp=0 hero=(-3.3, 1.0, 69.5) hp=15 obj=Gate opening stick=(-0.27, 0.96) prompt= notice=Traffic diverted ahead.
+STEP 9.3 t=53.6 HELIPAD wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Face Commander Voss
+STOP 9.3 t=85.5 HELIPAD wp=0 hero=(0.2, 1.0, 79.3) hp=37 obj=Pilot has your brother stick=(-0.07, 1.00) prompt= notice=Commander Voss   /   HELIPAD
+RESULT 9 Won seconds=87.4 losses=0 refills=0 stalls=3 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.40 overlap=0/2622 max=0.00 npcs=0 
+STEP 10.0 t=0.0 Entry wp=0 hero=(0.0, 1.0, 4.0) hp=100 obj=Secure runway · 18 / 18 hostiles
+STEP 10.0 t=20.1 Depot wp=0 hero=(-8.4, 1.0, 7.0) hp=82 obj=Clear the access depot (6)
+STEP 10.0 t=46.0 Card wp=0 hero=(-8.8, 1.0, 41.9) hp=71 obj=Collect the hangar access card
+STEP 10.1 t=49.6 Hangar wp=4 hero=(3.6, 1.0, 54.6) hp=100 obj=Defeat hangar defenders (6)
+STEP 10.1 t=81.3 Board wp=4 hero=(4.0, 1.0, 85.7) hp=91 obj=Board the fighter on the runway
+STEP 10.2 t=84.0 Takeoff wp=0 hero=(0.6, 1.0, 99.2) hp=240 obj=Runway departure · assisted takeoff
+STEP 10.2 t=90.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=240 obj=Haven airstrip · 6000 m
+STEP 10.3 t=173.4 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=240 obj=Radar · fly low or go west
+STEP 10.3 t=250.4 Approach wp=0 hero=(0.6, 1.0, 99.2) hp=73 obj=Haven · 420 m · MOVE LEFT
+STEP 10.3 t=261.7 Landing wp=0 hero=(0.6, 1.0, 99.2) hp=73 obj=Landing assist · touchdown
+RESULT 10 Won seconds=270.6 losses=0 refills=4 stalls=0 off=0.00 hidden=0.00 longest=0.00 angle=1.24 flips=0 jump=1.40 overlap=0/2520 max=0.00 npcs=0 travel=6001.132 shots=448 missiles=30 waves=13
+FINISH 1-10
+-- controls --
+MOBILE_CONTROL_CHECK joystick bounds (x:38.00, y:460.00, width:184.00, height:184.00) lower inset 76
+MOBILE_CONTROL_CHECK touch target attack
+MOBILE_CONTROL_CHECK touch target interact
+MOBILE_CONTROL_CHECK touch target dodge
+MOBILE_CONTROL_CHECK touch target reload
+MOBILE_CONTROL_CHECK touch target melee
+MOBILE_CONTROL_CHECK captured joystick turns outside ring while firing (0.00, 1.00)
+MOBILE_CONTROL_CHECK captured joystick turns outside ring while firing (1.00, 0.00)
+MOBILE_CONTROL_CHECK captured joystick turns outside ring while firing (0.00, -1.00)
+MOBILE_CONTROL_CHECK captured joystick turns outside ring while firing (-1.00, 0.00)
+MOBILE_CONTROL_CHECK move plus fire does not activate pinch
+MOBILE_CONTROL_CHECK cancel releases joystick and attack
+MOBILE_CONTROL_CHECK slow movement uses speed-matched walk
+MOBILE_CONTROL_CHECK run stays animated after repeated cycles
+MOBILE_CONTROL_CHECK running legs continue moving instead of freezing
+MOBILE_CONTROL_CHECK releasing movement returns to idle
+MOBILE_CONTROL_CHECK bullet trail remains visible beyond old 60ms lifetime
+MOBILE_CONTROL_CHECK bullet trails clean themselves up
+MOBILE_CONTROL_CHECK M2 opening reduced from six guards to five
+MOBILE_CONTROL_CHECK M2 waits for detection at spawn
+MOBILE_CONTROL_CHECK nearby player behind guard is not automatically detected
+MOBILE_CONTROL_CHECK solid cover blocks first detection
+MOBILE_CONTROL_CHECK guard spots and fires when player is in clear view
+MOBILE_CONTROL_CHECK cargo squad also reduced modestly
+MOBILE_CONTROL_CHECK damage prevents immediate healing
+MOBILE_CONTROL_CHECK pause freezes regeneration
+MOBILE_CONTROL_CHECK four HP after one second of recovery
+MOBILE_CONTROL_CHECK new hit interrupts healing
+MOBILE_CONTROL_CHECK recovery caps at eighty
+MOBILE_CONTROL_CHECK medical health above cap preserved
+MOBILE_CONTROL_CHECK reserve uses timed reload
+MOBILE_CONTROL_CHECK reload transfers remaining rounds
+MOBILE_CONTROL_CHECK empty refill works
+MOBILE_CONTROL_CHECK checkpoint and time survive disk round trip
+MOBILE_CONTROL_CHECK boarding checkpoint restores flight
+MOBILE_CONTROL_CHECK final landing opens chapter results
+MOBILE_CONTROL_CHECK replay resets run and preserves best score
+MOBILE_CONTROL_CHECK weaker replay preserves stars and best time
+MOBILE_CONTROL_CHECK retry loses only M1 challenge star
+MOBILE_CONTROL_CHECK alarm loses only M2 challenge star
+MOBILE_CONTROL_PASSED checks=40
+-- regression3 --
+MOBILE_CONTROL_CHECK flight and river records are independent
+MOBILE_CONTROL_CHECK map slot 1
+MOBILE_CONTROL_CHECK map slot 2
+MOBILE_CONTROL_CHECK map slot 3
+MOBILE_CONTROL_CHECK map slot 4
+MOBILE_CONTROL_CHECK map slot 5
+MOBILE_CONTROL_CHECK map slot 6
+MOBILE_CONTROL_CHECK map slot 7
+MOBILE_CONTROL_CHECK map slot 8
+MOBILE_CONTROL_CHECK map slot 9
+MOBILE_CONTROL_CHECK map slot 10
+MOBILE_CONTROL_CHECK steady perspective 1
+MOBILE_CONTROL_CHECK closer zoom 1
+MOBILE_CONTROL_CHECK camera rise capped at gate or container 1 0
+MOBILE_CONTROL_CHECK moving camera framing 1 0.3773818
+MOBILE_CONTROL_CHECK steady perspective 2
+MOBILE_CONTROL_CHECK closer zoom 2
+MOBILE_CONTROL_CHECK camera rise capped at gate or container 2 2.799673
+MOBILE_CONTROL_CHECK moving camera framing 2 0.09027953
+MOBILE_CONTROL_CHECK look over container
+MOBILE_CONTROL_CHECK pinch finger handoff
+MOBILE_CONTROL_CHECK start 3 in order
+MOBILE_CONTROL_CHECK map returns to 3
+MOBILE_CONTROL_CHECK M3.1 checkpoint entry
+MOBILE_CONTROL_CHECK M3.1 player in frame (0.51, 0.38, 16.05)
+MOBILE_CONTROL_CHECK M3.1 disk checkpoint
+MOBILE_CONTROL_CHECK M3.1 action BOARD expected BOARD
+MOBILE_CONTROL_CHECK M3.1 encounter count 4 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M3.1 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M3.2 checkpoint entry
+MOBILE_CONTROL_CHECK M3.2 player in frame (0.50, 0.22, 17.76)
+MOBILE_CONTROL_CHECK M3.2 disk checkpoint
+MOBILE_CONTROL_CHECK M3.2 retry
+MOBILE_CONTROL_CHECK boat surge
+MOBILE_CONTROL_CHECK boat pause freezes boost
+MOBILE_CONTROL_CHECK brake cancels surge and preserves cooldown
+MOBILE_CONTROL_CHECK repair restores hull and boost
+MOBILE_CONTROL_CHECK repair only collected once
+MOBILE_CONTROL_CHECK slide off shoal once (-2.73, 1.04, 26.83) hp 85
+MOBILE_CONTROL_CHECK M3.2 encounter count 4 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M3.2 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M3.3 checkpoint entry
+MOBILE_CONTROL_CHECK M3.3 player in frame (0.50, 0.22, 17.76)
+MOBILE_CONTROL_CHECK M3.3 disk checkpoint
+MOBILE_CONTROL_CHECK freighter blocks crossfire
+MOBILE_CONTROL_CHECK left channel remains open
+MOBILE_CONTROL_CHECK bow impact slides out of freighter path
+MOBILE_CONTROL_CHECK M3.3 encounter count 5 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M3.3 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M3.4 checkpoint entry
+MOBILE_CONTROL_CHECK M3.4 player in frame (0.50, 0.22, 17.76)
+MOBILE_CONTROL_CHECK M3.4 disk checkpoint
+MOBILE_CONTROL_CHECK Barracuda shield cycle and second phase
+MOBILE_CONTROL_CHECK missed landing stays playable until centered
+MOBILE_CONTROL_CHECK M3.4 encounter count 4 hp 100 position (243.97, 1.04, 180.00) state Won
+MOBILE_CONTROL_CHECK M3.4 exit, state Won z=180
+MOBILE_CONTROL_CHECK stars 3
+MOBILE_CONTROL_CHECK start 4 in order
+MOBILE_CONTROL_CHECK map returns to 4
+MOBILE_CONTROL_CHECK M4.1 checkpoint entry
+MOBILE_CONTROL_CHECK M4.1 player in frame (0.51, 0.37, 16.13)
+MOBILE_CONTROL_CHECK M4.1 disk checkpoint
+MOBILE_CONTROL_CHECK M4.1 cannot skip trail tasks
+MOBILE_CONTROL_CHECK M4.1 out of order ignored
+MOBILE_CONTROL_CHECK M4.1 marked task 0
+MOBILE_CONTROL_CHECK M4.1 repeated tap ignored 0
+MOBILE_CONTROL_CHECK M4.1 marked task 1
+MOBILE_CONTROL_CHECK M4.1 repeated tap ignored 1
+MOBILE_CONTROL_CHECK M4.1 marked task 2
+MOBILE_CONTROL_CHECK M4.1 repeated tap ignored 2
+MOBILE_CONTROL_CHECK M4.1 action TRACK expected TRACK
+MOBILE_CONTROL_CHECK M4.1 encounter count 4 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M4.1 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M4.2 checkpoint entry
+MOBILE_CONTROL_CHECK M4.2 player in frame (0.51, 0.37, 16.14)
+MOBILE_CONTROL_CHECK M4.2 disk checkpoint
+MOBILE_CONTROL_CHECK M4.2 retry
+MOBILE_CONTROL_CHECK M4.2 cannot skip trail tasks
+MOBILE_CONTROL_CHECK M4.2 out of order ignored
+MOBILE_CONTROL_CHECK M4.2 marked task 0
+MOBILE_CONTROL_CHECK M4.2 repeated tap ignored 0
+MOBILE_CONTROL_CHECK M4.2 marked task 1
+MOBILE_CONTROL_CHECK M4.2 repeated tap ignored 1
+MOBILE_CONTROL_CHECK M4.2 action LOWER expected LOWER
+MOBILE_CONTROL_CHECK bridge lowering pauses and ignores duplicate input
+MOBILE_CONTROL_CHECK M4.2 encounter count 5 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M4.2 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M4.3 checkpoint entry
+MOBILE_CONTROL_CHECK M4.3 player in frame (0.51, 0.37, 16.14)
+MOBILE_CONTROL_CHECK M4.3 disk checkpoint
+MOBILE_CONTROL_CHECK bank slip and recovery
+MOBILE_CONTROL_CHECK trunk prompt
+MOBILE_CONTROL_CHECK sprint under trunk
+MOBILE_CONTROL_CHECK flood catches idle player
+MOBILE_CONTROL_CHECK both bank guards arrive
+MOBILE_CONTROL_CHECK bank guard stays off water
+MOBILE_CONTROL_CHECK bank guard stays off water
+MOBILE_CONTROL_CHECK flood stops below high ground Unarmed Retry this section. Sprint over the bridge. Duck at the trunk. Reach the flags before the flood.
+MOBILE_CONTROL_CHECK M4.3 action CLIMB expected CLIMB
+MOBILE_CONTROL_CHECK M4.3 climbing blocks repeat input
+MOBILE_CONTROL_CHECK M4.3 climb pauses
+MOBILE_CONTROL_CHECK M4.3 encounter count 2 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M4.3 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M4.4 checkpoint entry
+MOBILE_CONTROL_CHECK M4.4 player in frame (0.51, 0.37, 16.14)
+MOBILE_CONTROL_CHECK M4.4 disk checkpoint
+MOBILE_CONTROL_CHECK Hunter moves, marks, then rushes
+MOBILE_CONTROL_CHECK M4.4 action SEARCH expected SEARCH
+MOBILE_CONTROL_CHECK M4.4 encounter count 5 hp 74 position (244.00, 1.05, 73.00) state Won
+MOBILE_CONTROL_CHECK M4.4 exit, state Won z=73
+MOBILE_CONTROL_CHECK stars 4
+MOBILE_CONTROL_CHECK start 5 in order
+MOBILE_CONTROL_CHECK map returns to 5
+MOBILE_CONTROL_CHECK M5.1 checkpoint entry
+MOBILE_CONTROL_CHECK M5.1 player in frame (0.50, 0.31, 18.22)
+MOBILE_CONTROL_CHECK M5.1 disk checkpoint
+MOBILE_CONTROL_CHECK jump requires marked lane
+MOBILE_CONTROL_CHECK ledge catch penalizes once
+MOBILE_CONTROL_CHECK jump visible
+MOBILE_CONTROL_CHECK jump pause and duplicate tap
+MOBILE_CONTROL_CHECK jump crosses ravine
+MOBILE_CONTROL_CHECK guard stays on its shelf
+MOBILE_CONTROL_CHECK cannot strand a guard across a gap
+MOBILE_CONTROL_CHECK M5.1 action HOOK IN expected HOOK IN
+MOBILE_CONTROL_CHECK M5.1 encounter count 2 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M5.1 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M5.2 checkpoint entry
+MOBILE_CONTROL_CHECK M5.2 player in frame (0.50, 0.31, 18.23)
+MOBILE_CONTROL_CHECK M5.2 disk checkpoint
+MOBILE_CONTROL_CHECK M5.2 retry
+MOBILE_CONTROL_CHECK rock warning precedes impact
+MOBILE_CONTROL_CHECK one impact per rolling rock
+MOBILE_CONTROL_CHECK rescue required
+MOBILE_CONTROL_CHECK rescue and recovery once
+MOBILE_CONTROL_CHECK M5.2 action CLIMB expected CLIMB
+MOBILE_CONTROL_CHECK M5.2 climbing blocks repeat input
+MOBILE_CONTROL_CHECK M5.2 climb pauses
+MOBILE_CONTROL_CHECK M5.2 encounter count 3 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M5.2 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M5.3 checkpoint entry
+MOBILE_CONTROL_CHECK M5.3 player in frame (0.50, 0.31, 18.23)
+MOBILE_CONTROL_CHECK M5.3 disk checkpoint
+MOBILE_CONTROL_CHECK zipline latch
+MOBILE_CONTROL_CHECK zipline catches both misses once 52
+MOBILE_CONTROL_CHECK restart resets cable state
+MOBILE_CONTROL_CHECK M5.3 action ZIPLINE expected ZIPLINE
+MOBILE_CONTROL_CHECK cable input locked while paused
+MOBILE_CONTROL_CHECK cleared both cable gates
+MOBILE_CONTROL_CHECK M5.3 encounter count 2 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M5.3 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M5.4 checkpoint entry
+MOBILE_CONTROL_CHECK M5.4 player in frame (0.50, 0.31, 18.23)
+MOBILE_CONTROL_CHECK M5.4 disk checkpoint
+MOBILE_CONTROL_CHECK M5.4 avalanche catches idle player
+MOBILE_CONTROL_CHECK snow gantry duck
+MOBILE_CONTROL_CHECK clear low gantry
+MOBILE_CONTROL_CHECK safe beyond station flags
+MOBILE_CONTROL_CHECK M5.4 action BOARD expected BOARD
+MOBILE_CONTROL_CHECK M5.4 encounter count 0 hp 100 position (240.00, 1.05, 76.00) state Won
+MOBILE_CONTROL_CHECK M5.4 exit, state Won z=76
+MOBILE_CONTROL_CHECK stars 5
+MOBILE_CONTROL_CHECK start 6 in order
+MOBILE_CONTROL_CHECK map returns to 6
+MOBILE_CONTROL_CHECK M6.1 checkpoint entry
+MOBILE_CONTROL_CHECK M6.1 player in frame (0.50, 0.29, 14.40)
+MOBILE_CONTROL_CHECK M6.1 disk checkpoint
+MOBILE_CONTROL_CHECK tunnel prompt
+MOBILE_CONTROL_CHECK passes moving signal
+MOBILE_CONTROL_CHECK one signal hit while stationary 78
+MOBILE_CONTROL_CHECK M6.1 cannot skip coach objectives
+MOBILE_CONTROL_CHECK M6.1 action TAKE 0 actual TAKE
+MOBILE_CONTROL_CHECK M6.1 completed task 0 once
+MOBILE_CONTROL_CHECK M6.1 action UNLOCK expected UNLOCK
+MOBILE_CONTROL_CHECK M6.1 encounter count 4 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M6.1 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M6.2 checkpoint entry
+MOBILE_CONTROL_CHECK M6.2 player in frame (0.50, 0.29, 14.41)
+MOBILE_CONTROL_CHECK M6.2 disk checkpoint
+MOBILE_CONTROL_CHECK M6.2 retry
+MOBILE_CONTROL_CHECK M6.2 cannot skip coach objectives
+MOBILE_CONTROL_CHECK M6.2 action GUIDE 0 actual GUIDE
+MOBILE_CONTROL_CHECK M6.2 completed task 0 once
+MOBILE_CONTROL_CHECK M6.2 action GUIDE 1 actual GUIDE
+MOBILE_CONTROL_CHECK M6.2 completed task 1 once
+MOBILE_CONTROL_CHECK M6.2 action GUIDE 2 actual GUIDE
+MOBILE_CONTROL_CHECK M6.2 completed task 2 once
+MOBILE_CONTROL_CHECK M6.2 action SEAL expected SEAL
+MOBILE_CONTROL_CHECK M6.2 encounter count 5 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M6.2 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M6.3 checkpoint entry
+MOBILE_CONTROL_CHECK M6.3 player in frame (0.50, 0.29, 14.41)
+MOBILE_CONTROL_CHECK M6.3 disk checkpoint
+MOBILE_CONTROL_CHECK M6.3 cannot skip coach objectives
+MOBILE_CONTROL_CHECK M6.3 action RELEASE 0 actual RELEASE
+MOBILE_CONTROL_CHECK M6.3 mistimed release stays playable
+MOBILE_CONTROL_CHECK M6.3 release window opens
+MOBILE_CONTROL_CHECK M6.3 completed task 0 once
+MOBILE_CONTROL_CHECK M6.3 action RELEASE 1 actual RELEASE
+MOBILE_CONTROL_CHECK M6.3 mistimed release stays playable
+MOBILE_CONTROL_CHECK M6.3 release window opens
+MOBILE_CONTROL_CHECK M6.3 completed task 1 once
+MOBILE_CONTROL_CHECK M6.3 action DETACH expected DETACH
+MOBILE_CONTROL_CHECK M6.3 finish blocks duplicate input
+MOBILE_CONTROL_CHECK M6.3 transition pauses
+MOBILE_CONTROL_CHECK M6.3 encounter count 4 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M6.3 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M6.4 checkpoint entry
+MOBILE_CONTROL_CHECK M6.4 player in frame (0.50, 0.29, 14.41)
+MOBILE_CONTROL_CHECK M6.4 disk checkpoint
+MOBILE_CONTROL_CHECK engine timer waits for input
+MOBILE_CONTROL_CHECK engine countdown pauses
+MOBILE_CONTROL_CHECK engine timeout loses at the bridge
+MOBILE_CONTROL_CHECK Conductor windup, rest and second phase True True True
+MOBILE_CONTROL_CHECK Conductor moves across roof
+MOBILE_CONTROL_CHECK M6.4 action BRAKE expected BRAKE
+MOBILE_CONTROL_CHECK M6.4 finish blocks duplicate input
+MOBILE_CONTROL_CHECK M6.4 transition pauses
+MOBILE_CONTROL_CHECK M6.4 encounter count 4 hp 48 position (240.00, 1.05, 66.00) state Won
+MOBILE_CONTROL_CHECK M6.4 exit, state Won z=66
+MOBILE_CONTROL_CHECK stars 6
+MOBILE_CONTROL_CHECK start 7 in order
+MOBILE_CONTROL_CHECK map returns to 7
+MOBILE_CONTROL_CHECK M7.1 checkpoint entry
+MOBILE_CONTROL_CHECK M7.1 player in frame (0.51, 0.38, 16.05)
+MOBILE_CONTROL_CHECK M7.1 disk checkpoint
+MOBILE_CONTROL_CHECK depot requires fuel
+MOBILE_CONTROL_CHECK fuel pickup once
+MOBILE_CONTROL_CHECK M7.1 action DRIVE expected DRIVE
+MOBILE_CONTROL_CHECK M7.1 encounter count 5 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M7.1 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M7.2 checkpoint entry
+MOBILE_CONTROL_CHECK M7.2 player in frame (0.50, 0.21, 17.19)
+MOBILE_CONTROL_CHECK M7.2 disk checkpoint
+MOBILE_CONTROL_CHECK M7.2 retry
+MOBILE_CONTROL_CHECK off-road boost
+MOBILE_CONTROL_CHECK off-road brake
+MOBILE_CONTROL_CHECK road kit restores vehicle
+MOBILE_CONTROL_CHECK M7.2 encounter count 5 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M7.2 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M7.3 checkpoint entry
+MOBILE_CONTROL_CHECK M7.3 player in frame (0.50, 0.21, 17.19)
+MOBILE_CONTROL_CHECK M7.3 disk checkpoint
+MOBILE_CONTROL_CHECK M7.3 encounter count 6 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M7.3 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M7.4 checkpoint entry
+MOBILE_CONTROL_CHECK M7.4 player in frame (0.50, 0.21, 17.19)
+MOBILE_CONTROL_CHECK M7.4 disk checkpoint
+MOBILE_CONTROL_CHECK Road King separation 5.899994
+MOBILE_CONTROL_CHECK M7.4 encounter count 5 hp 100 position (243.97, 1.04, 200.00) state Won
+MOBILE_CONTROL_CHECK M7.4 exit, state Won z=200
+MOBILE_CONTROL_CHECK stars 7
+MOBILE_CONTROL_CHECK start 8 in order
+MOBILE_CONTROL_CHECK map returns to 8
+MOBILE_CONTROL_CHECK M8.1 checkpoint entry
+MOBILE_CONTROL_CHECK M8.1 player in frame (0.51, 0.38, 16.05)
+MOBILE_CONTROL_CHECK M8.1 disk checkpoint
+MOBILE_CONTROL_CHECK live gate holds the threshold
+MOBILE_CONTROL_CHECK gate opens on green
+MOBILE_CONTROL_CHECK lab gate requires all steps M8.1
+MOBILE_CONTROL_CHECK lab interaction once M8.1.0
+MOBILE_CONTROL_CHECK lab interaction once M8.1.1
+MOBILE_CONTROL_CHECK M8.1 action POWER A expected POWER A
+MOBILE_CONTROL_CHECK M8.1 encounter count 5 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M8.1 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M8.2 checkpoint entry
+MOBILE_CONTROL_CHECK M8.2 player in frame (0.51, 0.38, 16.06)
+MOBILE_CONTROL_CHECK M8.2 disk checkpoint
+MOBILE_CONTROL_CHECK M8.2 retry
+MOBILE_CONTROL_CHECK out-of-order relay rejected
+MOBILE_CONTROL_CHECK M8.2 action LINK expected LINK
+MOBILE_CONTROL_CHECK M8.2 encounter count 4 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M8.2 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M8.3 checkpoint entry
+MOBILE_CONTROL_CHECK M8.3 player in frame (0.51, 0.38, 16.06)
+MOBILE_CONTROL_CHECK M8.3 disk checkpoint
+MOBILE_CONTROL_CHECK lab air depletion
+MOBILE_CONTROL_CHECK lab gate requires all steps M8.3
+MOBILE_CONTROL_CHECK lab interaction once M8.3.0
+MOBILE_CONTROL_CHECK oxygen restored
+MOBILE_CONTROL_CHECK M8.3 action PUMP expected PUMP
+MOBILE_CONTROL_CHECK lab transition ignores repeat tap
+MOBILE_CONTROL_CHECK M8.3 encounter count 2 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M8.3 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M8.4 checkpoint entry
+MOBILE_CONTROL_CHECK M8.4 player in frame (0.51, 0.38, 16.06)
+MOBILE_CONTROL_CHECK M8.4 disk checkpoint
+MOBILE_CONTROL_CHECK Sentinel shield protects core
+MOBILE_CONTROL_CHECK Sentinel opens after pulse
+MOBILE_CONTROL_CHECK M8.4 action RELEASE expected RELEASE
+MOBILE_CONTROL_CHECK lab transition ignores repeat tap
+MOBILE_CONTROL_CHECK M8.4 encounter count 5 hp 78 position (235.00, 1.05, 72.00) state Won
+MOBILE_CONTROL_CHECK M8.4 exit, state Won z=72
+MOBILE_CONTROL_CHECK stars 8
+MOBILE_CONTROL_CHECK start 9 in order
+MOBILE_CONTROL_CHECK map returns to 9
+MOBILE_CONTROL_CHECK M9.1 checkpoint entry
+MOBILE_CONTROL_CHECK M9.1 player in frame (0.51, 0.38, 16.05)
+MOBILE_CONTROL_CHECK M9.1 disk checkpoint
+MOBILE_CONTROL_CHECK M9.1 cannot skip the city tasks
+MOBILE_CONTROL_CHECK M9.1 city task 0
+MOBILE_CONTROL_CHECK M9.1 city task 1
+MOBILE_CONTROL_CHECK M9.1 city task 2
+MOBILE_CONTROL_CHECK M9.1 action RESCUE expected RESCUE
+MOBILE_CONTROL_CHECK M9.1 encounter count 6 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M9.1 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M9.2 checkpoint entry
+MOBILE_CONTROL_CHECK M9.2 player in frame (0.51, 0.38, 16.06)
+MOBILE_CONTROL_CHECK M9.2 disk checkpoint
+MOBILE_CONTROL_CHECK M9.2 retry
+MOBILE_CONTROL_CHECK M9.2 action ZIPLINE expected ZIPLINE
+MOBILE_CONTROL_CHECK M9.2 encounter count 3 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M9.2 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M9.3 checkpoint entry
+MOBILE_CONTROL_CHECK M9.3 player in frame (0.51, 0.38, 16.06)
+MOBILE_CONTROL_CHECK M9.3 disk checkpoint
+MOBILE_CONTROL_CHECK M9.3 cannot skip the city tasks
+MOBILE_CONTROL_CHECK M9.3 city task 0
+MOBILE_CONTROL_CHECK M9.3 city task 1
+MOBILE_CONTROL_CHECK M9.3 action OVERRIDE expected OVERRIDE
+MOBILE_CONTROL_CHECK extraction cannot be triggered twice
+MOBILE_CONTROL_CHECK M9.3 encounter count 6 hp 100 position (240.00, 1.05, 3.00) state Unarmed
+MOBILE_CONTROL_CHECK M9.3 exit, state Unarmed z=3
+MOBILE_CONTROL_CHECK M9.4 checkpoint entry
+MOBILE_CONTROL_CHECK M9.4 player in frame (0.51, 0.38, 16.06)
+MOBILE_CONTROL_CHECK M9.4 disk checkpoint
+MOBILE_CONTROL_CHECK M9.4 action EXTRACT expected EXTRACT
+MOBILE_CONTROL_CHECK extraction cannot be triggered twice
+MOBILE_CONTROL_CHECK M9.4 encounter count 6 hp 100 position (240.00, 1.05, 82.00) state Won
+MOBILE_CONTROL_CHECK M9.4 exit, state Won z=82
+MOBILE_CONTROL_CHECK stars 9
+MOBILE_CONTROL_CHECK M10 runway
+MOBILE_CONTROL_CHECK runway requires all objectives
+MOBILE_CONTROL_CHECK depot card saved
+MOBILE_CONTROL_CHECK gate blocks early boarding
+MOBILE_CONTROL_CHECK board plane
+MOBILE_CONTROL_CHECK assisted takeoff
+MOBILE_CONTROL_CHECK flight commands and lock
+MOBILE_CONTROL_CHECK next wave and steering
+MOBILE_CONTROL_CHECK gate applies once
+MOBILE_CONTROL_CHECK midway autosave
+MOBILE_CONTROL_CHECK resume in flight
+MOBILE_CONTROL_CHECK ace stays defeated through late waves
+MOBILE_CONTROL_CHECK missed rings never block approach
+MOBILE_CONTROL_CHECK missed approach redirects
+MOBILE_CONTROL_CHECK landing corridor via steering
+MOBILE_CONTROL_CHECK touchdown completes chapter
+MOBILE_CONTROL_CHECK ten mission round trip
+MOBILE_CONTROL_CHECK replay retains unlocks and scores
+TEN_PASSED checks=348
+-- walk --
+MOBILE_CONTROL_CHECK traverse 3.1 on foot (0.00, 1.05, 3.00) Pass the shoals target=(0.00, 1.05, 190.00)
+MOBILE_CONTROL_CHECK traverse 4.1 on foot (0.00, 1.05, 3.00) Release locks   0 / 2 target=(-5.50, 1.05, 21.00)
+MOBILE_CONTROL_CHECK traverse 4.2 on foot (0.00, 1.05, 3.00) Reach the bridge target=(0.00, 1.05, 11.00)
+MOBILE_CONTROL_CHECK traverse 4.3 on foot (0.00, 1.05, 3.00) Find the Hunter target=(4.00, 1.05, 74.00)
+MOBILE_CONTROL_CHECK traverse 4.4 on foot (3.52, 1.04, 71.37) Search the map case target=(4.00, 1.05, 74.00)
+MOBILE_CONTROL_CHECK traverse 5.1 on foot (0.00, 1.05, 3.00) Find the climber target=(-3.55, 1.05, 32.00)
+MOBILE_CONTROL_CHECK traverse 5.2 on foot (0.00, 1.05, 3.00) Reach the zipline target=(-2.70, 1.05, 11.05)
+MOBILE_CONTROL_CHECK traverse 5.3 on foot (0.00, 1.05, 3.00) Outrun the avalanche target=(0.00, 1.05, 33.05)
+MOBILE_CONTROL_CHECK traverse 5.4 on foot (0.00, 1.04, 73.50) Board the train target=(0.00, 1.05, 76.00)
+MOBILE_CONTROL_CHECK traverse 6.1 on foot (0.00, 1.05, 3.00) Passengers safe   0 / 3 target=(-1.94, 1.05, 17.00)
+MOBILE_CONTROL_CHECK traverse 6.2 on foot (0.00, 1.05, 3.00) Release locks   0 / 2 target=(-1.90, 1.05, 20.00)
+MOBILE_CONTROL_CHECK traverse 6.3 on foot (0.00, 1.05, 3.00) Reach the engine target=(0.00, 1.05, 66.00)
+MOBILE_CONTROL_CHECK traverse 6.4 on foot (0.06, 1.04, 63.35) Pull the emergency brake target=(0.00, 1.05, 66.00)
+MOBILE_CONTROL_CHECK traverse 7.1 on foot (0.00, 1.05, 3.00) Break through the convoy target=(0.00, 1.05, 210.00)
+MOBILE_CONTROL_CHECK traverse 8.1 on foot (0.00, 1.05, 3.00) Relays   0 / 3 target=(4.00, 1.05, 56.00)
+MOBILE_CONTROL_CHECK traverse 8.2 on foot (0.00, 1.05, 3.00) Open the blue valve target=(-5.00, 1.05, 40.00)
+MOBILE_CONTROL_CHECK traverse 8.3 on foot (0.00, 1.05, 3.00) Free your brother target=(-5.00, 1.05, 72.00)
+MOBILE_CONTROL_CHECK traverse 8.4 on foot (-4.10, 1.04, 69.52) Free your brother target=(-5.00, 1.05, 72.00)
+MOBILE_CONTROL_CHECK traverse 9.1 on foot (0.00, 1.05, 3.00) Cross the roofs target=(0.00, 1.05, 11.35)
+MOBILE_CONTROL_CHECK traverse 9.2 on foot (0.00, 1.05, 3.00) Stop traffic   0 / 2 target=(-5.00, 1.05, 20.00)
+MOBILE_CONTROL_CHECK traverse 9.3 on foot (0.00, 1.05, 3.00) Face Commander Voss target=(0.00, 1.05, 82.00)
+MOBILE_CONTROL_CHECK traverse 9.4 on foot (0.14, 1.04, 79.35) Reach the pilot target=(0.00, 1.05, 82.00)
+TEN_PASSED checks=22
+-- arches --
+STEP 1.0 t=0.0 Escape wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Leave the alley
+STEP 1.0 t=1.3 Guard wp=0 hero=(0.0, 1.0, 14.2) hp=100 obj=Disarm the guard
+STOP 1.0 t=2.6 Guard wp=0 hero=(0.0, 1.0, 16.4) hp=89 obj=Disarm the guard stick=(0.00, 1.00) prompt= notice=Disarm the guard
+STEP 1.0 t=4.5 Weapon wp=0 hero=(0.0, 1.0, 16.4) hp=78 obj=Collect the weapon
+STEP 1.1 t=4.5 Route wp=2 hero=(0.0, 1.0, 16.6) hp=100 obj=Choose your route
+STEP 1.1 t=6.8 Route wp=3 hero=(-11.7, 1.0, 24.8) hp=100 obj=Choose your route
+STEP 1.1 t=10.6 Ambush wp=3 hero=(-11.9, 1.0, 49.1) hp=100 obj=Survive the ambush
+STEP 1.1 t=16.7 Terminal wp=3 hero=(-10.3, 1.0, 53.2) hp=82 obj=Activate the gate
+STEP 1.1 t=20.1 Defense wp=3 hero=(4.8, 1.0, 67.8) hp=82 obj=Hold the courtyard
+LOST 1.1 t=28.5 Defense wp=3 hero=(4.8, 1.0, 67.8) hp=0 obj=Hold the courtyard stage=Lost msg=Ammo replenished
+STEP 1.1 t=28.5 Route wp=2 hero=(0.0, 1.0, 25.0) hp=100 obj=Choose your route
+STEP 1.1 t=30.3 Route wp=3 hero=(-11.7, 1.0, 25.0) hp=100 obj=Choose your route
+STEP 1.1 t=34.0 Ambush wp=3 hero=(-11.8, 1.0, 49.0) hp=100 obj=Survive the ambush
+STEP 1.1 t=40.2 Terminal wp=3 hero=(-10.1, 1.0, 53.2) hp=82 obj=Activate the gate
+STEP 1.1 t=43.5 Defense wp=3 hero=(4.7, 1.0, 67.8) hp=82 obj=Hold the courtyard
+STEP 1.1 t=57.4 Opening wp=3 hero=(0.0, 1.0, 71.0) hp=1 obj=Gate opening
+STEP 1.2 t=59.4 Captain wp=0 hero=(0.0, 1.0, 74.0) hp=100 obj=Defeat the Captain
+STEP 1.2 t=78.4 Exit wp=0 hero=(-1.1, 1.0, 101.6) hp=59 obj=Reach the escape point
+RESULT 1 Won seconds=84.1 losses=1 refills=3 stalls=1 off=0.00 hidden=0.07 longest=0.07 angle=2.80 flips=0 jump=0.99 overlap=0/2522 max=0.00 npcs=0 
+FINISH 1-1
+-- screens --
+SHOT home 1280x720 home=True map=False mission=1 paused=True
+TAP hero (458.50, 105.00)
+SHOT hero 1280x720 home=True map=False mission=1 paused=True
+TAP turn-left (704.00, 288.00)
+TAP profile-back (785.50, 222.00)
+TAP options (314.50, 105.00)
+SHOT settings 1280x720 home=True map=False mission=1 paused=True
+TAP close-options (639.50, 191.00)
+TAP menu-map (299.50, 165.50)
+SHOT map 1280x720 home=True map=True mission=1 paused=True
+TAP mission-5 (597.00, 567.00)
+SHOT locked 1280x720 home=True map=True mission=5 paused=True
+ATLAS PINCH 887 to 1088
+ATLAS PAN -109 to -24
+TAP atlas-in (1017.00, 679.00)
+SHOT zoom 1280x720 home=True map=True mission=5 paused=True
+TAP atlas-fit (1092.00, 679.00)
+TAP mission-1 (163.00, 200.00)
+TAP map-start (1091.00, 71.00)
+TAP briefing-next (642.00, 217.00)
+SHOT radio 1280x720 home=False map=False mission=1 paused=True
+TAP briefing-skip (849.00, 217.00)
+SHOT hud 1280x720 home=False map=False mission=1 paused=False
+TAP pause (1160.00, 673.00)
+SHOT pause 1280x720 home=False map=False mission=1 paused=True
+TAP menu-map (169.50, 209.50)
+TAP close-map (1193.00, 679.00)
+TAP primary (299.50, 277.00)
+SHOT reload 1280x720 home=False map=False mission=1 paused=False
+SHOT refill 1280x720 home=False map=False mission=1 paused=False
+TAP refill-ammo (991.00, 349.00)
+SHOT unlocked 1280x720 home=False map=True mission=2 paused=True
+SHOT failure 1280x720 home=False map=False mission=2 paused=False
+SHOT cliff 1600x720 home=False map=False mission=2 paused=False
+SHOT flight 1600x720 home=False map=False mission=2 paused=False
+SHOT won 1600x720 home=False map=False mission=2 paused=False
+SHOT wide 1600x720 home=True map=False mission=2 paused=True
+SHOT tablet 960x720 home=True map=False mission=2 paused=True
+TAP menu-map (280.50, 141.50)
+SHOT tablet-map 960x720 home=True map=True mission=10 paused=True
+SHOWCASE END

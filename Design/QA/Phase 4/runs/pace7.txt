@@ -1,0 +1,140 @@
+TOUR 7-9 graphics=Direct3D11 dt=0.03333334
+FIXTURE separate mission setup 7
+STEP 7.0 t=0.0 DEPOT wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Collect fuel
+PROBE 7.0 t=1.0 DEPOT wp=0 hero=(-1.5, 1.0, 9.3) hp=100 obj=Collect fuel ctx= note=MISSION 7  /  DUST STORM hpAmmo=8/72
+PHOTO 07-000-play.png 7.0 t=1.0 DEPOT wp=0 hero=(-1.5, 1.0, 9.3) hp=100 obj=Collect fuel
+PROBE 7.0 t=8.0 DEPOT wp=0 hero=(-1.1, 1.0, 25.4) hp=100 obj=Get to the off-roader ctx=PICK UP note=Fuel secured. Clear the depot and take the truck. hpAmmo=0/60
+PHOTO 07-001-play.png 7.0 t=8.0 DEPOT wp=0 hero=(-1.1, 1.0, 25.4) hp=100 obj=Get to the off-roader
+PROBE 7.0 t=15.0 DEPOT wp=0 hero=(3.0, 1.0, 52.9) hp=73 obj=Get to the off-roader ctx= note=Fuel secured. Clear the depot and take the truck. hpAmmo=5/48
+PHOTO 07-002-play.png 7.0 t=15.0 DEPOT wp=0 hero=(3.0, 1.0, 52.9) hp=73 obj=Get to the off-roader
+STEP 7.1 t=15.8 SALT FLATS wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Break through the convoy
+PHOTO 07-003-step.png 7.1 t=15.8 SALT FLATS wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Break through the convoy
+PROBE 7.1 t=22.0 SALT FLATS wp=0 hero=(-3.3, 1.0, 71.6) hp=100 obj=Break through the convoy ctx= note=Checkpoint   /   SALT FLATS hpAmmo=12/72
+PHOTO 07-004-play.png 7.1 t=22.0 SALT FLATS wp=0 hero=(-3.3, 1.0, 71.6) hp=100 obj=Break through the convoy
+PROBE 7.1 t=29.0 SALT FLATS wp=0 hero=(4.5, 1.0, 145.4) hp=100 obj=Break through the convoy ctx= note=Truck repaired   /   Boost ready hpAmmo=12/72
+PHOTO 07-005-play.png 7.1 t=29.0 SALT FLATS wp=0 hero=(4.5, 1.0, 145.4) hp=100 obj=Break through the convoy
+STEP 7.2 t=34.9 SANDSTORM wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Follow the road lamps
+PHOTO 07-006-step.png 7.2 t=34.9 SANDSTORM wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Follow the road lamps
+PROBE 7.2 t=36.0 SANDSTORM wp=0 hero=(-4.5, 1.0, 11.7) hp=100 obj=Follow the road lamps ctx= note=Checkpoint   /   SANDSTORM hpAmmo=12/72
+PHOTO 07-007-play.png 7.2 t=36.0 SANDSTORM wp=0 hero=(-4.5, 1.0, 11.7) hp=100 obj=Follow the road lamps
+PROBE 7.2 t=43.0 SANDSTORM wp=0 hero=(4.7, 1.0, 83.4) hp=100 obj=Follow the road lamps ctx= note=Checkpoint   /   SANDSTORM hpAmmo=12/72
+PHOTO 07-008-play.png 7.2 t=43.0 SANDSTORM wp=0 hero=(4.7, 1.0, 83.4) hp=100 obj=Follow the road lamps
+PROBE 7.2 t=50.0 SANDSTORM wp=0 hero=(-4.4, 1.0, 157.3) hp=100 obj=Follow the road lamps ctx= note=Checkpoint   /   SANDSTORM hpAmmo=12/72
+PHOTO 07-009-play.png 7.2 t=50.0 SANDSTORM wp=0 hero=(-4.4, 1.0, 157.3) hp=100 obj=Follow the road lamps
+PROBE 7.2 t=57.0 SANDSTORM wp=0 hero=(4.5, 1.0, 231.1) hp=100 obj=Follow the road lamps ctx= note=Checkpoint   /   SANDSTORM hpAmmo=12/72
+PHOTO 07-010-play.png 7.2 t=57.0 SANDSTORM wp=0 hero=(4.5, 1.0, 231.1) hp=100 obj=Follow the road lamps
+STEP 7.3 t=58.5 SHELTER wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the bunker
+PHOTO 07-011-step.png 7.3 t=58.5 SHELTER wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the bunker
+PROBE 7.3 t=64.0 SHELTER wp=0 hero=(4.5, 1.0, 62.7) hp=100 obj=Reach the bunker ctx= note=Truck repaired   /   Boost ready hpAmmo=12/72
+PHOTO 07-012-play.png 7.3 t=64.0 SHELTER wp=0 hero=(4.5, 1.0, 62.7) hp=100 obj=Reach the bunker
+PROBE 7.3 t=71.0 SHELTER wp=0 hero=(-4.5, 1.0, 135.6) hp=100 obj=Reach the bunker ctx= note=Truck repaired   /   Boost ready hpAmmo=12/72
+PHOTO 07-013-play.png 7.3 t=71.0 SHELTER wp=0 hero=(-4.5, 1.0, 135.6) hp=100 obj=Reach the bunker
+PROBE 7.3 t=78.0 SHELTER wp=0 hero=(4.3, 1.0, 182.8) hp=100 obj=Defeat Road King ctx= note=Road King   /   SHELTER hpAmmo=12/72
+PHOTO 07-014-play.png 7.3 t=78.0 SHELTER wp=0 hero=(4.3, 1.0, 182.8) hp=100 obj=Defeat Road King
+RESULT 7 Won seconds=82.2 losses=0 refills=0 stalls=0 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.81 overlap=0/463 max=0.00 npcs=0 
+STEP 8.0 t=0.0 POWER wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Restore power   0 / 2
+PROBE 8.0 t=1.0 POWER wp=0 hero=(1.7, 1.0, 9.3) hp=100 obj=Restore power   0 / 2 ctx= note=MISSION 8  /  UNDERGROUND ZERO hpAmmo=8/72
+PHOTO 08-000-play.png 8.0 t=1.0 POWER wp=0 hero=(1.7, 1.0, 9.3) hp=100 obj=Restore power   0 / 2
+PROBE 8.0 t=8.0 POWER wp=0 hero=(-3.9, 1.1, 28.5) hp=60 obj=Restore power   1 / 2 ctx= note=Cross on green hpAmmo=0/60
+PHOTO 08-001-play.png 8.0 t=8.0 POWER wp=0 hero=(-3.9, 1.1, 28.5) hp=60 obj=Restore power   1 / 2
+STEP 8.1 t=14.0 RELAY wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Relays   0 / 3
+PHOTO 08-002-step.png 8.1 t=14.0 RELAY wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Relays   0 / 3
+PROBE 8.1 t=15.0 RELAY wp=0 hero=(0.0, 1.0, 9.4) hp=100 obj=Relays   0 / 3 ctx= note=Checkpoint   /   RELAY hpAmmo=8/72
+PHOTO 08-003-play.png 8.1 t=15.0 RELAY wp=0 hero=(0.0, 1.0, 9.4) hp=100 obj=Relays   0 / 3
+PROBE 8.1 t=22.0 RELAY wp=0 hero=(0.6, 1.1, 28.5) hp=71 obj=Relays   0 / 3 ctx= note=Cross on green hpAmmo=1/60
+PHOTO 08-004-play.png 8.1 t=22.0 RELAY wp=0 hero=(0.6, 1.1, 28.5) hp=71 obj=Relays   0 / 3
+STOP 8.1 t=22.2 RELAY wp=0 hero=(0.5, 1.1, 28.5) hp=71 obj=Relays   0 / 3 stick=(-0.02, 1.00) prompt= notice=Cross on green
+PHOTO 08-005-blocked.png 8.1 t=22.2 RELAY wp=0 hero=(0.5, 1.1, 28.5) hp=71 obj=Relays   0 / 3
+PROBE 8.1 t=29.0 RELAY wp=0 hero=(-0.6, 1.0, 57.6) hp=51 obj=Match the power code ctx= note=Power restored hpAmmo=0/60
+PHOTO 08-006-play.png 8.1 t=29.0 RELAY wp=0 hero=(-0.6, 1.0, 57.6) hp=51 obj=Match the power code
+STEP 8.2 t=30.3 PUMP wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Open the blue valve
+PHOTO 08-007-step.png 8.2 t=30.3 PUMP wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Open the blue valve
+PROBE 8.2 t=36.0 PUMP wp=0 hero=(-3.3, 1.0, 38.7) hp=100 obj=Drain the flooded wing ctx= note=Air restored. Sprint past the last pipe. hpAmmo=0/72
+PHOTO 08-008-play.png 8.2 t=36.0 PUMP wp=0 hero=(-3.3, 1.0, 38.7) hp=100 obj=Drain the flooded wing
+STOP 8.2 t=42.7 PUMP wp=0 hero=(2.5, 1.0, 73.4) hp=100 obj=Draining the lab stick=(0.17, 0.99) prompt= notice=Air restored. Sprint past the last pipe.
+PHOTO 08-009-blocked.png 8.2 t=42.7 PUMP wp=0 hero=(2.5, 1.0, 73.4) hp=100 obj=Draining the lab
+PROBE 8.2 t=43.0 PUMP wp=0 hero=(2.5, 1.0, 73.4) hp=100 obj=Draining the lab ctx= note=Air restored. Sprint past the last pipe. hpAmmo=0/72
+PHOTO 08-010-play.png 8.2 t=43.0 PUMP wp=0 hero=(2.5, 1.0, 73.4) hp=100 obj=Draining the lab
+STEP 8.3 t=43.5 WARD wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Free your brother
+PHOTO 08-011-step.png 8.3 t=43.5 WARD wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Free your brother
+PROBE 8.3 t=50.0 WARD wp=0 hero=(0.8, 1.0, 28.4) hp=91 obj=Free your brother ctx= note=Checkpoint   /   WARD hpAmmo=11/60
+PHOTO 08-012-play.png 8.3 t=50.0 WARD wp=0 hero=(0.8, 1.0, 28.4) hp=91 obj=Free your brother
+PROBE 8.3 t=57.0 WARD wp=0 hero=(-0.1, 1.0, 53.2) hp=65 obj=Escape the pulse ctx= note=Sentinel   /   WARD hpAmmo=11/48
+PHOTO 08-013-play.png 8.3 t=57.0 WARD wp=0 hero=(-0.1, 1.0, 53.2) hp=65 obj=Escape the pulse
+PROBE 8.3 t=64.0 WARD wp=0 hero=(-1.9, 1.0, 33.0) hp=80 obj=Disable Sentinel ctx=PICK UP note=Sentinel   /   WARD hpAmmo=0/36
+PHOTO 08-014-play.png 8.3 t=64.0 WARD wp=0 hero=(-1.9, 1.0, 33.0) hp=80 obj=Disable Sentinel
+PROBE 8.3 t=71.0 WARD wp=0 hero=(-2.0, 1.0, 4.0) hp=80 obj=Escape the pulse ctx= note=Sentinel   /   WARD hpAmmo=0/12
+PHOTO 08-015-play.png 8.3 t=71.0 WARD wp=0 hero=(-2.0, 1.0, 4.0) hp=80 obj=Escape the pulse
+PROBE 8.3 t=78.0 WARD wp=0 hero=(1.4, 1.0, 24.0) hp=80 obj=Free your brother ctx= note=Sentinel   /   WARD hpAmmo=1/0
+PHOTO 08-016-play.png 8.3 t=78.0 WARD wp=0 hero=(1.4, 1.0, 24.0) hp=80 obj=Free your brother
+PROBE 8.3 t=85.0 WARD wp=0 hero=(-3.8, 1.0, 68.8) hp=80 obj=Free your brother ctx= note=Sentinel   /   WARD hpAmmo=1/0
+PHOTO 08-017-play.png 8.3 t=85.0 WARD wp=0 hero=(-3.8, 1.0, 68.8) hp=80 obj=Free your brother
+STOP 8.3 t=86.1 WARD wp=0 hero=(-4.1, 1.0, 69.7) hp=80 obj=Cell open stick=(-0.34, 0.94) prompt= notice=Sentinel   /   WARD
+PHOTO 08-018-blocked.png 8.3 t=86.1 WARD wp=0 hero=(-4.1, 1.0, 69.7) hp=80 obj=Cell open
+RESULT 8 Won seconds=86.9 losses=0 refills=0 stalls=3 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.38 overlap=0/2595 max=0.00 npcs=0 
+STEP 9.0 t=0.0 PLAZA wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Civilians safe   0 / 3
+PROBE 9.0 t=1.0 PLAZA wp=0 hero=(-1.9, 1.0, 9.2) hp=100 obj=Civilians safe   0 / 3 ctx= note=MISSION 9  /  CITY UNDER SIEGE hpAmmo=8/72
+PHOTO 09-000-play.png 9.0 t=1.0 PLAZA wp=0 hero=(-1.9, 1.0, 9.2) hp=100 obj=Civilians safe   0 / 3
+PROBE 9.0 t=8.0 PLAZA wp=0 hero=(0.3, 1.0, 24.0) hp=73 obj=Civilians safe   1 / 3 ctx= note=Evacuation route clear. hpAmmo=0/60
+PHOTO 09-001-play.png 9.0 t=8.0 PLAZA wp=0 hero=(0.3, 1.0, 24.0) hp=73 obj=Civilians safe   1 / 3
+PROBE 9.0 t=15.0 PLAZA wp=0 hero=(0.4, 1.0, 39.5) hp=53 obj=Civilians safe   2 / 3 ctx= note=Evacuation route clear. hpAmmo=10/36
+PHOTO 09-002-play.png 9.0 t=15.0 PLAZA wp=0 hero=(0.4, 1.0, 39.5) hp=53 obj=Civilians safe   2 / 3
+STEP 9.1 t=19.8 SKYBRIDGE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Cross the roofs
+PHOTO 09-003-step.png 9.1 t=19.8 SKYBRIDGE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Cross the roofs
+PROBE 9.1 t=22.0 SKYBRIDGE wp=0 hero=(3.2, 1.0, 17.6) hp=100 obj=Clear this rooftop ctx= note=Checkpoint   /   SKYBRIDGE hpAmmo=6/72
+PHOTO 09-004-play.png 9.1 t=22.0 SKYBRIDGE wp=0 hero=(3.2, 1.0, 17.6) hp=100 obj=Clear this rooftop
+PHOTO 09-005-motion.png 9.1 t=22.9 SKYBRIDGE wp=0 hero=(2.3, 1.0, 22.1) hp=100 obj=Cross the roofs
+PHOTO 09-006-motion.png 9.1 t=23.1 SKYBRIDGE wp=0 hero=(1.8, 1.0, 23.1) hp=100 obj=Cross the roofs
+PHOTO 09-007-motion.png 9.1 t=23.3 SKYBRIDGE wp=0 hero=(1.4, 1.0, 24.1) hp=100 obj=Cross the roofs
+PHOTO 09-008-motion.png 9.1 t=23.5 SKYBRIDGE wp=0 hero=(1.3, 1.9, 25.5) hp=100 obj=Jump the gap
+PHOTO 09-009-motion.png 9.1 t=23.6 SKYBRIDGE wp=0 hero=(1.3, 3.0, 27.4) hp=100 obj=Jump the gap
+STOP 9.1 t=25.9 SKYBRIDGE wp=0 hero=(-4.2, 1.0, 33.4) hp=100 obj=Clear this rooftop stick=(-1.00, -0.08) prompt= notice=Checkpoint   /   SKYBRIDGE
+PHOTO 09-010-blocked.png 9.1 t=25.9 SKYBRIDGE wp=0 hero=(-4.2, 1.0, 33.4) hp=100 obj=Clear this rooftop
+PROBE 9.1 t=29.0 SKYBRIDGE wp=0 hero=(-0.9, 1.0, 54.0) hp=82 obj=Cross the roofs ctx= note=Checkpoint   /   SKYBRIDGE hpAmmo=4/60
+PHOTO 09-011-play.png 9.1 t=29.0 SKYBRIDGE wp=0 hero=(-0.9, 1.0, 54.0) hp=82 obj=Cross the roofs
+STEP 9.2 t=32.4 GARAGE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Stop traffic   0 / 2
+PHOTO 09-012-step.png 9.2 t=32.4 GARAGE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Stop traffic   0 / 2
+PROBE 9.2 t=36.0 GARAGE wp=0 hero=(-3.8, 1.0, 16.2) hp=91 obj=Stop traffic   0 / 2 ctx= note=Checkpoint   /   GARAGE hpAmmo=0/72
+PHOTO 09-013-play.png 9.2 t=36.0 GARAGE wp=0 hero=(-3.8, 1.0, 16.2) hp=91 obj=Stop traffic   0 / 2
+PROBE 9.2 t=43.0 GARAGE wp=0 hero=(1.9, 1.0, 37.8) hp=82 obj=Stop traffic   1 / 2 ctx= note=Traffic diverted ahead. hpAmmo=0/60
+PHOTO 09-014-play.png 9.2 t=43.0 GARAGE wp=0 hero=(1.9, 1.0, 37.8) hp=82 obj=Stop traffic   1 / 2
+PROBE 9.2 t=50.0 GARAGE wp=0 hero=(-3.2, 1.0, 69.4) hp=73 obj=Gate opening ctx= note=Traffic diverted ahead. hpAmmo=10/36
+PHOTO 09-015-play.png 9.2 t=50.0 GARAGE wp=0 hero=(-3.2, 1.0, 69.4) hp=73 obj=Gate opening
+STOP 9.2 t=50.6 GARAGE wp=0 hero=(-3.2, 1.0, 69.4) hp=73 obj=Gate opening stick=(-0.28, 0.96) prompt= notice=Traffic diverted ahead.
+PHOTO 09-016-blocked.png 9.2 t=50.6 GARAGE wp=0 hero=(-3.2, 1.0, 69.4) hp=73 obj=Gate opening
+STEP 9.3 t=51.0 HELIPAD wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Face Commander Voss
+PHOTO 09-017-step.png 9.3 t=51.0 HELIPAD wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Face Commander Voss
+PROBE 9.3 t=57.0 HELIPAD wp=0 hero=(0.5, 1.0, 24.9) hp=91 obj=Face Commander Voss ctx= note=Checkpoint   /   HELIPAD hpAmmo=0/72
+PHOTO 09-018-play.png 9.3 t=57.0 HELIPAD wp=0 hero=(0.5, 1.0, 24.9) hp=91 obj=Face Commander Voss
+PROBE 9.3 t=64.0 HELIPAD wp=0 hero=(0.5, 1.0, 45.7) hp=56 obj=Face Commander Voss ctx= note=Checkpoint   /   HELIPAD hpAmmo=5/48
+PHOTO 09-019-play.png 9.3 t=64.0 HELIPAD wp=0 hero=(0.5, 1.0, 45.7) hp=56 obj=Face Commander Voss
+PROBE 9.3 t=71.0 HELIPAD wp=0 hero=(0.2, 1.0, 65.0) hp=13 obj=Defeat Commander Voss ctx= note=Commander Voss   /   HELIPAD hpAmmo=1/36
+PHOTO 09-020-play.png 9.3 t=71.0 HELIPAD wp=0 hero=(0.2, 1.0, 65.0) hp=13 obj=Defeat Commander Voss
+LOST 9.3 t=72.7 HELIPAD wp=0 hero=(0.2, 1.0, 65.2) hp=0 obj=Defeat Commander Voss stage=Lost msg=Commander Voss   /   HELIPAD
+PHOTO 09-021-loss.png 9.3 t=72.7 HELIPAD wp=0 hero=(0.2, 1.0, 65.2) hp=0 obj=Defeat Commander Voss
+STEP 9.3 t=72.7 HELIPAD wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Face Commander Voss
+PHOTO 09-022-step.png 9.3 t=72.7 HELIPAD wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Face Commander Voss
+PROBE 9.3 t=78.0 HELIPAD wp=0 hero=(0.0, 1.0, 25.8) hp=82 obj=Face Commander Voss ctx= note=Checkpoint restored. You are ready to continue. hpAmmo=0/72
+PHOTO 09-023-play.png 9.3 t=78.0 HELIPAD wp=0 hero=(0.0, 1.0, 25.8) hp=82 obj=Face Commander Voss
+PROBE 9.3 t=85.0 HELIPAD wp=0 hero=(0.5, 1.0, 45.5) hp=46 obj=Face Commander Voss ctx= note=Checkpoint restored. You are ready to continue. hpAmmo=9/48
+PHOTO 09-024-play.png 9.3 t=85.0 HELIPAD wp=0 hero=(0.5, 1.0, 45.5) hp=46 obj=Face Commander Voss
+PROBE 9.3 t=92.0 HELIPAD wp=0 hero=(0.2, 1.0, 65.0) hp=20 obj=Move off the mark ctx= note=Commander Voss   /   HELIPAD hpAmmo=4/36
+PHOTO 09-025-play.png 9.3 t=92.0 HELIPAD wp=0 hero=(0.2, 1.0, 65.0) hp=20 obj=Move off the mark
+LOST 9.3 t=94.4 HELIPAD wp=0 hero=(0.2, 1.0, 65.2) hp=0 obj=Defeat Commander Voss stage=Lost msg=Commander Voss   /   HELIPAD
+PHOTO 09-026-loss.png 9.3 t=94.4 HELIPAD wp=0 hero=(0.2, 1.0, 65.2) hp=0 obj=Defeat Commander Voss
+STEP 9.3 t=94.4 HELIPAD wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Face Commander Voss
+PHOTO 09-027-step.png 9.3 t=94.4 HELIPAD wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Face Commander Voss
+PROBE 9.3 t=99.0 HELIPAD wp=0 hero=(0.0, 1.0, 23.0) hp=82 obj=Face Commander Voss ctx= note=Checkpoint restored. You are ready to continue. hpAmmo=0/72
+PHOTO 09-028-play.png 9.3 t=99.0 HELIPAD wp=0 hero=(0.0, 1.0, 23.0) hp=82 obj=Face Commander Voss
+PROBE 9.3 t=106.0 HELIPAD wp=0 hero=(0.5, 1.0, 45.6) hp=55 obj=Face Commander Voss ctx= note=Checkpoint restored. You are ready to continue. hpAmmo=0/60
+PHOTO 09-029-play.png 9.3 t=106.0 HELIPAD wp=0 hero=(0.5, 1.0, 45.6) hp=55 obj=Face Commander Voss
+PROBE 9.3 t=113.0 HELIPAD wp=0 hero=(0.2, 1.0, 65.1) hp=56 obj=Move off the mark ctx= note=Commander Voss   /   HELIPAD hpAmmo=8/36
+PHOTO 09-030-play.png 9.3 t=113.0 HELIPAD wp=0 hero=(0.2, 1.0, 65.1) hp=56 obj=Move off the mark
+PROBE 9.3 t=120.0 HELIPAD wp=0 hero=(-2.0, 1.0, 58.8) hp=22 obj=Defeat Commander Voss ctx= note=Commander Voss   /   HELIPAD hpAmmo=0/24
+PHOTO 09-031-play.png 9.3 t=120.0 HELIPAD wp=0 hero=(-2.0, 1.0, 58.8) hp=22 obj=Defeat Commander Voss
+STOP 9.3 t=126.0 HELIPAD wp=0 hero=(0.2, 1.0, 79.5) hp=38 obj=Pilot has your brother stick=(-0.06, 1.00) prompt= notice=Commander Voss   /   HELIPAD
+PHOTO 09-032-blocked.png 9.3 t=126.0 HELIPAD wp=0 hero=(0.2, 1.0, 79.5) hp=38 obj=Pilot has your brother
+PROBE 9.3 t=127.0 HELIPAD wp=0 hero=(0.2, 1.0, 79.5) hp=38 obj=Pilot has your brother ctx= note=Commander Voss   /   HELIPAD hpAmmo=6/12
+PHOTO 09-033-play.png 9.3 t=127.0 HELIPAD wp=0 hero=(0.2, 1.0, 79.5) hp=38 obj=Pilot has your brother
+RESULT 9 Won seconds=127.8 losses=2 refills=0 stalls=3 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.40 overlap=0/3821 max=0.00 npcs=0 
+FINISH 7-9

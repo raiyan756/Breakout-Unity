@@ -1,0 +1,7 @@
+Kenney - Animated Characters Protagonists
+https://kenney.nl/assets/animated-characters-protagonists
+Downloaded from the creator on 2026-12-13. CC0; original License.txt included.
+Player: character-medium, adventurer skin.
+Enemy: character-medium, criminal-masculine skin.
+Authored idle/run/walk/punch/death animations. Normalized to game scale in KenneyCharacterImport.
+Game carbine and runtime hand constraints are original project code.

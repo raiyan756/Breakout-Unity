@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breakout • Phase 5</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1350px;padding:3vw;background:#081724;color:#eaf5ff;font:16px/1.5 system-ui}small,a{color:#51e3dc}h1{margin:.4rem 0;font-size:clamp(28px,4vw,44px);font-style:italic}p{color:#b6c8d7}nav{display:flex;overflow:auto;gap:8px;padding:8px 0 15px}button{font:inherit;cursor:pointer;white-space:nowrap;border-radius:7px;background:#132e43;color:#d1eeff;padding:9px 16px;border:1px solid #366481}button:hover,button[aria-pressed=true]{background:#ffc54d;color:#061424}img{display:block;width:100%;height:min(65vh,720px);object-fit:contain;background:#040f18;border-radius:8px}footer{display:flex;justify-content:space-between;gap:10px;margin-top:16px;align-items:center}a{text-underline-offset:4px}
+</style>
+<small>BREAKOUT &nbsp; / &nbsp; THE LAST ESCAPE &nbsp; / &nbsp; 14 DEC 2026</small>
+<h1>Campaign &amp; controls</h1>
+<nav aria-label="Screens"><button data-file="home">Home</button><button data-file="map">Mission map</button><button data-file="zoom">Map zoom</button><button data-file="unlocked">Stars</button><button data-file="locked">Locked mission</button><button data-file="hero">Hero preview</button><button data-file="settings">Settings</button><button data-file="radio">Radio briefing</button><button data-file="hud">On foot</button><button data-file="reload">Reload</button><button data-file="refill">Out of ammo</button><button data-file="pause">Pause</button><button data-file="cliff">Mountain</button><button data-file="flight">Flight</button><button data-file="failure">Retry</button><button data-file="won">Victory</button><button data-file="wide">Wide screen</button><button data-file="tablet">Tablet</button><button data-file="tablet-map">Tablet map</button><button data-file="arch">Arch silhouette</button><button data-file="corner">Container corner</button></nav>
+<a id="full" href="frames/home.png" target="_blank"><img src="frames/home.png" alt="Home"></a>
+<footer><button id="back">← Back</button><b aria-live="polite"></b><button id="next">Next →</button></footer>
+<p>Open a frame at full size or use the arrow keys to browse. These captures come from the Windows development player. Scores, stars and menu states use isolated test data. The last two frames show the camera without the HUD.</p>
+<a href="Checks.txt">Test log</a> &nbsp; · &nbsp; <a href="Notes.md">QA notes</a>
+<script>
+const links=[...document.querySelectorAll('nav button')],img=document.querySelector('img');let index=0;
+function show(n){
+ index=(n+links.length)%links.length;
+ const current=links[index];
+ document.querySelector('#full').href=img.src='frames/'+current.dataset.file+'.png';
+ img.alt=current.textContent;document.querySelector('b').textContent=(index+1)+' / '+links.length+'   ·   '+img.alt;
+ links.forEach((a,i)=>a.setAttribute('aria-pressed',i===index));
+ const nav=document.querySelector('nav');
+ nav.scrollLeft=current.offsetLeft-nav.offsetLeft-(nav.clientWidth-current.clientWidth)/2;
+}
+links.forEach((link,i)=>link.onclick=()=>show(i));
+document.querySelector('#back').onclick=()=>show(index-1);
+document.querySelector('#next').onclick=()=>show(index+1);
+onkeydown=e=>{if(e.key==='ArrowLeft')show(index-1);if(e.key==='ArrowRight')show(index+1)};
+show(0);
+</script></html>

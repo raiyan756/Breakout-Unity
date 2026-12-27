@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breakout • Campaign review</title>
+<style>
+*{box-sizing:border-box}body{background:#0c1b27;color:#f5f7f9;font:16px/1.5 system-ui;margin:auto;padding:2rem 4vw;max-width:1170px}h1{font-size:clamp(1.7rem,4vw,3rem);line-height:1.08;margin:.65rem 0}small,a{color:#7ddcce}p,figcaption{color:#c2d3df}nav,footer{display:flex;align-items:center;gap:6px;flex-wrap:wrap}button{font:inherit;cursor:pointer;color:#eaf4fc;background:#1b3447;border:1px solid #3b5365;border-radius:7px;padding:.48rem .92rem}button:hover,button[aria-pressed=true]{background:#f8c46e;color:#162734}figure{margin:1rem 0}.scene{display:block;width:100%;aspect-ratio:1024/480;border-radius:10px}figcaption{margin:.65rem 0}footer span{margin-left:auto}#strip{display:flex;overflow:auto;gap:7px;padding:.75rem 0}#strip button{padding:3px;flex-shrink:0}#strip img{width:116px;display:block;border-radius:4px}a{text-underline-offset:4px}
+</style>
+<main><small>BREAKOUT &nbsp; / &nbsp; CHAPTER 01 &nbsp; / &nbsp; 14 DEC 2026</small>
+<h1>Campaign playthrough</h1>
+<p>Windows · Automated controls · Selected game camera frames without the touch HUD</p>
+<nav aria-label="Choose a mission"></nav>
+<h2 id="mission"></h2><p id="blurb"></p>
+<figure><a id="full" target="_blank"><img class="scene" id="hero" alt=""></a><figcaption aria-live="polite"></figcaption></figure>
+<footer><button id="prev">← Back</button><button id="next">Next →</button><span id="count"></span></footer>
+<div id="strip"></div>
+<p>Use the arrow keys to step through the frames. Open a frame for its original size. Supplementary tests have their own clock. Frames are samples, so the time between them varies.</p>
+<a href="runs/live.txt">Campaign log</a> &nbsp; · &nbsp; <a href="../../GAME_QA_REPORT.md">Findings</a></main>
+<script>
+const data=[["Breakout","Watch the green shutter and both stone arches. The camera rises even when the center of the arch is clear. The outline can blend into a stripe on the shutter.",[["01-000-play.png","1.0","Leave the alley"],["01-009-angle.png","9.2","Choose your route"],["01-010-step.png","10.6","Survive the ambush"],["01-015-loss.png","28.5","Hold the courtyard"],["01-029-angle.png","60.0","Defeat the Captain"],["01-031-play.png","71.0","Defeat the Captain"],["01-034-angle.png","81.5","Reach the escape point"],["retry1-01-010-motion.png","9.2","Choose your route"],["retry1-01-011-motion.png","9.4","Choose your route"],["retry1-01-012-motion.png","9.6","Choose your route"],["retry1-01-013-motion.png","9.7","Choose your route"]]],["Operation Lifeline","At the crane and the red container the camera changes pitch. The extra contact test shows how the container stops the character. In the rescue yard the crowd can surround the player.",[["02-005-step.png","10.0","Cross the cargo yard"],["02-010-step.png","22.7","Cross the cargo yard"],["02-022-angle.png","43.1","Recover the officer's keycard"],["02-028-play.png","71.0","Lure Warden into loading zone"],["02-033-angle.png","83.6","Escape lockdown · 28s"],["02-043-play.png","92.0","Escape lockdown · 19s"],["wall-02-006-edge.png","2.0","Reach the power station"],["wall-02-010-edge.png","3.0","Reach the power station"],["wall-02-014-edge.png","4.4","Reach the power station"],["wall-02-019-edge.png","5.2","Reach the power station"],["edge-02-019-blocked.png","39.9","Recover the officer's keycard"],["edge-02-021-blocked.png","43.4","Recover the officer's keycard"]]],["River of Fury","The freighter fills most of the river. The boat clears the narrow channel on the left. Rocks and the wake can share a similar white highlight.",[["03-002-step.png","11.5","Pass the shoals"],["03-008-play.png","43.0","Keep left of the ship"],["03-013-play.png","71.0","Dodge the amber lane"]]],["The Lost Jungle","The winch briefly locks movement while the bridge drops. The bridge log, rain and flood are visible in the same scene.",[["04-006-blocked.png","32.4","Lowering bridge"],["04-008-play.png","36.0","Outrun the flood"],["04-014-play.png","71.0","Search the map case"]]],["Edge of Death","The dark gaps contrast well with the stone. Snow reduces the contrast of pale lane markings on the final run.",[["05-000-play.png","1.0","Cross the gap"],["05-005-play.png","22.0","Cross the gap"],["05-009-play.png","43.0","Outrun the avalanche"]]],["Midnight Express","The coupler release pulls the view back rapidly. The engine sequence changes the framing again. Both transitions complete.",[["06-006-play.png","29.0","Release locks   1 / 2"],["06-007-blocked.png","35.9","Rear cars released"],["06-014-blocked.png","65.3","Stopping the express"],["pace4-06-007-motion.png","34.8","Rear cars released"],["pace4-06-009-motion.png","35.2","Rear cars released"],["pace4-06-014-motion.png","35.8","Rear cars released"]]],["Dust Storm","The convoy and slalom remain in view. The roadside lamps are small against the sand in daylight.",[["07-003-step.png","15.3","Break through the convoy"],["07-008-play.png","43.0","Follow the road lamps"],["07-013-play.png","71.0","Reach the bunker"]]],["Underground Zero","Compare the pump before and after draining. The water and the panel have similar colors, especially at thumbnail size.",[["08-000-play.png","1.0","Restore power   0 / 2"],["08-007-play.png","36.0","Drain the flooded wing"],["08-009-play.png","43.0","Draining the lab"],["08-014-play.png","71.0","Escape the pulse"]]],["City Under Siege","The companion follows the player across the roofs. The wet road and roof share similar blue tones. Check the landing edge at phone size.",[["09-002-play.png","15.0","Civilians safe   2 / 3"],["09-005-blocked.png","26.1","Clear this rooftop"],["09-010-play.png","50.0","Open the hangar road"],["09-017-play.png","85.0","Pilot has your brother"]]],["Wings of Freedom","Follow departure through the approach to Haven. At long range aircraft occupy very few pixels. Assess the HUD separately on the phone.",[["10-002-play.png","15.0","Secure runway · 15 / 18 hostiles"],["10-017-play.png","85.0","Runway departure · assisted takeoff"],["10-025-play.png","169.0","Radar · fly low or go west"],["10-029-play.png","205.0","Defeat ACE · reach Haven"],["10-033-step.png","250.4","Haven · 420 m · MOVE LEFT"],["10-036-play.png","265.0","Landing assist · touchdown"]]]], el=s=>document.querySelector(s), num=i=>String(i+1).padStart(2,'0')
+let m=0,f=0,items=[]
+function button(container,label,action){const b=document.createElement('button');b.textContent=label;b.onclick=action;el(container).append(b);return b}
+function display(j){
+ f=(j+items.length)%items.length
+ const [file,t,task]=items[f], test=file.startsWith('wall')?'Container contact':/^\d/.test(file)?'Campaign':'Real time'
+ el('#hero').src=el('#full').href='frames/'+file
+ el('#hero').alt=data[m][0]+' • '+task+' at '+t+' seconds'
+ el('figcaption').textContent=[test,t+' s',task].join('   /   ')
+ el('#count').textContent=(f+1)+' of '+items.length
+ Array.from(el('#strip').children).forEach((b,i)=>b.setAttribute('aria-pressed',i===f))
+ const b=el('#strip').children[f]
+ el('#strip').scrollLeft=b.offsetLeft-el('#strip').offsetLeft-el('#strip').clientWidth/2+62
+}
+function show(i){
+ m=i;items=data[m][2]
+ Array.from(el('nav').children).forEach((b,k)=>b.setAttribute('aria-pressed',i===k))
+ el('#mission').textContent=num(i)+'   /   '+data[m][0];el('#blurb').textContent=data[m][1];el('#strip').replaceChildren()
+ items.forEach(([file,t,task],j)=>{const b=button('#strip','',()=>display(j)),img=new Image();img.alt=task+' • '+t+' s';img.src='frames/'+file;b.append(img)})
+ display(0)
+}
+data.forEach(([name],i)=>button('nav',num(i),()=>{location.hash='m'+num(i);show(i)}).title=name)
+el('#prev').onclick=()=>display(f-1);el('#next').onclick=()=>display(f+1)
+window.onkeydown=e=>{if(e.key==='ArrowLeft')display(f-1);if(e.key==='ArrowRight')display(f+1)}
+window.onhashchange=()=>show(Math.min(9,Math.max(0,(Number(location.hash.slice(2))||1)-1)))
+window.onhashchange()
+</script></html>

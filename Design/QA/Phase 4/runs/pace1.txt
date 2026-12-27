@@ -1,0 +1,159 @@
+TOUR 1-3 graphics=Direct3D11 dt=0.03333334
+STEP 1.0 t=0.0 Escape wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Leave the alley
+PROBE 1.0 t=1.0 Escape wp=0 hero=(0.0, 2.1, 10.4) hp=100 obj=Leave the alley ctx= note=MISSION 1  /  BREAKOUT hpAmmo=0/0
+PHOTO 01-000-play.png 1.0 t=1.0 Escape wp=0 hero=(0.0, 2.1, 10.4) hp=100 obj=Leave the alley
+STEP 1.0 t=1.6 Guard wp=0 hero=(0.0, 1.0, 14.2) hp=100 obj=Disarm the guard
+PHOTO 01-001-step.png 1.0 t=1.6 Guard wp=0 hero=(0.0, 1.0, 14.2) hp=100 obj=Disarm the guard
+STOP 1.0 t=2.9 Guard wp=0 hero=(0.0, 1.0, 16.3) hp=89 obj=Disarm the guard stick=(0.00, 1.00) prompt= notice=Disarm the guard
+PHOTO 01-002-blocked.png 1.0 t=2.9 Guard wp=0 hero=(0.0, 1.0, 16.3) hp=89 obj=Disarm the guard
+STEP 1.0 t=4.8 Weapon wp=0 hero=(0.0, 1.0, 16.3) hp=78 obj=Collect the weapon
+PHOTO 01-003-step.png 1.0 t=4.8 Weapon wp=0 hero=(0.0, 1.0, 16.3) hp=78 obj=Collect the weapon
+STEP 1.1 t=4.8 Route wp=2 hero=(0.0, 1.0, 16.6) hp=100 obj=Choose your route
+PHOTO 01-004-step.png 1.1 t=4.8 Route wp=2 hero=(0.0, 1.0, 16.6) hp=100 obj=Choose your route
+PHOTO 01-005-angle.png 1.1 t=5.9 Route wp=2 hero=(-5.6, 1.0, 20.5) hp=100 obj=Choose your route
+PAN 1.1 t=5.9 Route wp=2 hero=(-5.6, 1.0, 20.5) hp=100 obj=Choose your route angle=4.45 old=(45.82, 14.00, 0.00) new=(50.27, 14.00, 0.00)
+PHOTO 01-006-angle.png 1.1 t=5.9 Route wp=2 hero=(-5.9, 1.0, 20.7) hp=100 obj=Choose your route
+PAN 1.1 t=5.9 Route wp=2 hero=(-5.9, 1.0, 20.7) hp=100 obj=Choose your route angle=5.37 old=(50.27, 14.00, 0.00) new=(55.65, 14.00, 0.00)
+PHOTO 01-007-angle.png 1.1 t=6.0 Route wp=2 hero=(-6.1, 1.0, 20.9) hp=100 obj=Choose your route
+PAN 1.1 t=6.0 Route wp=2 hero=(-6.1, 1.0, 20.9) hp=100 obj=Choose your route angle=6.23 old=(55.65, 14.00, 0.00) new=(61.87, 14.00, 0.00)
+STEP 1.1 t=7.1 Route wp=3 hero=(-11.7, 1.0, 24.8) hp=100 obj=Choose your route
+PHOTO 01-008-step.png 1.1 t=7.1 Route wp=3 hero=(-11.7, 1.0, 24.8) hp=100 obj=Choose your route
+PROBE 1.1 t=8.0 Route wp=3 hero=(-12.6, 1.0, 30.4) hp=100 obj=Choose your route ctx= note=Alley unlocked hpAmmo=12/24
+PHOTO 01-009-play.png 1.1 t=8.0 Route wp=3 hero=(-12.6, 1.0, 30.4) hp=100 obj=Choose your route
+PHOTO 01-010-motion.png 1.1 t=9.2 Route wp=3 hero=(-12.3, 1.0, 38.0) hp=100 obj=Choose your route
+PHOTO 01-011-motion.png 1.1 t=9.4 Route wp=3 hero=(-12.2, 1.0, 39.2) hp=100 obj=Choose your route
+PHOTO 01-012-angle.png 1.1 t=9.5 Route wp=3 hero=(-12.2, 1.0, 40.1) hp=100 obj=Choose your route
+PHOTO 01-013-motion.png 1.1 t=9.5 Route wp=3 hero=(-12.2, 1.0, 40.4) hp=100 obj=Choose your route
+PHOTO 01-014-motion.png 1.1 t=9.7 Route wp=3 hero=(-12.1, 1.0, 41.3) hp=100 obj=Choose your route
+STEP 1.1 t=10.9 Ambush wp=3 hero=(-11.8, 1.0, 49.2) hp=100 obj=Survive the ambush
+PHOTO 01-015-step.png 1.1 t=10.9 Ambush wp=3 hero=(-11.8, 1.0, 49.2) hp=100 obj=Survive the ambush
+PROBE 1.1 t=15.0 Ambush wp=3 hero=(-10.3, 1.0, 53.1) hp=91 obj=Survive the ambush ctx= note=Ambush! hpAmmo=11/12
+PHOTO 01-016-play.png 1.1 t=15.0 Ambush wp=3 hero=(-10.3, 1.0, 53.1) hp=91 obj=Survive the ambush
+STEP 1.1 t=17.1 Terminal wp=3 hero=(-10.3, 1.0, 53.1) hp=73 obj=Activate the gate
+PHOTO 01-017-step.png 1.1 t=17.1 Terminal wp=3 hero=(-10.3, 1.0, 53.1) hp=73 obj=Activate the gate
+STEP 1.1 t=20.4 Defense wp=3 hero=(4.8, 1.0, 67.9) hp=64 obj=Hold the courtyard
+PHOTO 01-018-step.png 1.1 t=20.4 Defense wp=3 hero=(4.8, 1.0, 67.9) hp=64 obj=Hold the courtyard
+PROBE 1.1 t=22.0 Defense wp=3 hero=(4.8, 1.0, 67.9) hp=46 obj=Hold the courtyard ctx= note=Hold the courtyard hpAmmo=4/0
+PHOTO 01-019-play.png 1.1 t=22.0 Defense wp=3 hero=(4.8, 1.0, 67.9) hp=46 obj=Hold the courtyard
+LOST 1.1 t=25.3 Defense wp=3 hero=(4.8, 1.0, 67.9) hp=0 obj=Hold the courtyard stage=Lost msg=Ammo replenished
+PHOTO 01-020-loss.png 1.1 t=25.3 Defense wp=3 hero=(4.8, 1.0, 67.9) hp=0 obj=Hold the courtyard
+STEP 1.1 t=25.3 Route wp=2 hero=(0.0, 1.0, 25.0) hp=100 obj=Choose your route
+PHOTO 01-021-step.png 1.1 t=25.3 Route wp=2 hero=(0.0, 1.0, 25.0) hp=100 obj=Choose your route
+STEP 1.1 t=27.2 Route wp=3 hero=(-11.8, 1.0, 25.0) hp=100 obj=Choose your route
+PHOTO 01-022-step.png 1.1 t=27.2 Route wp=3 hero=(-11.8, 1.0, 25.0) hp=100 obj=Choose your route
+PROBE 1.1 t=29.0 Route wp=3 hero=(-12.3, 1.0, 36.8) hp=100 obj=Choose your route ctx= note=Alley unlocked hpAmmo=12/24
+PHOTO 01-023-play.png 1.1 t=29.0 Route wp=3 hero=(-12.3, 1.0, 36.8) hp=100 obj=Choose your route
+PHOTO 01-024-motion.png 1.1 t=29.2 Route wp=3 hero=(-12.3, 1.0, 38.2) hp=100 obj=Choose your route
+PHOTO 01-025-motion.png 1.1 t=29.4 Route wp=3 hero=(-12.2, 1.0, 39.3) hp=100 obj=Choose your route
+PHOTO 01-026-angle.png 1.1 t=29.5 Route wp=3 hero=(-12.2, 1.0, 40.2) hp=100 obj=Choose your route
+PHOTO 01-027-motion.png 1.1 t=29.6 Route wp=3 hero=(-12.2, 1.0, 40.5) hp=100 obj=Choose your route
+PHOTO 01-028-motion.png 1.1 t=29.7 Route wp=3 hero=(-12.1, 1.0, 41.6) hp=100 obj=Choose your route
+STEP 1.1 t=30.9 Ambush wp=3 hero=(-11.8, 1.0, 49.0) hp=100 obj=Survive the ambush
+PHOTO 01-029-step.png 1.1 t=30.9 Ambush wp=3 hero=(-11.8, 1.0, 49.0) hp=100 obj=Survive the ambush
+PROBE 1.1 t=36.0 Ambush wp=3 hero=(-5.0, 1.0, 56.8) hp=82 obj=Survive the ambush ctx= note=Ambush! hpAmmo=12/12
+PHOTO 01-030-play.png 1.1 t=36.0 Ambush wp=3 hero=(-5.0, 1.0, 56.8) hp=82 obj=Survive the ambush
+STEP 1.1 t=42.4 Terminal wp=3 hero=(-1.0, 1.0, 57.0) hp=55 obj=Activate the gate
+PHOTO 01-031-step.png 1.1 t=42.4 Terminal wp=3 hero=(-1.0, 1.0, 57.0) hp=55 obj=Activate the gate
+PROBE 1.1 t=43.0 Terminal wp=3 hero=(1.2, 1.0, 60.6) hp=46 obj=Activate the gate ctx= note=Gate terminal available hpAmmo=8/4
+PHOTO 01-032-play.png 1.1 t=43.0 Terminal wp=3 hero=(1.2, 1.0, 60.6) hp=46 obj=Activate the gate
+STEP 1.1 t=45.1 Defense wp=3 hero=(5.8, 1.0, 67.6) hp=46 obj=Hold the courtyard
+PHOTO 01-033-step.png 1.1 t=45.1 Defense wp=3 hero=(5.8, 1.0, 67.6) hp=46 obj=Hold the courtyard
+LOST 1.1 t=50.0 Defense wp=3 hero=(5.8, 1.0, 67.6) hp=0 obj=Hold the courtyard stage=Lost msg=Ammo replenished
+PHOTO 01-034-loss.png 1.1 t=50.0 Defense wp=3 hero=(5.8, 1.0, 67.6) hp=0 obj=Hold the courtyard
+STEP 1.1 t=50.0 Route wp=2 hero=(0.0, 1.0, 25.0) hp=100 obj=Choose your route
+PHOTO 01-035-step.png 1.1 t=50.0 Route wp=2 hero=(0.0, 1.0, 25.0) hp=100 obj=Choose your route
+PROBE 1.1 t=50.1 Route wp=2 hero=(-0.3, 1.0, 25.0) hp=100 obj=Choose your route ctx= note=Checkpoint restored. You are ready to continue. hpAmmo=12/24
+PHOTO 01-036-play.png 1.1 t=50.1 Route wp=2 hero=(-0.3, 1.0, 25.0) hp=100 obj=Choose your route
+STEP 1.1 t=51.9 Route wp=3 hero=(-11.8, 1.0, 25.0) hp=100 obj=Choose your route
+PHOTO 01-037-step.png 1.1 t=51.9 Route wp=3 hero=(-11.8, 1.0, 25.0) hp=100 obj=Choose your route
+PHOTO 01-038-motion.png 1.1 t=53.9 Route wp=3 hero=(-12.3, 1.0, 38.2) hp=100 obj=Choose your route
+PHOTO 01-039-motion.png 1.1 t=54.1 Route wp=3 hero=(-12.2, 1.0, 39.1) hp=100 obj=Choose your route
+PHOTO 01-040-motion.png 1.1 t=54.3 Route wp=3 hero=(-12.2, 1.0, 40.1) hp=100 obj=Choose your route
+PHOTO 01-041-angle.png 1.1 t=54.3 Route wp=3 hero=(-12.2, 1.0, 40.1) hp=100 obj=Choose your route
+PHOTO 01-042-motion.png 1.1 t=54.5 Route wp=3 hero=(-12.2, 1.0, 40.8) hp=100 obj=Choose your route
+STEP 1.1 t=55.7 Ambush wp=3 hero=(-11.8, 1.0, 49.2) hp=100 obj=Survive the ambush
+PHOTO 01-043-step.png 1.1 t=55.7 Ambush wp=3 hero=(-11.8, 1.0, 49.2) hp=100 obj=Survive the ambush
+PROBE 1.1 t=57.0 Ambush wp=3 hero=(-10.3, 1.0, 53.1) hp=82 obj=Survive the ambush ctx= note=Ambush! hpAmmo=5/24
+PHOTO 01-044-play.png 1.1 t=57.0 Ambush wp=3 hero=(-10.3, 1.0, 53.1) hp=82 obj=Survive the ambush
+PROBE 1.1 t=64.0 Ambush wp=3 hero=(-1.0, 1.0, 57.0) hp=55 obj=Survive the ambush ctx= note=Ambush! hpAmmo=4/12
+PHOTO 01-045-play.png 1.1 t=64.0 Ambush wp=3 hero=(-1.0, 1.0, 57.0) hp=55 obj=Survive the ambush
+STEP 1.1 t=64.8 Terminal wp=3 hero=(-1.0, 1.0, 57.0) hp=55 obj=Activate the gate
+PHOTO 01-046-step.png 1.1 t=64.8 Terminal wp=3 hero=(-1.0, 1.0, 57.0) hp=55 obj=Activate the gate
+STEP 1.1 t=67.5 Defense wp=3 hero=(5.8, 1.0, 67.5) hp=55 obj=Hold the courtyard
+PHOTO 01-047-step.png 1.1 t=67.5 Defense wp=3 hero=(5.8, 1.0, 67.5) hp=55 obj=Hold the courtyard
+PROBE 1.1 t=71.0 Defense wp=3 hero=(5.8, 1.0, 67.5) hp=36 obj=Hold the courtyard ctx= note=Ammo replenished hpAmmo=6/48
+PHOTO 01-048-play.png 1.1 t=71.0 Defense wp=3 hero=(5.8, 1.0, 67.5) hp=36 obj=Hold the courtyard
+LOST 1.1 t=74.0 Defense wp=3 hero=(5.8, 1.0, 67.5) hp=0 obj=Hold the courtyard stage=Lost msg=Ammo replenished
+PHOTO 01-049-loss.png 1.1 t=74.0 Defense wp=3 hero=(5.8, 1.0, 67.5) hp=0 obj=Hold the courtyard
+STEP 1.1 t=74.0 Route wp=2 hero=(0.0, 1.0, 25.0) hp=100 obj=Choose your route
+PHOTO 01-050-step.png 1.1 t=74.0 Route wp=2 hero=(0.0, 1.0, 25.0) hp=100 obj=Choose your route
+STEP 1.1 t=75.8 Route wp=3 hero=(-11.8, 1.0, 25.0) hp=100 obj=Choose your route
+PHOTO 01-051-step.png 1.1 t=75.8 Route wp=3 hero=(-11.8, 1.0, 25.0) hp=100 obj=Choose your route
+PHOTO 01-052-motion.png 1.1 t=77.9 Route wp=3 hero=(-12.3, 1.0, 38.1) hp=100 obj=Choose your route
+PROBE 1.1 t=78.0 Route wp=3 hero=(-12.2, 1.0, 39.0) hp=100 obj=Choose your route ctx= note=Alley unlocked hpAmmo=12/24
+PHOTO 01-053-play.png 1.1 t=78.0 Route wp=3 hero=(-12.2, 1.0, 39.0) hp=100 obj=Choose your route
+PHOTO 01-054-motion.png 1.1 t=78.1 Route wp=3 hero=(-12.2, 1.0, 39.3) hp=100 obj=Choose your route
+PHOTO 01-055-angle.png 1.1 t=78.2 Route wp=3 hero=(-12.2, 1.0, 40.2) hp=100 obj=Choose your route
+PHOTO 01-056-motion.png 1.1 t=78.2 Route wp=3 hero=(-12.2, 1.0, 40.5) hp=100 obj=Choose your route
+PHOTO 01-057-motion.png 1.1 t=78.4 Route wp=3 hero=(-12.1, 1.0, 41.5) hp=100 obj=Choose your route
+STEP 1.1 t=79.6 Ambush wp=3 hero=(-11.8, 1.0, 49.1) hp=100 obj=Survive the ambush
+PHOTO 01-058-step.png 1.1 t=79.6 Ambush wp=3 hero=(-11.8, 1.0, 49.1) hp=100 obj=Survive the ambush
+PROBE 1.1 t=85.0 Ambush wp=3 hero=(-4.3, 1.0, 57.1) hp=55 obj=Survive the ambush ctx= note=Ambush! hpAmmo=12/12
+PHOTO 01-059-play.png 1.1 t=85.0 Ambush wp=3 hero=(-4.3, 1.0, 57.1) hp=55 obj=Survive the ambush
+STEP 1.1 t=88.6 Terminal wp=3 hero=(-1.0, 1.0, 57.0) hp=37 obj=Activate the gate
+PHOTO 01-060-step.png 1.1 t=88.6 Terminal wp=3 hero=(-1.0, 1.0, 57.0) hp=37 obj=Activate the gate
+STEP 1.1 t=91.3 Defense wp=3 hero=(5.8, 1.0, 67.5) hp=37 obj=Hold the courtyard
+PHOTO 01-061-step.png 1.1 t=91.3 Defense wp=3 hero=(5.8, 1.0, 67.5) hp=37 obj=Hold the courtyard
+PROBE 1.1 t=92.0 Defense wp=3 hero=(5.8, 1.0, 67.5) hp=37 obj=Hold the courtyard ctx= note=Hold the courtyard hpAmmo=8/0
+PHOTO 01-062-play.png 1.1 t=92.0 Defense wp=3 hero=(5.8, 1.0, 67.5) hp=37 obj=Hold the courtyard
+LOST 1.1 t=96.4 Defense wp=3 hero=(5.8, 1.0, 67.5) hp=0 obj=Hold the courtyard stage=Lost msg=Ammo replenished
+PHOTO 01-063-loss.png 1.1 t=96.4 Defense wp=3 hero=(5.8, 1.0, 67.5) hp=0 obj=Hold the courtyard
+STEP 1.1 t=96.4 Route wp=2 hero=(0.0, 1.0, 25.0) hp=100 obj=Choose your route
+PHOTO 01-064-step.png 1.1 t=96.4 Route wp=2 hero=(0.0, 1.0, 25.0) hp=100 obj=Choose your route
+STEP 1.1 t=98.3 Route wp=3 hero=(-11.8, 1.0, 25.0) hp=100 obj=Choose your route
+PHOTO 01-065-step.png 1.1 t=98.3 Route wp=3 hero=(-11.8, 1.0, 25.0) hp=100 obj=Choose your route
+PROBE 1.1 t=99.0 Route wp=3 hero=(-12.6, 1.0, 29.7) hp=100 obj=Choose your route ctx= note=Alley unlocked hpAmmo=12/24
+PHOTO 01-066-play.png 1.1 t=99.0 Route wp=3 hero=(-12.6, 1.0, 29.7) hp=100 obj=Choose your route
+PHOTO 01-067-motion.png 1.1 t=100.3 Route wp=3 hero=(-12.3, 1.0, 38.2) hp=100 obj=Choose your route
+PHOTO 01-068-motion.png 1.1 t=100.5 Route wp=3 hero=(-12.2, 1.0, 39.3) hp=100 obj=Choose your route
+PHOTO 01-069-angle.png 1.1 t=100.6 Route wp=3 hero=(-12.2, 1.0, 40.2) hp=100 obj=Choose your route
+PHOTO 01-070-motion.png 1.1 t=100.7 Route wp=3 hero=(-12.2, 1.0, 40.5) hp=100 obj=Choose your route
+PHOTO 01-071-motion.png 1.1 t=100.8 Route wp=3 hero=(-12.2, 1.0, 41.6) hp=100 obj=Choose your route
+STEP 1.1 t=102.0 Ambush wp=3 hero=(-11.9, 1.0, 49.2) hp=100 obj=Survive the ambush
+PHOTO 01-072-step.png 1.1 t=102.0 Ambush wp=3 hero=(-11.9, 1.0, 49.2) hp=100 obj=Survive the ambush
+PROBE 1.1 t=106.0 Ambush wp=3 hero=(-5.9, 1.0, 55.0) hp=55 obj=Survive the ambush ctx= note=Ambush! hpAmmo=12/12
+PHOTO 01-073-play.png 1.1 t=106.0 Ambush wp=3 hero=(-5.9, 1.0, 55.0) hp=55 obj=Survive the ambush
+STEP 1.1 t=111.6 Terminal wp=3 hero=(-1.0, 1.0, 57.0) hp=52 obj=Activate the gate
+PHOTO 01-074-step.png 1.1 t=111.6 Terminal wp=3 hero=(-1.0, 1.0, 57.0) hp=52 obj=Activate the gate
+PROBE 1.1 t=113.0 Terminal wp=3 hero=(3.6, 1.0, 62.9) hp=52 obj=Activate the gate ctx= note=Gate terminal available hpAmmo=0/12
+PHOTO 01-075-play.png 1.1 t=113.0 Terminal wp=3 hero=(3.6, 1.0, 62.9) hp=52 obj=Activate the gate
+STEP 1.1 t=114.3 Defense wp=3 hero=(5.8, 1.0, 67.6) hp=52 obj=Hold the courtyard
+PHOTO 01-076-step.png 1.1 t=114.3 Defense wp=3 hero=(5.8, 1.0, 67.6) hp=52 obj=Hold the courtyard
+PROBE 1.1 t=120.0 Defense wp=3 hero=(5.8, 1.0, 67.6) hp=10 obj=Hold the courtyard ctx= note=Ammo replenished hpAmmo=0/48
+PHOTO 01-077-play.png 1.1 t=120.0 Defense wp=3 hero=(5.8, 1.0, 67.6) hp=10 obj=Hold the courtyard
+LOST 1.1 t=121.0 Defense wp=3 hero=(5.8, 1.0, 67.6) hp=0 obj=Hold the courtyard stage=Lost msg=Ammo replenished
+PHOTO 01-078-loss.png 1.1 t=121.0 Defense wp=3 hero=(5.8, 1.0, 67.6) hp=0 obj=Hold the courtyard
+STEP 1.1 t=121.0 Route wp=2 hero=(0.0, 1.0, 25.0) hp=100 obj=Choose your route
+PHOTO 01-079-step.png 1.1 t=121.0 Route wp=2 hero=(0.0, 1.0, 25.0) hp=100 obj=Choose your route
+STEP 1.1 t=122.9 Route wp=3 hero=(-11.8, 1.0, 25.0) hp=100 obj=Choose your route
+PHOTO 01-080-step.png 1.1 t=122.9 Route wp=3 hero=(-11.8, 1.0, 25.0) hp=100 obj=Choose your route
+PHOTO 01-081-motion.png 1.1 t=124.9 Route wp=3 hero=(-12.3, 1.0, 38.1) hp=100 obj=Choose your route
+PHOTO 01-082-motion.png 1.1 t=125.1 Route wp=3 hero=(-12.2, 1.0, 39.2) hp=100 obj=Choose your route
+PHOTO 01-083-angle.png 1.1 t=125.2 Route wp=3 hero=(-12.2, 1.0, 40.2) hp=100 obj=Choose your route
+PHOTO 01-084-motion.png 1.1 t=125.3 Route wp=3 hero=(-12.2, 1.0, 40.4) hp=100 obj=Choose your route
+PHOTO 01-085-motion.png 1.1 t=125.4 Route wp=3 hero=(-12.1, 1.0, 41.6) hp=100 obj=Choose your route
+STEP 1.1 t=126.6 Ambush wp=3 hero=(-11.8, 1.0, 49.0) hp=100 obj=Survive the ambush
+PHOTO 01-086-step.png 1.1 t=126.6 Ambush wp=3 hero=(-11.8, 1.0, 49.0) hp=100 obj=Survive the ambush
+PROBE 1.1 t=127.0 Ambush wp=3 hero=(-10.9, 1.0, 51.6) hp=100 obj=Survive the ambush ctx= note=Ambush! hpAmmo=10/24
+PHOTO 01-087-play.png 1.1 t=127.0 Ambush wp=3 hero=(-10.9, 1.0, 51.6) hp=100 obj=Survive the ambush
+PROBE 1.1 t=134.0 Ambush wp=3 hero=(-1.0, 1.0, 57.0) hp=82 obj=Survive the ambush ctx= note=Ambush! hpAmmo=8/12
+PHOTO 01-088-play.png 1.1 t=134.0 Ambush wp=3 hero=(-1.0, 1.0, 57.0) hp=82 obj=Survive the ambush
+STEP 1.1 t=135.6 Terminal wp=3 hero=(-1.0, 1.0, 57.0) hp=64 obj=Activate the gate
+PHOTO 01-089-step.png 1.1 t=135.6 Terminal wp=3 hero=(-1.0, 1.0, 57.0) hp=64 obj=Activate the gate
+STEP 1.1 t=138.3 Defense wp=3 hero=(5.8, 1.0, 67.5) hp=64 obj=Hold the courtyard
+PHOTO 01-090-step.png 1.1 t=138.3 Defense wp=3 hero=(5.8, 1.0, 67.5) hp=64 obj=Hold the courtyard
+PROBE 1.1 t=141.0 Defense wp=3 hero=(5.8, 1.0, 67.5) hp=70 obj=Hold the courtyard ctx= note=Ammo replenished hpAmmo=10/48
+PHOTO 01-091-play.png 1.1 t=141.0 Defense wp=3 hero=(5.8, 1.0, 67.5) hp=70 obj=Hold the courtyard
+LOST 1.1 t=145.1 Defense wp=3 hero=(5.8, 1.0, 67.5) hp=0 obj=Hold the courtyard stage=Lost msg=Ammo replenished
+PHOTO 01-092-loss.png 1.1 t=145.1 Defense wp=3 hero=(5.8, 1.0, 67.5) hp=0 obj=Hold the courtyard
+RESULT 1 Lost seconds=145.1 losses=6 refills=6 stalls=1 off=0.00 hidden=1.07 longest=0.18 angle=6.23 flips=24 jump=2.24 overlap=0/4291 max=0.00 npcs=0 

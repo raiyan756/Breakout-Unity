@@ -1,0 +1,155 @@
+CAMPAIGN AND MOBILE INTERFACE   /   PHASE 5   /   14 DECEMBER 2026
+
+Open Design/QA/Phase 5/Review.html for the new controls, campaign map, menu and results screens. See Notes.md for desktop test coverage. Mobile QA and packaging are pending.
+
+CAMPAIGN REVIEW   /   PHASE 4   /   14 DECEMBER 2026
+
+The Windows player completed all ten missions with automated input. See Design/GAME_QA_REPORT.md and Design/QA/Phase 4/Review.html for evidence. The Phase 5 update above covers camera and prompt fixes. A human playtest and Android QA remain open. No release build was created.
+
+VISUAL UPGRADE   /   PHASES 1-3   /   14 DECEMBER 2026
+
+All ten missions have an updated visual pass, character movement and camera framing. Open Design/Visual Upgrade/Review.html to compare 11 scenes and inspect 15 detail views. Desktop checks passed for 346 campaign and camera assertions plus 22 simulated traversals. The Editor reported a search indexing exception during startup and completed rendering. The desktop follow-up is documented in Phase 4. Android verification remains pending. No release build was created.
+
+CHAPTER 1   /   MISSIONS 07 TO 10   /   14 DECEMBER 2026
+
+Dust Storm, Underground Zero, City Under Siege and Wings of Freedom now include the convoy, flooded lab, civilian evacuation and Haven finale. All ten missions are available in the Unity source. The latest desktop run passed 306 campaign checks and 22 simulated on-foot traversals. Scripted checks do not cover live play on a phone. The isolated Editor logged a search indexing exception and completed all 20 previews. See Design/Chapter 1 - Campaign Checklist.md for each section and pending device tests. Android packaging remains deferred.
+
+MIDNIGHT EXPRESS   /   MISSION 06   /   14 DECEMBER 2026
+
+Added the keycard, moving signals, three rescues, timed releases, coach separation, Conductor encounter and braking sequence. Desktop checks passed for 264 campaign assertions and 22 simulated traversals. See Design/Chapter 1 - Campaign Checklist.md and Design/Previews/Midnight Express. Android testing and packaging are pending.
+
+EDGE OF DEATH   /   MISSION 05   /   14 DECEMBER 2026
+
+Updated marked jumps, rescue, rolling boulders, steerable zipline and the avalanche run to the station. Desktop checks passed for 235 campaign assertions and 22 simulated traversals. See Design/Chapter 1 - Campaign Checklist.md and Design/Previews/Edge of Death. Android testing and packaging are pending.
+
+THE LOST JUNGLE   /   MISSION 04   /   14 DECEMBER 2026
+
+Updated the trail, drawbridge, flood escape and Hunter fight. Both desktop suites passed with 218 campaign checks and 22 movement checks. See Design/Chapter 1 - Campaign Checklist.md and Design/Previews/The Lost Jungle. Phone testing and Android packaging are pending.
+
+RIVER OF FURY   /   MISSION 03   /   14 DECEMBER 2026
+
+Updated boat controls, water, steering around obstacles, patrols, repairs, Barracuda and beach landing. The desktop campaign suite passed 194 checks. Six Editor camera previews are in Design/Previews/River of Fury. See the campaign checklist for controls and remaining phone checks. Android and iOS packages are unchanged.
+
+THE LAST ESCAPE   /   TEN-MISSION UNITY SOURCE   /   14 DECEMBER 2026
+
+See Design\Chapter 1 - Campaign Checklist.md for the route, controls, preview instructions, scope and remaining QA. To try a single mission, stop Play mode and choose Tools > Breakout > Preview in Unity. For normal progress, open Assets/Scenes/Adventure.unity and press Play.
+Slots 03 to 09 now lead from the river to the city. The old flight and its saved records use slot 10. The signed 1.0.1 APK and AAB below are the previous three-mission version. Android packaging is deferred.
+
+BREAKOUT 1.0.1    /    14 DECEMBER 2026    /    WARDEN UPDATE
+
+Use Builds\Android\Breakout-v1.0.1.apk or Breakout.apk for direct installs and Builds\Android\Breakout-v1.0.1.aab for Play. Code 16, same app ID and signing certificate as 1.0.0. Update the existing app in place. A snapshot of the changed source and release settings is in Builds\Checkpoints\before-warden-v100.
+
+Mission 2 now has moving bursts, telegraphed rushes and short-range shockwaves. The Warden pursues at 7.8 units per second and accelerates to 9.5 after losing a plate. With the remote ready, approach the striped zone, tap DROP LOAD when the Warden is inside and dodge out. A successful drop interrupts the attack and creates an opening. The second plate still prevents skipping the crane objective.
+
+The focused Unity test (-mobile-control-check -warden-only) passed 23 checks, including blocking the direct path to the loading zone, the two crane hits, cover and the escape checkpoint. Verified both signed Android files, bundle validation and 16 KB alignment. Installed the APK on Pixel 6 and verified the installation hash and both pre-existing save hashes. The new encounter was tested in the Unity harness, not played through on the phone. No Play upload was made.
+
+BREAKOUT 1.0.0   /   CHAPTER 1   /   14 DECEMBER 2026
+
+The pre-change snapshot is Builds\Checkpoints\before-chapter1-v0111. The original game and its Android saves use a different app ID and remain separate.
+Release files in Builds\Android are Breakout-v1.0.0.apk and Breakout-v1.0.0.aab. Breakout.apk is a matching copy. See Chapter-1 for hashes, store copy, phone captures and signing notes.
+The campaign includes three missions, mission briefings, touch guidance, chapter ending, replay, three-star challenges, local best scores and times, audio, haptics and frame rate preferences. Ground recovery starts five seconds after damage at 4 HP per second to 80. Larger raised action buttons, ammo prompts and a reload ring accompany the existing joystick. Operation Lifeline has animated water and new danger and bridge signals.
+
+Validation
+28 focused logic checks passed in the desktop test harness. On Pixel 6 the initial release build was checked with temporary saves for menu, movement, retry, combat, reload, water, healing feedback, aircraft controls and missile consumption. A takeoff hint overflow was found and corrected. The final APK was reinstalled, the takeoff hint was checked on the phone and the installed APK hash matched the release file. The fresh installation was returned to the original first-play menu after removing the test saves. No full campaign walkthrough or multi-device compatibility sweep was performed. A Unity startup log reports an absent Play AssetPackManager class on direct install. No separate asset packs are used and the game loaded all three tested scenes.
+APK and AAB signatures, identifiers and manifests verified. Release code 15, ARM64, API 26 to target 36, 16 KB alignment. Bundletool validation and split generation passed. No upload or Play Console review has been performed.
+
+EARLIER DEVELOPMENT NOTES
+
+BREAKOUT - IMPLEMENTATION STATUS
+Version 0.10.0 / 10 December 2026
+
+DELIVERED SCOPE
+Operation Lifeline replaces the old Mission 2 inside the existing three-mission campaign.
+Mission 1 remains playable; its Captain and shared enemy combat were strengthened after player feedback.
+Android packaging is now authorized for the complete M1/M2/M3 campaign with the new app icon. Older APK files remain available.
+
+MISSION 2
+Immediate six-enemy dock assault. All regular entry, alarm, power, cargo and rescue squads have three times their previous members; the Warden remains a single boss. Extra units use collision-checked spawn positions.
+Three-stage power interaction, counterattack after isolation, live-water hazard, animated bridge and checkpoint.
+Two moving forklifts, suspended cargo, stronger conveyor and two timed steam jets on the maintenance route. Cargo interceptors pressure the crossing; solid east-side stacks prevent bypassing every hazard.
+Manifest lookup, officer keycard pickup, identified container rescue and optional medical kit.
+Protected pilot route, crane remote, Warden with two environmental shield phases.
+32-second lockdown escape with three override shutters, occupied-door safety and extraction.
+Three checkpoints preserve their exact ammunition; completion saves best rank/time and unlocks Mission 3.
+S rank awards a visible Rescue Ace character patch.
+
+GUIDANCE AND PRESENTATION
+Fresh missions begin with a short English radio conversation. NEXT/BACK/SKIP and pause-menu replay are available.
+The briefing pauses gameplay. Current objectives remain visible; context instructions appear when tasks change and can be recalled with ?.
+Direction/distance indicator, world objective marker, and a separate Harbor Terminal map.
+Detailed carbines, bent-arm grip, recoil, muzzle flashes, shoulder webbing, knee pads, boots, helmets/headsets and distinct enemy uniforms.
+Solid scenery no longer fades. Camera pitch changes to clear blocking architecture. All shipping containers have solid collision; the moving container uses a kinematic body. High-speed movement is subdivided, and boss collision radii match their larger models. Navigation clearance follows actor radius and handles targets close to walls. The boss crane uses a compact weight that retracts without entering the Warden or disappearing.
+
+COMBAT CORRECTIONS
+Shared ground enemies detect visible players up to 25 metres, pursue around solid cover, strafe and fire warned bursts.
+Pursuit speed is 4.1-4.8 m/s and standard hostile bullets travel at 24 m/s.
+Ranged enemies keep fighting during cosmetic hit reactions instead of being permanently stun-locked.
+Mission 1 patrol health: 330-380. Mission 2 sentries/patrols: 330-360; officer: 450; Warden: 900 with two shield phases.
+Captain health: 1,350. Hunts at 6.5 m/s (8 when enraged), charges at 14-17 m/s, fires 5/8-shot bursts and uses a warned area shockwave.
+Removed the Captain's fourteen-metre early return that froze attacks when the player moved away.
+Captain bullets originate at the actual gun muzzle and target the player's current position for each shot. Visible gun orientation and muzzle flash use that same aim.
+Hostile tracers are larger and emissive; cover still blocks physical bullets.
+Boss ammunition/health supplies allow the stronger fight to be completed without artificial test healing or infinite ammo.
+
+VERIFICATION
+Unity Windows development build succeeded. Final build passed full M1 walkthrough (53 checks), full M2 walkthrough (79), cold-save restore (1), M2 systems including gates/crane/checkpoints (42), and enemy combat (9).
+fresh-mission1.log : BREAKOUT_PASSED checks=53
+fresh-mission2.log : LIFELINE_PASSED checks=79
+fresh-mission2-continue.log : LIFELINE_PASSED checks=1
+fresh-mission2-systems.log : LIFELINE_PASSED checks=42
+fresh-enemy-combat.log : LIFELINE_PASSED checks=9
+fresh-captain-aim.log : BREAKOUT_PASSED checks=14
+fresh-captain-aggression.log : BREAKOUT_PASSED checks=7
+Earlier targeted checks passed container/camera collision (234) and Captain aggression (7). The remaining repeat checks were stopped at the user's request; no claim that the entire final suite completed.
+Automated tests use an isolated test-run.json and do not overwrite normal player progress.
+
+LIMITS
+This is a stylized playable development preview, not a claim of AAA visuals or zero defects.
+Physical Android performance has not been tested in this update. New APK packaging follows the user request.
+The radio briefing is readable dialogue; existing human voice callouts remain. Full voiced dialogue is not implemented.
+Mission 3 now uses the Haven flight route described below. Missions 4 and 5 remain future entries.
+
+OPEN
+Unity: C:\A Day in Dhaka\Game
+Scene: Assets/Scenes/Adventure.unity
+Fresh launcher: C:\A Day in Dhaka\Builds\Breakout-Fresh-M1-M2\Play Fresh M1-M2.cmd
+Uses a new separate progress file; the old campaign save is preserved.
+Controls and walkthrough: C:\A Day in Dhaka\How to Play.txt
+
+MISSION 3 - WINGS OF FREEDOM (0.10.0)
+18 airfield defenders across patrol/depot/hangar sectors, including a 750-HP commander. All must be defeated before boarding. Extra ammunition and dropped supplies support the encounter.
+Six-kilometre flight route: assisted takeoff, rolling interceptor reinforcements, radar corridor with low-altitude or west-side bypass, 650-HP Spectre ace, and assisted landing at Haven.
+Three initial interceptors; subsequent arrivals start well ahead of the camera. Up to six active attackers; excess fighters retreat. Aircraft use continuous banked movement.
+Stable target lock, cannon heat/cooling, homing missiles, missile replenishment, flares, roll and timed boost. Flight projectiles are pooled; active effects are capped. Touch controls display action names/cooldowns; flight HUD displays speed, altitude and route progress.
+Boarding and mid-route checkpoints; missed landing goes around. Low-altitude assist prevents accidental descent crashes, actual terrain impact fails. Landing disables weapons. Mission-specific route map and English radio briefing.
+M2 NEXT CHAPTER goes directly to M3. A separate M3 preview launcher leaves campaign progress intact.
+Validation: M3 full walkthrough passed 72 checks; mobile-input/flight/landing systems passed 27 checks. M1/M2 full suites intentionally not rerun. Desktop test averages were 59.8/59.2 FPS, not a physical Android benchmark. A test-navigation pickup proximity issue was corrected before the successful walkthrough.
+Preview: C:\A Day in Dhaka\Builds\Breakout-M3\Play Mission 3.cmd
+
+ANDROID RELEASE COMPLETE
+APK: C:\A Day in Dhaka\Builds\Android\Breakout.apk (0.10.0 / versionCode 11, 30,925,614 bytes).
+Unity assembleRelease succeeded. APK signature verified and matches the prior v0.7 signing certificate. Manifest is not debuggable; app label Breakout, ARM64, Android API 26+. New launcher icon is assigned. No custom development console is included. Physical Android gameplay/performance was not retested.
+
+
+ANDROID STARTUP FIX - 0.10.1 / versionCode 12 / 13 December 2026
+Pixel 6 / Android 17 reproduced: only the legacy city background rendered; no campaign UI.
+Device log: SphereCollider absent from stripped native registration, followed by NullReferenceException in EscapeArt.Part -> Person -> campaign Build.
+Fix: Assets/link.xml preserves runtime primitive renderer/collider types, including SphereCollider, CapsuleCollider and MeshCollider. Optional decorative collider cleanup checks for null.
+Generated Android UnityClassRegistration.cpp now registers SphereCollider and MeshCollider. Release APK built and signature verified; manifest is not debuggable.
+Installed using adb install -r on the connected Pixel 6. Save backup is in workspace work/android-save-backup-2026-12-13.
+Physical validation: menu displayed, PLAY opened briefing, SKIP opened M1, joystick moved player and objective distance changed from 13 m to 8 m. No missing-collider or NullReferenceException in the new process log. Game left paused for the user.
+Unity still logs its optional Play Asset Delivery class probe at engine startup; it does not prevent this standalone APK from running.
+Latest APK: C:\A Day in Dhaka\Builds\Android\Breakout-v0.10.1.apk (also copied to Breakout.apk).
+Reference: https://docs.unity3d.com/ScriptReference/GameObject.CreatePrimitive.html
+
+MOBILE CONTROLS AND CAMERA UPDATE - 0.11.1 / versionCode 14 / 13 December 2026
+Fixed ground camera at 50-degree pitch, smooth positional follow and no campaign camera shake. Two-finger world-area pinch preserves joystick/action touches. Empty earned weapons offer a guarded 12/48 ammo refill. Kenney CC0 Protagonists player/enemy rigs include two-hand weapon posing and conditional behind-cover silhouette.
+Joystick changed from 148 to 160 logical pixels, bottom margin 34 to 64, knob 56 to 60. Pointer capture remains active outside the ring, with an 8% center deadzone; flight BOOST moved upward to avoid overlap.
+Locomotion explicitly loops authored walk/run clips, scales playback to actual collision-resolved speed and returns to idle when blocked/stopped. Movement faces travel direction unless attacking; aiming while moving backward reverses the gait.
+Player gunshots have a bright 0.13-second tracer, longer muzzle flash and surface hit sparks. Trails expire automatically; weapon damage and ammo rules are unchanged.
+Lifeline regular squads alternate two/three members instead of three each: opening and cargo sections each have five guards rather than six. Boss health/obstacles remain. Ordinary guards acquire targets through an 18m/120-degree sight cone and clear line of sight; being hit or hearing player gunfire still alerts them. No forced alert on spawn. Radio briefing and guidance match the new infiltration behavior.
+Focused logic validation: 12 checks passed in mobile-control-headless.log, covering walk/run continuation, stop/idle, tracer lifetime/cleanup, M2 opening/cargo counts, eight-second safe entry, behind-guard approach, blocked visibility and clear-view attack. UI checks are performed separately on the physical phone; headless results do not claim visual validation.
+Build regression found during verification: URP stripped every ForwardLit vertex variant and rendered only the HUD on Android. AndroidBuild now pins the mobile pipeline/quality before collecting variants. Verified ForwardLit vertex variants retained: 24 for GLES3 and 24 for Vulkan, instead of zero. Normal unused-variant stripping remains enabled. Desktop rendered test attempt also exposed missing stripped SSAO resources; that attempt is not counted as a pass.
+Final Android validation: rebuilt APK installed successfully on the connected Pixel 6 (Android 17), version 0.11.1 / code 14. World, Kenney characters, weapons and HUD render normally after the pipeline correction. M2 opening showed five guards and full player health after eight seconds idle. Raised joystick, movement and simultaneous firing exercised on-device; refill produced 12/48. Ground visual captures are in workspace work/controls-final-*.png. New process log has no NullReferenceException, MissingReferenceException, fatal exception or ANR matches. Full mission walkthroughs were not repeated.
+Both current user save files (M2 progress, captured in work/phone-controls-before) restored byte-for-byte and hashes compared after physical checks. Temporary ADB gesture helpers removed. App reopened at the original mission menu.
+Final release APK: C:\A Day in Dhaka\Builds\Android\Breakout-v0.11.1.apk (31,488,874 bytes), also copied to Breakout.apk. APK signature verifies; manifest is ARM64, API 26+, not debuggable. No development console/watermark in the release UI.

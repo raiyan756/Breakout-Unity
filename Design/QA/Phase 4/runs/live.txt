@@ -1,0 +1,475 @@
+TOUR 1-10 graphics=Direct3D11 dt=0.03333334
+STEP 1.0 t=0.0 Escape wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Leave the alley
+PROBE 1.0 t=1.0 Escape wp=0 hero=(0.0, 2.1, 10.4) hp=100 obj=Leave the alley ctx= note=MISSION 1  /  BREAKOUT hpAmmo=0/0
+PHOTO 01-000-play.png 1.0 t=1.0 Escape wp=0 hero=(0.0, 2.1, 10.4) hp=100 obj=Leave the alley
+STEP 1.0 t=1.3 Guard wp=0 hero=(0.0, 1.0, 14.2) hp=100 obj=Disarm the guard
+PHOTO 01-001-step.png 1.0 t=1.3 Guard wp=0 hero=(0.0, 1.0, 14.2) hp=100 obj=Disarm the guard
+STOP 1.0 t=2.6 Guard wp=0 hero=(0.0, 1.0, 16.4) hp=89 obj=Disarm the guard stick=(0.00, 1.00) prompt= notice=Disarm the guard
+PHOTO 01-002-blocked.png 1.0 t=2.6 Guard wp=0 hero=(0.0, 1.0, 16.4) hp=89 obj=Disarm the guard
+STEP 1.0 t=4.5 Weapon wp=0 hero=(0.0, 1.0, 16.4) hp=78 obj=Collect the weapon
+PHOTO 01-003-step.png 1.0 t=4.5 Weapon wp=0 hero=(0.0, 1.0, 16.4) hp=78 obj=Collect the weapon
+STEP 1.1 t=4.5 Route wp=2 hero=(0.0, 1.0, 16.6) hp=100 obj=Choose your route
+PHOTO 01-004-step.png 1.1 t=4.5 Route wp=2 hero=(0.0, 1.0, 16.6) hp=100 obj=Choose your route
+PHOTO 01-005-angle.png 1.1 t=5.6 Route wp=2 hero=(-5.7, 1.0, 20.6) hp=100 obj=Choose your route
+PAN 1.1 t=5.6 Route wp=2 hero=(-5.7, 1.0, 20.6) hp=100 obj=Choose your route angle=4.05 old=(47.36, 14.00, 0.00) new=(51.41, 14.00, 0.00)
+PHOTO 01-006-angle.png 1.1 t=5.6 Route wp=2 hero=(-5.9, 1.0, 20.7) hp=100 obj=Choose your route
+PAN 1.1 t=5.6 Route wp=2 hero=(-5.9, 1.0, 20.7) hp=100 obj=Choose your route angle=5.08 old=(51.41, 14.00, 0.00) new=(56.49, 14.00, 0.00)
+STEP 1.1 t=6.8 Route wp=3 hero=(-11.7, 1.0, 24.8) hp=100 obj=Choose your route
+PHOTO 01-007-step.png 1.1 t=6.8 Route wp=3 hero=(-11.7, 1.0, 24.8) hp=100 obj=Choose your route
+PROBE 1.1 t=8.0 Route wp=3 hero=(-12.5, 1.0, 32.7) hp=100 obj=Choose your route ctx= note=Alley unlocked hpAmmo=12/24
+PHOTO 01-008-play.png 1.1 t=8.0 Route wp=3 hero=(-12.5, 1.0, 32.7) hp=100 obj=Choose your route
+PHOTO 01-009-angle.png 1.1 t=9.2 Route wp=3 hero=(-12.2, 1.0, 40.2) hp=100 obj=Choose your route
+PAN 1.1 t=9.2 Route wp=3 hero=(-12.2, 1.0, 40.2) hp=100 obj=Choose your route angle=6.22 old=(39.01, 14.00, 0.00) new=(45.23, 14.00, 0.00)
+STEP 1.1 t=10.6 Ambush wp=3 hero=(-11.9, 1.0, 49.1) hp=100 obj=Survive the ambush
+PHOTO 01-010-step.png 1.1 t=10.6 Ambush wp=3 hero=(-11.9, 1.0, 49.1) hp=100 obj=Survive the ambush
+PROBE 1.1 t=15.0 Ambush wp=3 hero=(-10.3, 1.0, 53.2) hp=91 obj=Survive the ambush ctx= note=Ambush! hpAmmo=9/12
+PHOTO 01-011-play.png 1.1 t=15.0 Ambush wp=3 hero=(-10.3, 1.0, 53.2) hp=91 obj=Survive the ambush
+STEP 1.1 t=16.7 Terminal wp=3 hero=(-10.3, 1.0, 53.2) hp=82 obj=Activate the gate
+PHOTO 01-012-step.png 1.1 t=16.7 Terminal wp=3 hero=(-10.3, 1.0, 53.2) hp=82 obj=Activate the gate
+STEP 1.1 t=20.1 Defense wp=3 hero=(4.8, 1.0, 67.8) hp=82 obj=Hold the courtyard
+PHOTO 01-013-step.png 1.1 t=20.1 Defense wp=3 hero=(4.8, 1.0, 67.8) hp=82 obj=Hold the courtyard
+PROBE 1.1 t=22.0 Defense wp=3 hero=(4.8, 1.0, 67.8) hp=64 obj=Hold the courtyard ctx= note=Hold the courtyard hpAmmo=2/0
+PHOTO 01-014-play.png 1.1 t=22.0 Defense wp=3 hero=(4.8, 1.0, 67.8) hp=64 obj=Hold the courtyard
+LOST 1.1 t=28.5 Defense wp=3 hero=(4.8, 1.0, 67.8) hp=0 obj=Hold the courtyard stage=Lost msg=Ammo replenished
+PHOTO 01-015-loss.png 1.1 t=28.5 Defense wp=3 hero=(4.8, 1.0, 67.8) hp=0 obj=Hold the courtyard
+STEP 1.1 t=28.5 Route wp=2 hero=(0.0, 1.0, 25.0) hp=100 obj=Choose your route
+PHOTO 01-016-step.png 1.1 t=28.5 Route wp=2 hero=(0.0, 1.0, 25.0) hp=100 obj=Choose your route
+PROBE 1.1 t=29.0 Route wp=2 hero=(-3.7, 1.0, 25.0) hp=100 obj=Choose your route ctx= note=Checkpoint restored. You are ready to continue. hpAmmo=12/24
+PHOTO 01-017-play.png 1.1 t=29.0 Route wp=2 hero=(-3.7, 1.0, 25.0) hp=100 obj=Choose your route
+STEP 1.1 t=30.3 Route wp=3 hero=(-11.7, 1.0, 25.0) hp=100 obj=Choose your route
+PHOTO 01-018-step.png 1.1 t=30.3 Route wp=3 hero=(-11.7, 1.0, 25.0) hp=100 obj=Choose your route
+PHOTO 01-019-angle.png 1.1 t=32.6 Route wp=3 hero=(-12.2, 1.0, 40.2) hp=100 obj=Choose your route
+PAN 1.1 t=32.6 Route wp=3 hero=(-12.2, 1.0, 40.2) hp=100 obj=Choose your route angle=6.22 old=(39.01, 14.00, 0.00) new=(45.22, 14.00, 0.00)
+STEP 1.1 t=34.0 Ambush wp=3 hero=(-11.8, 1.0, 49.0) hp=100 obj=Survive the ambush
+PHOTO 01-020-step.png 1.1 t=34.0 Ambush wp=3 hero=(-11.8, 1.0, 49.0) hp=100 obj=Survive the ambush
+PROBE 1.1 t=36.0 Ambush wp=3 hero=(-10.3, 1.0, 53.1) hp=100 obj=Survive the ambush ctx= note=Ambush! hpAmmo=1/24
+PHOTO 01-021-play.png 1.1 t=36.0 Ambush wp=3 hero=(-10.3, 1.0, 53.1) hp=100 obj=Survive the ambush
+STEP 1.1 t=40.2 Terminal wp=3 hero=(-10.1, 1.0, 53.2) hp=82 obj=Activate the gate
+PHOTO 01-022-step.png 1.1 t=40.2 Terminal wp=3 hero=(-10.1, 1.0, 53.2) hp=82 obj=Activate the gate
+PROBE 1.1 t=43.0 Terminal wp=3 hero=(2.5, 1.0, 66.0) hp=82 obj=Activate the gate ctx= note=Gate terminal available hpAmmo=12/0
+PHOTO 01-023-play.png 1.1 t=43.0 Terminal wp=3 hero=(2.5, 1.0, 66.0) hp=82 obj=Activate the gate
+STEP 1.1 t=43.5 Defense wp=3 hero=(4.7, 1.0, 67.8) hp=82 obj=Hold the courtyard
+PHOTO 01-024-step.png 1.1 t=43.5 Defense wp=3 hero=(4.7, 1.0, 67.8) hp=82 obj=Hold the courtyard
+PROBE 1.1 t=50.0 Defense wp=3 hero=(4.7, 1.0, 67.8) hp=19 obj=Hold the courtyard ctx= note=Ammo replenished hpAmmo=10/36
+PHOTO 01-025-play.png 1.1 t=50.0 Defense wp=3 hero=(4.7, 1.0, 67.8) hp=19 obj=Hold the courtyard
+PROBE 1.1 t=57.0 Defense wp=3 hero=(0.0, 1.0, 71.0) hp=1 obj=Hold the courtyard ctx= note=Ammo replenished hpAmmo=11/24
+PHOTO 01-026-play.png 1.1 t=57.0 Defense wp=3 hero=(0.0, 1.0, 71.0) hp=1 obj=Hold the courtyard
+STEP 1.1 t=57.4 Opening wp=3 hero=(0.0, 1.0, 71.0) hp=1 obj=Gate opening
+PHOTO 01-027-step.png 1.1 t=57.4 Opening wp=3 hero=(0.0, 1.0, 71.0) hp=1 obj=Gate opening
+STEP 1.2 t=59.4 Captain wp=0 hero=(0.0, 1.0, 74.0) hp=100 obj=Defeat the Captain
+PHOTO 01-028-step.png 1.2 t=59.4 Captain wp=0 hero=(0.0, 1.0, 74.0) hp=100 obj=Defeat the Captain
+PHOTO 01-029-angle.png 1.2 t=60.0 Captain wp=0 hero=(0.0, 1.0, 77.5) hp=100 obj=Defeat the Captain
+PAN 1.2 t=60.0 Captain wp=0 hero=(0.0, 1.0, 77.5) hp=100 obj=Defeat the Captain angle=8.81 old=(39.00, 14.00, 0.00) new=(47.81, 14.00, 0.00)
+SHIFT 1.2 t=60.0 Captain wp=0 hero=(0.0, 1.0, 77.5) hp=100 obj=Defeat the Captain dist=2.969657
+PROBE 1.2 t=64.0 Captain wp=0 hero=(-5.4, 1.0, 91.9) hp=86 obj=Defeat the Captain ctx= note=Checkpoint saved hpAmmo=0/24
+PHOTO 01-030-play.png 1.2 t=64.0 Captain wp=0 hero=(-5.4, 1.0, 91.9) hp=86 obj=Defeat the Captain
+PROBE 1.2 t=71.0 Captain wp=0 hero=(-5.8, 1.0, 95.7) hp=86 obj=Defeat the Captain ctx= note=Checkpoint saved hpAmmo=5/0
+PHOTO 01-031-play.png 1.2 t=71.0 Captain wp=0 hero=(-5.8, 1.0, 95.7) hp=86 obj=Defeat the Captain
+PROBE 1.2 t=78.0 Captain wp=0 hero=(-3.7, 1.0, 99.8) hp=58 obj=Defeat the Captain ctx= note=Ammo replenished hpAmmo=6/36
+PHOTO 01-032-play.png 1.2 t=78.0 Captain wp=0 hero=(-3.7, 1.0, 99.8) hp=58 obj=Defeat the Captain
+STEP 1.2 t=78.4 Exit wp=0 hero=(-1.1, 1.0, 101.6) hp=59 obj=Reach the escape point
+PHOTO 01-033-step.png 1.2 t=78.4 Exit wp=0 hero=(-1.1, 1.0, 101.6) hp=59 obj=Reach the escape point
+PHOTO 01-034-angle.png 1.2 t=81.5 Exit wp=0 hero=(-0.4, 1.0, 121.5) hp=71 obj=Reach the escape point
+PAN 1.2 t=81.5 Exit wp=0 hero=(-0.4, 1.0, 121.5) hp=71 obj=Reach the escape point angle=8.81 old=(39.00, 14.00, 0.00) new=(47.81, 14.00, 0.00)
+SHIFT 1.2 t=81.5 Exit wp=0 hero=(-0.4, 1.0, 121.5) hp=71 obj=Reach the escape point dist=2.970918
+RESULT 1 Won seconds=84.1 losses=1 refills=3 stalls=1 off=0.00 hidden=0.37 longest=0.17 angle=8.81 flips=13 jump=2.97 overlap=0/2522 max=0.00 npcs=0 
+STEP 2.0 t=0.0 Infiltrate wp=0 hero=(0.0, 1.0, 4.0) hp=100 obj=Reach the power station
+PROBE 2.0 t=1.0 Infiltrate wp=0 hero=(-7.2, 1.0, 4.0) hp=100 obj=Reach the power station ctx= note=Alarm raised · patrol responding hpAmmo=7/52
+PHOTO 02-000-play.png 2.0 t=1.0 Infiltrate wp=0 hero=(-7.2, 1.0, 4.0) hp=100 obj=Reach the power station
+STEP 2.0 t=2.1 Infiltrate wp=1 hero=(-15.2, 1.0, 4.0) hp=100 obj=Reach the power station
+PHOTO 02-001-step.png 2.0 t=2.1 Infiltrate wp=1 hero=(-15.2, 1.0, 4.0) hp=100 obj=Reach the power station
+STEP 2.0 t=5.8 Power wp=1 hero=(-15.9, 1.0, 29.2) hp=100 obj=Isolate the water feed
+PHOTO 02-002-step.png 2.0 t=5.8 Power wp=1 hero=(-15.9, 1.0, 29.2) hp=100 obj=Isolate the water feed
+STEP 2.0 t=8.0 Bridge wp=1 hero=(-2.0, 1.0, 31.6) hp=100 obj=Bridge deploying
+PHOTO 02-003-step.png 2.0 t=8.0 Bridge wp=1 hero=(-2.0, 1.0, 31.6) hp=100 obj=Bridge deploying
+PROBE 2.0 t=8.0 Bridge wp=1 hero=(-1.8, 1.0, 31.6) hp=100 obj=Bridge deploying ctx= note=Power routed to bridge hpAmmo=0/40
+PHOTO 02-004-play.png 2.0 t=8.0 Bridge wp=1 hero=(-1.8, 1.0, 31.6) hp=100 obj=Bridge deploying
+STEP 2.1 t=10.0 Cargo wp=5 hero=(1.5, 1.0, 31.2) hp=100 obj=Cross the cargo yard
+PHOTO 02-005-step.png 2.1 t=10.0 Cargo wp=5 hero=(1.5, 1.0, 31.2) hp=100 obj=Cross the cargo yard
+PROBE 2.1 t=15.0 Cargo wp=5 hero=(-11.9, 1.0, 52.2) hp=91 obj=Cross the cargo yard ctx=PICK UP note=Power routed to bridge hpAmmo=4/16
+PHOTO 02-006-play.png 2.1 t=15.0 Cargo wp=5 hero=(-11.9, 1.0, 52.2) hp=91 obj=Cross the cargo yard
+STEP 2.1 t=15.8 Cargo wp=6 hero=(-16.8, 1.0, 53.0) hp=91 obj=Cross the cargo yard
+PHOTO 02-007-step.png 2.1 t=15.8 Cargo wp=6 hero=(-16.8, 1.0, 53.0) hp=91 obj=Cross the cargo yard
+STEP 2.1 t=21.5 Cargo wp=7 hero=(-17.0, 1.0, 61.0) hp=10 obj=Cross the cargo yard
+PHOTO 02-008-step.png 2.1 t=21.5 Cargo wp=7 hero=(-17.0, 1.0, 61.0) hp=10 obj=Cross the cargo yard
+PROBE 2.1 t=22.0 Cargo wp=7 hero=(-17.0, 1.0, 64.3) hp=10 obj=Cross the cargo yard ctx= note=Power routed to bridge hpAmmo=0/5
+PHOTO 02-009-play.png 2.1 t=22.0 Cargo wp=7 hero=(-17.0, 1.0, 64.3) hp=10 obj=Cross the cargo yard
+STEP 2.1 t=22.7 Cargo wp=8 hero=(-17.0, 1.0, 68.8) hp=10 obj=Cross the cargo yard
+PHOTO 02-010-step.png 2.1 t=22.7 Cargo wp=8 hero=(-17.0, 1.0, 68.8) hp=10 obj=Cross the cargo yard
+LOST 2.1 t=24.5 Cargo wp=8 hero=(-17.0, 1.0, 73.0) hp=0 obj=Cross the cargo yard stage=Lost msg=Ammo replenished
+PHOTO 02-011-loss.png 2.1 t=24.5 Cargo wp=8 hero=(-17.0, 1.0, 73.0) hp=0 obj=Cross the cargo yard
+STEP 2.1 t=24.5 Cargo wp=5 hero=(0.0, 1.0, 52.0) hp=100 obj=Cross the cargo yard
+PHOTO 02-012-step.png 2.1 t=24.5 Cargo wp=5 hero=(0.0, 1.0, 52.0) hp=100 obj=Cross the cargo yard
+STEP 2.1 t=27.1 Cargo wp=6 hero=(-16.8, 1.0, 53.0) hp=100 obj=Cross the cargo yard
+PHOTO 02-013-step.png 2.1 t=27.1 Cargo wp=6 hero=(-16.8, 1.0, 53.0) hp=100 obj=Cross the cargo yard
+STEP 2.1 t=28.3 Cargo wp=7 hero=(-17.0, 1.0, 60.9) hp=100 obj=Cross the cargo yard
+PHOTO 02-014-step.png 2.1 t=28.3 Cargo wp=7 hero=(-17.0, 1.0, 60.9) hp=100 obj=Cross the cargo yard
+PROBE 2.1 t=29.0 Cargo wp=7 hero=(-17.0, 1.0, 65.6) hp=100 obj=Cross the cargo yard ctx= note=Checkpoint restored. You are ready to continue. hpAmmo=9/16
+PHOTO 02-015-play.png 2.1 t=29.0 Cargo wp=7 hero=(-17.0, 1.0, 65.6) hp=100 obj=Cross the cargo yard
+STEP 2.1 t=29.5 Cargo wp=8 hero=(-17.0, 1.0, 68.8) hp=100 obj=Cross the cargo yard
+PHOTO 02-016-step.png 2.1 t=29.5 Cargo wp=8 hero=(-17.0, 1.0, 68.8) hp=100 obj=Cross the cargo yard
+STEP 2.1 t=31.3 Cargo wp=9 hero=(-17.0, 1.0, 73.0) hp=100 obj=Cross the cargo yard
+PHOTO 02-017-step.png 2.1 t=31.3 Cargo wp=9 hero=(-17.0, 1.0, 73.0) hp=100 obj=Cross the cargo yard
+STEP 2.1 t=33.0 Manifest wp=9 hero=(-17.0, 1.0, 84.0) hp=100 obj=Scan the cargo manifest
+PHOTO 02-018-step.png 2.1 t=33.0 Manifest wp=9 hero=(-17.0, 1.0, 84.0) hp=100 obj=Scan the cargo manifest
+PROBE 2.1 t=36.0 Manifest wp=9 hero=(2.0, 1.0, 85.0) hp=100 obj=Scan the cargo manifest ctx= note=Medical kit secured hpAmmo=0/4
+PHOTO 02-019-play.png 2.1 t=36.0 Manifest wp=9 hero=(2.0, 1.0, 85.0) hp=100 obj=Scan the cargo manifest
+STEP 2.1 t=36.3 Keycard wp=9 hero=(3.7, 1.0, 85.0) hp=100 obj=Recover the officer's keycard
+PHOTO 02-020-step.png 2.1 t=36.3 Keycard wp=9 hero=(3.7, 1.0, 85.0) hp=100 obj=Recover the officer's keycard
+PROBE 2.1 t=43.0 Keycard wp=9 hero=(5.4, 1.0, 86.8) hp=64 obj=Recover the officer's keycard ctx= note=Ammo replenished hpAmmo=3/36
+PHOTO 02-021-play.png 2.1 t=43.0 Keycard wp=9 hero=(5.4, 1.0, 86.8) hp=64 obj=Recover the officer's keycard
+PHOTO 02-022-angle.png 2.1 t=43.1 Keycard wp=9 hero=(5.9, 1.0, 86.8) hp=64 obj=Recover the officer's keycard
+PAN 2.1 t=43.1 Keycard wp=9 hero=(5.9, 1.0, 86.8) hp=64 obj=Recover the officer's keycard angle=4.15 old=(44.00, 10.00, 0.00) new=(48.15, 10.00, 0.00)
+PROBE 2.1 t=50.0 Keycard wp=9 hero=(5.8, 1.0, 89.0) hp=60 obj=Collect the keycard ctx= note=Ammo replenished hpAmmo=7/12
+PHOTO 02-023-play.png 2.1 t=50.0 Keycard wp=9 hero=(5.8, 1.0, 89.0) hp=60 obj=Collect the keycard
+PROBE 2.1 t=57.0 Keycard wp=9 hero=(5.9, 1.0, 90.9) hp=59 obj=Collect the keycard ctx= note=Ammo replenished hpAmmo=4/48
+PHOTO 02-024-play.png 2.1 t=57.0 Keycard wp=9 hero=(5.9, 1.0, 90.9) hp=59 obj=Collect the keycard
+STEP 2.1 t=62.7 Rescue wp=9 hero=(-2.0, 1.0, 91.9) hp=44 obj=Free the pilot · B7
+PHOTO 02-025-step.png 2.1 t=62.7 Rescue wp=9 hero=(-2.0, 1.0, 91.9) hp=44 obj=Free the pilot · B7
+STEP 2.2 t=63.1 Warden wp=16 hero=(-0.6, 1.0, 94.5) hp=100 obj=Collect the crane remote
+PHOTO 02-026-step.png 2.2 t=63.1 Warden wp=16 hero=(-0.6, 1.0, 94.5) hp=100 obj=Collect the crane remote
+PROBE 2.2 t=64.0 Warden wp=16 hero=(-4.3, 1.0, 97.4) hp=100 obj=Collect the crane remote ctx= note=Pilot rescued · clear the escape route hpAmmo=12/24
+PHOTO 02-027-play.png 2.2 t=64.0 Warden wp=16 hero=(-4.3, 1.0, 97.4) hp=100 obj=Collect the crane remote
+PROBE 2.2 t=71.0 Warden wp=16 hero=(0.0, 1.0, 124.4) hp=100 obj=Lure Warden into loading zone ctx=CRANE 3s note=Shield broken · attack now hpAmmo=9/12
+PHOTO 02-028-play.png 2.2 t=71.0 Warden wp=16 hero=(0.0, 1.0, 124.4) hp=100 obj=Lure Warden into loading zone
+PROBE 2.2 t=78.0 Warden wp=16 hero=(-4.2, 1.0, 125.7) hp=48 obj=Warden exposed · strike! ctx=CRANE 4s note=Shield broken · attack now hpAmmo=10/0
+PHOTO 02-029-play.png 2.2 t=78.0 Warden wp=16 hero=(-4.2, 1.0, 125.7) hp=48 obj=Warden exposed · strike!
+STEP 2.3 t=78.6 Escape wp=20 hero=(-2.6, 1.0, 124.3) hp=100 obj=Escape lockdown · 32s
+PHOTO 02-030-step.png 2.3 t=78.6 Escape wp=20 hero=(-2.6, 1.0, 124.3) hp=100 obj=Escape lockdown · 32s
+STEP 2.3 t=82.5 Escape wp=21 hero=(6.5, 1.0, 147.8) hp=100 obj=Escape lockdown · 29s
+PHOTO 02-031-step.png 2.3 t=82.5 Escape wp=21 hero=(6.5, 1.0, 147.8) hp=100 obj=Escape lockdown · 29s
+STEP 2.3 t=83.1 Escape wp=22 hero=(5.5, 1.0, 151.3) hp=100 obj=Escape lockdown · 28s
+PHOTO 02-032-step.png 2.3 t=83.1 Escape wp=22 hero=(5.5, 1.0, 151.3) hp=100 obj=Escape lockdown · 28s
+PHOTO 02-033-angle.png 2.3 t=83.6 Escape wp=22 hero=(2.5, 1.0, 152.4) hp=100 obj=Escape lockdown · 28s
+PAN 2.3 t=83.6 Escape wp=22 hero=(2.5, 1.0, 152.4) hp=100 obj=Escape lockdown · 28s angle=6.98 old=(46.07, 10.00, 0.00) new=(53.05, 10.00, 0.00)
+STEP 2.3 t=84.0 Escape wp=23 hero=(0.2, 1.0, 153.2) hp=100 obj=Escape lockdown · 27s
+PHOTO 02-034-step.png 2.3 t=84.0 Escape wp=23 hero=(0.2, 1.0, 153.2) hp=100 obj=Escape lockdown · 27s
+STEP 2.3 t=84.8 Escape wp=24 hero=(0.0, 1.0, 158.8) hp=100 obj=Escape lockdown · 26s
+PHOTO 02-035-step.png 2.3 t=84.8 Escape wp=24 hero=(0.0, 1.0, 158.8) hp=100 obj=Escape lockdown · 26s
+PROBE 2.3 t=85.0 Escape wp=24 hero=(0.0, 1.0, 160.1) hp=100 obj=Escape lockdown · 26s ctx= note=Lockdown · reach extraction hpAmmo=7/0
+PHOTO 02-036-play.png 2.3 t=85.0 Escape wp=24 hero=(0.0, 1.0, 160.1) hp=100 obj=Escape lockdown · 26s
+STEP 2.3 t=86.8 Escape wp=25 hero=(3.4, 1.0, 169.9) hp=100 obj=Escape lockdown · 24s
+PHOTO 02-037-step.png 2.3 t=86.8 Escape wp=25 hero=(3.4, 1.0, 169.9) hp=100 obj=Escape lockdown · 24s
+STEP 2.3 t=87.3 Escape wp=26 hero=(0.2, 1.0, 171.2) hp=100 obj=Escape lockdown · 24s
+PHOTO 02-038-step.png 2.3 t=87.3 Escape wp=26 hero=(0.2, 1.0, 171.2) hp=100 obj=Escape lockdown · 24s
+STEP 2.3 t=88.2 Escape wp=27 hero=(0.0, 1.0, 176.8) hp=100 obj=Escape lockdown · 23s
+PHOTO 02-039-step.png 2.3 t=88.2 Escape wp=27 hero=(0.0, 1.0, 176.8) hp=100 obj=Escape lockdown · 23s
+STEP 2.3 t=89.6 Escape wp=28 hero=(4.0, 1.0, 184.5) hp=100 obj=Escape lockdown · 22s
+PHOTO 02-040-step.png 2.3 t=89.6 Escape wp=28 hero=(4.0, 1.0, 184.5) hp=100 obj=Escape lockdown · 22s
+STEP 2.3 t=90.2 Escape wp=29 hero=(0.3, 1.0, 186.1) hp=100 obj=Escape lockdown · 21s
+PHOTO 02-041-step.png 2.3 t=90.2 Escape wp=29 hero=(0.3, 1.0, 186.1) hp=100 obj=Escape lockdown · 21s
+STEP 2.3 t=91.1 Escape wp=30 hero=(0.0, 1.0, 191.8) hp=100 obj=Escape lockdown · 20s
+PHOTO 02-042-step.png 2.3 t=91.1 Escape wp=30 hero=(0.0, 1.0, 191.8) hp=100 obj=Escape lockdown · 20s
+PROBE 2.3 t=92.0 Escape wp=30 hero=(0.0, 1.0, 198.0) hp=100 obj=Escape lockdown · 19s ctx= note=Lockdown · reach extraction hpAmmo=7/0
+PHOTO 02-043-play.png 2.3 t=92.0 Escape wp=30 hero=(0.0, 1.0, 198.0) hp=100 obj=Escape lockdown · 19s
+RESULT 2 Won seconds=92.2 losses=1 refills=3 stalls=0 off=0.00 hidden=0.07 longest=0.07 angle=6.98 flips=3 jump=2.27 overlap=0/2766 max=0.00 npcs=0 
+STEP 3.0 t=0.0 PIER wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Secure the launch
+PROBE 3.0 t=1.0 PIER wp=0 hero=(0.0, 1.0, 8.9) hp=100 obj=Secure the launch ctx= note=MISSION 3  /  RIVER OF FURY hpAmmo=8/72
+PHOTO 03-000-play.png 3.0 t=1.0 PIER wp=0 hero=(0.0, 1.0, 8.9) hp=100 obj=Secure the launch
+PROBE 3.0 t=8.0 PIER wp=0 hero=(0.8, 1.0, 29.3) hp=91 obj=Secure the launch ctx= note=MISSION 3  /  RIVER OF FURY hpAmmo=2/60
+PHOTO 03-001-play.png 3.0 t=8.0 PIER wp=0 hero=(0.8, 1.0, 29.3) hp=91 obj=Secure the launch
+STEP 3.1 t=11.5 BUOY RUN wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Pass the shoals
+PHOTO 03-002-step.png 3.1 t=11.5 BUOY RUN wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Pass the shoals
+PROBE 3.1 t=15.0 BUOY RUN wp=0 hero=(-3.9, 1.0, 32.8) hp=100 obj=Pass the shoals ctx= note=Checkpoint   /   BUOY RUN hpAmmo=12/72
+PHOTO 03-003-play.png 3.1 t=15.0 BUOY RUN wp=0 hero=(-3.9, 1.0, 32.8) hp=100 obj=Pass the shoals
+PROBE 3.1 t=22.0 BUOY RUN wp=0 hero=(-4.5, 1.0, 101.5) hp=89 obj=Pass the shoals ctx= note=Move out of the amber lane hpAmmo=12/72
+PHOTO 03-004-play.png 3.1 t=22.0 BUOY RUN wp=0 hero=(-4.5, 1.0, 101.5) hp=89 obj=Pass the shoals
+PROBE 3.1 t=29.0 BUOY RUN wp=0 hero=(4.5, 1.0, 166.4) hp=100 obj=Pass the shoals ctx= note=Hull repaired   /   Boost ready hpAmmo=12/72
+PHOTO 03-005-play.png 3.1 t=29.0 BUOY RUN wp=0 hero=(4.5, 1.0, 166.4) hp=100 obj=Pass the shoals
+STEP 3.2 t=31.3 FREIGHTER wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Find the side channel
+PHOTO 03-006-step.png 3.2 t=31.3 FREIGHTER wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Find the side channel
+PROBE 3.2 t=36.0 FREIGHTER wp=0 hero=(-4.5, 1.0, 46.6) hp=100 obj=Find the side channel ctx= note=Checkpoint   /   FREIGHTER hpAmmo=12/72
+PHOTO 03-007-play.png 3.2 t=36.0 FREIGHTER wp=0 hero=(-4.5, 1.0, 46.6) hp=100 obj=Find the side channel
+PROBE 3.2 t=43.0 FREIGHTER wp=0 hero=(-7.6, 1.0, 114.0) hp=100 obj=Keep left of the ship ctx= note=Checkpoint   /   FREIGHTER hpAmmo=12/72
+PHOTO 03-008-play.png 3.2 t=43.0 FREIGHTER wp=0 hero=(-7.6, 1.0, 114.0) hp=100 obj=Keep left of the ship
+PROBE 3.2 t=50.0 FREIGHTER wp=0 hero=(-4.5, 1.0, 180.8) hp=100 obj=Find the side channel ctx= note=Checkpoint   /   FREIGHTER hpAmmo=12/72
+PHOTO 03-009-play.png 3.2 t=50.0 FREIGHTER wp=0 hero=(-4.5, 1.0, 180.8) hp=100 obj=Find the side channel
+STEP 3.3 t=55.0 DELTA wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Beach at the jungle
+PHOTO 03-010-step.png 3.3 t=55.0 DELTA wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Beach at the jungle
+PROBE 3.3 t=57.0 DELTA wp=0 hero=(4.5, 1.0, 21.4) hp=100 obj=Beach at the jungle ctx= note=Checkpoint   /   DELTA hpAmmo=12/72
+PHOTO 03-011-play.png 3.3 t=57.0 DELTA wp=0 hero=(4.5, 1.0, 21.4) hp=100 obj=Beach at the jungle
+PROBE 3.3 t=64.0 DELTA wp=0 hero=(-4.5, 1.0, 86.0) hp=100 obj=Beach at the jungle ctx= note=Checkpoint   /   DELTA hpAmmo=12/72
+PHOTO 03-012-play.png 3.3 t=64.0 DELTA wp=0 hero=(-4.5, 1.0, 86.0) hp=100 obj=Beach at the jungle
+PROBE 3.3 t=71.0 DELTA wp=0 hero=(-5.8, 1.0, 153.7) hp=100 obj=Dodge the amber lane ctx= note=Barracuda   /   DELTA hpAmmo=12/72
+PHOTO 03-013-play.png 3.3 t=71.0 DELTA wp=0 hero=(-5.8, 1.0, 153.7) hp=100 obj=Dodge the amber lane
+PROBE 3.3 t=78.0 DELTA wp=0 hero=(-4.9, 1.0, 163.5) hp=100 obj=Hold FIRE on Barracuda ctx= note=Barracuda   /   DELTA hpAmmo=12/72
+PHOTO 03-014-play.png 3.3 t=78.0 DELTA wp=0 hero=(-4.9, 1.0, 163.5) hp=100 obj=Hold FIRE on Barracuda
+RESULT 3 Won seconds=82.7 losses=0 refills=0 stalls=0 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.37 overlap=0/346 max=0.00 npcs=0 
+STEP 4.0 t=0.0 TRACKS wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Read tracks   0 / 3
+PROBE 4.0 t=1.0 TRACKS wp=0 hero=(2.4, 1.0, 9.0) hp=100 obj=Read tracks   0 / 3 ctx= note=MISSION 4  /  THE LOST JUNGLE hpAmmo=8/72
+PHOTO 04-000-play.png 4.0 t=1.0 TRACKS wp=0 hero=(2.4, 1.0, 9.0) hp=100 obj=Read tracks   0 / 3
+PROBE 4.0 t=8.0 TRACKS wp=0 hero=(-1.9, 1.0, 25.5) hp=91 obj=Read tracks   1 / 3 ctx= note=Fresh tracks by the mud. hpAmmo=2/60
+PHOTO 04-001-play.png 4.0 t=8.0 TRACKS wp=0 hero=(-1.9, 1.0, 25.5) hp=91 obj=Read tracks   1 / 3
+STEP 4.1 t=14.1 WINCH wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Release locks   0 / 2
+PHOTO 04-002-step.png 4.1 t=14.1 WINCH wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Release locks   0 / 2
+PROBE 4.1 t=15.0 WINCH wp=0 hero=(-1.6, 1.0, 8.4) hp=100 obj=Release locks   0 / 2 ctx= note=Checkpoint   /   WINCH hpAmmo=9/72
+PHOTO 04-003-play.png 4.1 t=15.0 WINCH wp=0 hero=(-1.6, 1.0, 8.4) hp=100 obj=Release locks   0 / 2
+PROBE 4.1 t=22.0 WINCH wp=0 hero=(-1.3, 1.0, 21.4) hp=82 obj=Release locks   1 / 2 ctx= note=First lock open. Find the second. hpAmmo=4/60
+PHOTO 04-004-play.png 4.1 t=22.0 WINCH wp=0 hero=(-1.3, 1.0, 21.4) hp=82 obj=Release locks   1 / 2
+PROBE 4.1 t=29.0 WINCH wp=0 hero=(4.8, 1.0, 49.3) hp=73 obj=Lower the bridge ctx= note=Both locks open. Reach the winch. hpAmmo=8/48
+PHOTO 04-005-play.png 4.1 t=29.0 WINCH wp=0 hero=(4.8, 1.0, 49.3) hp=73 obj=Lower the bridge
+STOP 4.1 t=32.4 WINCH wp=0 hero=(5.0, 1.0, 65.3) hp=78 obj=Lowering bridge stick=(0.01, 1.00) prompt= notice=Both locks open. Reach the winch.
+PHOTO 04-006-blocked.png 4.1 t=32.4 WINCH wp=0 hero=(5.0, 1.0, 65.3) hp=78 obj=Lowering bridge
+STEP 4.2 t=33.0 FALLS wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the bridge
+PHOTO 04-007-step.png 4.2 t=33.0 FALLS wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the bridge
+PROBE 4.2 t=36.0 FALLS wp=0 hero=(0.0, 1.0, 22.7) hp=100 obj=Outrun the flood ctx= note=Checkpoint   /   FALLS hpAmmo=12/72
+PHOTO 04-008-play.png 4.2 t=36.0 FALLS wp=0 hero=(0.0, 1.0, 22.7) hp=100 obj=Outrun the flood
+PROBE 4.2 t=43.0 FALLS wp=0 hero=(-2.5, 1.0, 57.2) hp=100 obj=Climb to the ridge ctx= note=Checkpoint   /   FALLS hpAmmo=1/72
+PHOTO 04-009-play.png 4.2 t=43.0 FALLS wp=0 hero=(-2.5, 1.0, 57.2) hp=100 obj=Climb to the ridge
+STEP 4.3 t=44.1 RIDGE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Find the Hunter
+PHOTO 04-010-step.png 4.3 t=44.1 RIDGE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Find the Hunter
+PROBE 4.3 t=50.0 RIDGE wp=0 hero=(0.0, 1.0, 28.4) hp=100 obj=Find the Hunter ctx= note=Checkpoint   /   RIDGE hpAmmo=0/72
+PHOTO 04-011-play.png 4.3 t=50.0 RIDGE wp=0 hero=(0.0, 1.0, 28.4) hp=100 obj=Find the Hunter
+PROBE 4.3 t=57.0 RIDGE wp=0 hero=(0.4, 1.0, 47.8) hp=91 obj=Find the Hunter ctx= note=Checkpoint   /   RIDGE hpAmmo=2/60
+PHOTO 04-012-play.png 4.3 t=57.0 RIDGE wp=0 hero=(0.4, 1.0, 47.8) hp=91 obj=Find the Hunter
+PROBE 4.3 t=64.0 RIDGE wp=0 hero=(0.2, 1.0, 55.9) hp=57 obj=Leave the gold mark ctx= note=Hunter   /   RIDGE hpAmmo=11/36
+PHOTO 04-013-play.png 4.3 t=64.0 RIDGE wp=0 hero=(0.2, 1.0, 55.9) hp=57 obj=Leave the gold mark
+PROBE 4.3 t=71.0 RIDGE wp=0 hero=(1.8, 1.0, 61.8) hp=23 obj=Search the map case ctx= note=Hunter   /   RIDGE hpAmmo=2/24
+PHOTO 04-014-play.png 4.3 t=71.0 RIDGE wp=0 hero=(1.8, 1.0, 61.8) hp=23 obj=Search the map case
+RESULT 4 Won seconds=72.6 losses=0 refills=0 stalls=1 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.38 overlap=0/2178 max=0.00 npcs=0 
+STEP 5.0 t=0.0 CLIFF wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Cross the broken ridge
+PROBE 5.0 t=1.0 CLIFF wp=0 hero=(0.0, 3.1, 11.1) hp=100 obj=Cross the gap ctx= note=MISSION 5  /  EDGE OF DEATH hpAmmo=10/72
+PHOTO 05-000-play.png 5.0 t=1.0 CLIFF wp=0 hero=(0.0, 3.1, 11.1) hp=100 obj=Cross the gap
+STEP 5.1 t=7.4 PASS wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Find the climber
+PHOTO 05-001-step.png 5.1 t=7.4 PASS wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Find the climber
+PROBE 5.1 t=8.0 PASS wp=0 hero=(-0.5, 1.0, 7.1) hp=100 obj=Find the climber ctx= note=Checkpoint   /   PASS hpAmmo=10/72
+PHOTO 05-002-play.png 5.1 t=8.0 PASS wp=0 hero=(-0.5, 1.0, 7.1) hp=100 obj=Find the climber
+PROBE 5.1 t=15.0 PASS wp=0 hero=(-2.2, 1.0, 33.0) hp=97 obj=Climb to the saddle ctx= note=Climber safe. Follow the blue flags. hpAmmo=7/60
+PHOTO 05-003-play.png 5.1 t=15.0 PASS wp=0 hero=(-2.2, 1.0, 33.0) hp=97 obj=Climb to the saddle
+STEP 5.2 t=20.6 CABLE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the zipline
+PHOTO 05-004-step.png 5.2 t=20.6 CABLE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the zipline
+PROBE 5.2 t=22.0 CABLE wp=0 hero=(-2.1, 1.8, 16.1) hp=100 obj=Cross the gap ctx= note=Checkpoint   /   CABLE hpAmmo=10/72
+PHOTO 05-005-play.png 5.2 t=22.0 CABLE wp=0 hero=(-2.1, 1.8, 16.1) hp=100 obj=Cross the gap
+PROBE 5.2 t=29.0 CABLE wp=0 hero=(-1.0, 1.0, 58.2) hp=100 obj=Reach the zipline ctx= note=Checkpoint   /   CABLE hpAmmo=0/72
+PHOTO 05-006-play.png 5.2 t=29.0 CABLE wp=0 hero=(-1.0, 1.0, 58.2) hp=100 obj=Reach the zipline
+STEP 5.3 t=35.6 STATION wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Outrun the avalanche
+PHOTO 05-007-step.png 5.3 t=35.6 STATION wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Outrun the avalanche
+PROBE 5.3 t=36.0 STATION wp=0 hero=(0.0, 1.0, 5.8) hp=100 obj=Outrun the avalanche ctx= note=Checkpoint   /   STATION hpAmmo=12/72
+PHOTO 05-008-play.png 5.3 t=36.0 STATION wp=0 hero=(0.0, 1.0, 5.8) hp=100 obj=Outrun the avalanche
+PROBE 5.3 t=43.0 STATION wp=0 hero=(0.0, 1.0, 55.5) hp=100 obj=Outrun the avalanche ctx= note=Checkpoint   /   STATION hpAmmo=12/72
+PHOTO 05-009-play.png 5.3 t=43.0 STATION wp=0 hero=(0.0, 1.0, 55.5) hp=100 obj=Outrun the avalanche
+RESULT 5 Won seconds=45.8 losses=0 refills=0 stalls=0 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.45 overlap=0/1375 max=0.00 npcs=0 
+STEP 6.0 t=0.0 COACH 8 wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Find the key carrier
+PROBE 6.0 t=1.0 COACH 8 wp=0 hero=(0.5, 1.0, 9.5) hp=100 obj=Find the key carrier ctx=PICK UP note=MISSION 6  /  MIDNIGHT EXPRESS hpAmmo=8/72
+PHOTO 06-000-play.png 6.0 t=1.0 COACH 8 wp=0 hero=(0.5, 1.0, 9.5) hp=100 obj=Find the key carrier
+PROBE 6.0 t=8.0 COACH 8 wp=0 hero=(0.0, 1.0, 36.7) hp=91 obj=Unlock the blue hatch ctx=PICK UP note=Keycard found. Reach the blue hatch. hpAmmo=3/60
+PHOTO 06-001-play.png 6.0 t=8.0 COACH 8 wp=0 hero=(0.0, 1.0, 36.7) hp=91 obj=Unlock the blue hatch
+STEP 6.1 t=10.2 SLEEPER wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Passengers safe   0 / 3
+PHOTO 06-002-step.png 6.1 t=10.2 SLEEPER wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Passengers safe   0 / 3
+PROBE 6.1 t=15.0 SLEEPER wp=0 hero=(1.0, 1.0, 26.2) hp=91 obj=Passengers safe   1 / 3 ctx=PICK UP note=Checkpoint   /   SLEEPER hpAmmo=0/72
+PHOTO 06-003-play.png 6.1 t=15.0 SLEEPER wp=0 hero=(1.0, 1.0, 26.2) hp=91 obj=Passengers safe   1 / 3
+PROBE 6.1 t=22.0 SLEEPER wp=0 hero=(-0.8, 1.0, 45.6) hp=64 obj=Seal the rear coach ctx=PICK UP note=Everyone is aboard. Seal the coach. hpAmmo=5/48
+PHOTO 06-004-play.png 6.1 t=22.0 SLEEPER wp=0 hero=(-0.8, 1.0, 45.6) hp=64 obj=Seal the rear coach
+STEP 6.2 t=23.6 COUPLING wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Release locks   0 / 2
+PHOTO 06-005-step.png 6.2 t=23.6 COUPLING wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Release locks   0 / 2
+PROBE 6.2 t=29.0 COUPLING wp=0 hero=(0.4, 1.0, 33.1) hp=100 obj=Release locks   1 / 2 ctx= note=Checkpoint   /   COUPLING hpAmmo=0/72
+PHOTO 06-006-play.png 6.2 t=29.0 COUPLING wp=0 hero=(0.4, 1.0, 33.1) hp=100 obj=Release locks   1 / 2
+SHIFT 6.2 t=35.1 COUPLING wp=0 hero=(-0.6, 1.0, 57.5) hp=73 obj=Rear cars released dist=4.078174
+SHIFT 6.2 t=35.1 COUPLING wp=0 hero=(-0.6, 1.0, 57.5) hp=73 obj=Rear cars released dist=3.869406
+SHIFT 6.2 t=35.1 COUPLING wp=0 hero=(-0.6, 1.0, 57.5) hp=73 obj=Rear cars released dist=3.288716
+SHIFT 6.2 t=35.2 COUPLING wp=0 hero=(-0.6, 1.0, 57.5) hp=73 obj=Rear cars released dist=2.62763
+STOP 6.2 t=35.9 COUPLING wp=0 hero=(-0.6, 1.0, 57.5) hp=73 obj=Rear cars released stick=(-0.16, 0.99) prompt=PICK UP notice=Both locks free. Reach the coupler.
+PHOTO 06-007-blocked.png 6.2 t=35.9 COUPLING wp=0 hero=(-0.6, 1.0, 57.5) hp=73 obj=Rear cars released
+PROBE 6.2 t=36.0 COUPLING wp=0 hero=(-0.6, 1.0, 57.5) hp=73 obj=Rear cars released ctx=PICK UP note=Both locks free. Reach the coupler. hpAmmo=0/60
+PHOTO 06-008-play.png 6.2 t=36.0 COUPLING wp=0 hero=(-0.6, 1.0, 57.5) hp=73 obj=Rear cars released
+STEP 6.3 t=36.7 ENGINE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the engine
+PHOTO 06-009-step.png 6.3 t=36.7 ENGINE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the engine
+PROBE 6.3 t=43.0 ENGINE wp=0 hero=(0.0, 1.0, 39.4) hp=100 obj=Reach the engine ctx=PICK UP note=Checkpoint   /   ENGINE hpAmmo=0/72
+PHOTO 06-010-play.png 6.3 t=43.0 ENGINE wp=0 hero=(0.0, 1.0, 39.4) hp=100 obj=Reach the engine
+PROBE 6.3 t=50.0 ENGINE wp=0 hero=(-2.6, 1.0, 54.8) hp=91 obj=Conductor exposed ctx= note=Conductor   /   ENGINE hpAmmo=11/48
+PHOTO 06-011-play.png 6.3 t=50.0 ENGINE wp=0 hero=(-2.6, 1.0, 54.8) hp=91 obj=Conductor exposed
+PROBE 6.3 t=57.0 ENGINE wp=0 hero=(-0.3, 1.0, 33.9) hp=91 obj=Leave the ring ctx= note=Conductor   /   ENGINE hpAmmo=0/36
+PHOTO 06-012-play.png 6.3 t=57.0 ENGINE wp=0 hero=(-0.3, 1.0, 33.9) hp=91 obj=Leave the ring
+PROBE 6.3 t=64.0 ENGINE wp=0 hero=(0.1, 1.0, 61.2) hp=91 obj=Pull the emergency brake ctx=PICK UP note=Conductor   /   ENGINE hpAmmo=2/24
+PHOTO 06-013-play.png 6.3 t=64.0 ENGINE wp=0 hero=(0.1, 1.0, 61.2) hp=91 obj=Pull the emergency brake
+SHIFT 6.3 t=64.4 ENGINE wp=0 hero=(0.1, 1.0, 63.4) hp=91 obj=Stopping the express dist=3.30968
+STOP 6.3 t=65.3 ENGINE wp=0 hero=(0.1, 1.0, 63.4) hp=91 obj=Stopping the express stick=(-0.02, 1.00) prompt= notice=Conductor   /   ENGINE
+PHOTO 06-014-blocked.png 6.3 t=65.3 ENGINE wp=0 hero=(0.1, 1.0, 63.4) hp=91 obj=Stopping the express
+RESULT 6 Won seconds=66.8 losses=0 refills=0 stalls=2 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=4.08 overlap=0/2005 max=0.00 npcs=0 
+STEP 7.0 t=0.0 DEPOT wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Collect fuel
+PROBE 7.0 t=1.0 DEPOT wp=0 hero=(-1.5, 1.0, 9.3) hp=100 obj=Collect fuel ctx= note=MISSION 7  /  DUST STORM hpAmmo=8/72
+PHOTO 07-000-play.png 7.0 t=1.0 DEPOT wp=0 hero=(-1.5, 1.0, 9.3) hp=100 obj=Collect fuel
+PROBE 7.0 t=8.0 DEPOT wp=0 hero=(-0.8, 1.0, 27.0) hp=100 obj=Get to the off-roader ctx=PICK UP note=Fuel secured. Clear the depot and take the truck. hpAmmo=0/60
+PHOTO 07-001-play.png 7.0 t=8.0 DEPOT wp=0 hero=(-0.8, 1.0, 27.0) hp=100 obj=Get to the off-roader
+PROBE 7.0 t=15.0 DEPOT wp=0 hero=(3.1, 1.0, 55.8) hp=82 obj=Get to the off-roader ctx= note=Fuel secured. Clear the depot and take the truck. hpAmmo=5/48
+PHOTO 07-002-play.png 7.0 t=15.0 DEPOT wp=0 hero=(3.1, 1.0, 55.8) hp=82 obj=Get to the off-roader
+STEP 7.1 t=15.3 SALT FLATS wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Break through the convoy
+PHOTO 07-003-step.png 7.1 t=15.3 SALT FLATS wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Break through the convoy
+PROBE 7.1 t=22.0 SALT FLATS wp=0 hero=(2.3, 1.0, 74.6) hp=100 obj=Break through the convoy ctx= note=Checkpoint   /   SALT FLATS hpAmmo=12/72
+PHOTO 07-004-play.png 7.1 t=22.0 SALT FLATS wp=0 hero=(2.3, 1.0, 74.6) hp=100 obj=Break through the convoy
+PROBE 7.1 t=29.0 SALT FLATS wp=0 hero=(4.5, 1.0, 152.3) hp=100 obj=Break through the convoy ctx= note=Truck repaired   /   Boost ready hpAmmo=12/72
+PHOTO 07-005-play.png 7.1 t=29.0 SALT FLATS wp=0 hero=(4.5, 1.0, 152.3) hp=100 obj=Break through the convoy
+STEP 7.2 t=34.3 SANDSTORM wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Follow the road lamps
+PHOTO 07-006-step.png 7.2 t=34.3 SANDSTORM wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Follow the road lamps
+PROBE 7.2 t=36.0 SANDSTORM wp=0 hero=(-4.5, 1.0, 19.0) hp=100 obj=Follow the road lamps ctx= note=Checkpoint   /   SANDSTORM hpAmmo=12/72
+PHOTO 07-007-play.png 7.2 t=36.0 SANDSTORM wp=0 hero=(-4.5, 1.0, 19.0) hp=100 obj=Follow the road lamps
+PROBE 7.2 t=43.0 SANDSTORM wp=0 hero=(4.8, 1.0, 90.9) hp=100 obj=Follow the road lamps ctx= note=Checkpoint   /   SANDSTORM hpAmmo=12/72
+PHOTO 07-008-play.png 7.2 t=43.0 SANDSTORM wp=0 hero=(4.8, 1.0, 90.9) hp=100 obj=Follow the road lamps
+PROBE 7.2 t=50.0 SANDSTORM wp=0 hero=(-4.2, 1.0, 164.5) hp=100 obj=Follow the road lamps ctx= note=Checkpoint   /   SANDSTORM hpAmmo=12/72
+PHOTO 07-009-play.png 7.2 t=50.0 SANDSTORM wp=0 hero=(-4.2, 1.0, 164.5) hp=100 obj=Follow the road lamps
+PROBE 7.2 t=57.0 SANDSTORM wp=0 hero=(-0.4, 1.0, 235.6) hp=100 obj=Follow the road lamps ctx= note=Checkpoint   /   SANDSTORM hpAmmo=12/72
+PHOTO 07-010-play.png 7.2 t=57.0 SANDSTORM wp=0 hero=(-0.4, 1.0, 235.6) hp=100 obj=Follow the road lamps
+STEP 7.3 t=58.0 SHELTER wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the bunker
+PHOTO 07-011-step.png 7.3 t=58.0 SHELTER wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the bunker
+PROBE 7.3 t=64.0 SHELTER wp=0 hero=(4.2, 1.0, 70.2) hp=100 obj=Reach the bunker ctx= note=Truck repaired   /   Boost ready hpAmmo=12/72
+PHOTO 07-012-play.png 7.3 t=64.0 SHELTER wp=0 hero=(4.2, 1.0, 70.2) hp=100 obj=Reach the bunker
+PROBE 7.3 t=71.0 SHELTER wp=0 hero=(-4.5, 1.0, 143.5) hp=100 obj=Reach the bunker ctx= note=Truck repaired   /   Boost ready hpAmmo=12/72
+PHOTO 07-013-play.png 7.3 t=71.0 SHELTER wp=0 hero=(-4.5, 1.0, 143.5) hp=100 obj=Reach the bunker
+PROBE 7.3 t=78.0 SHELTER wp=0 hero=(5.8, 1.0, 182.8) hp=100 obj=Defeat Road King ctx= note=Road King   /   SHELTER hpAmmo=12/72
+PHOTO 07-014-play.png 7.3 t=78.0 SHELTER wp=0 hero=(5.8, 1.0, 182.8) hp=100 obj=Defeat Road King
+RESULT 7 Won seconds=81.6 losses=0 refills=0 stalls=0 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.44 overlap=0/459 max=0.00 npcs=0 
+STEP 8.0 t=0.0 POWER wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Restore power   0 / 2
+PROBE 8.0 t=1.0 POWER wp=0 hero=(1.7, 1.0, 9.3) hp=100 obj=Restore power   0 / 2 ctx= note=MISSION 8  /  UNDERGROUND ZERO hpAmmo=8/72
+PHOTO 08-000-play.png 8.0 t=1.0 POWER wp=0 hero=(1.7, 1.0, 9.3) hp=100 obj=Restore power   0 / 2
+PROBE 8.0 t=8.0 POWER wp=0 hero=(-1.9, 1.1, 28.5) hp=80 obj=Restore power   1 / 2 ctx=PICK UP note=Cross on green hpAmmo=0/60
+PHOTO 08-001-play.png 8.0 t=8.0 POWER wp=0 hero=(-1.9, 1.1, 28.5) hp=80 obj=Restore power   1 / 2
+STEP 8.1 t=14.0 RELAY wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Relays   0 / 3
+PHOTO 08-002-step.png 8.1 t=14.0 RELAY wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Relays   0 / 3
+PROBE 8.1 t=15.0 RELAY wp=0 hero=(0.0, 1.0, 9.3) hp=100 obj=Relays   0 / 3 ctx= note=Checkpoint   /   RELAY hpAmmo=8/72
+PHOTO 08-003-play.png 8.1 t=15.0 RELAY wp=0 hero=(0.0, 1.0, 9.3) hp=100 obj=Relays   0 / 3
+PROBE 8.1 t=22.0 RELAY wp=0 hero=(0.7, 1.0, 27.7) hp=73 obj=Relays   0 / 3 ctx= note=Checkpoint   /   RELAY hpAmmo=1/60
+PHOTO 08-004-play.png 8.1 t=22.0 RELAY wp=0 hero=(0.7, 1.0, 27.7) hp=73 obj=Relays   0 / 3
+PROBE 8.1 t=29.0 RELAY wp=0 hero=(-0.6, 1.0, 57.6) hp=33 obj=Match the power code ctx= note=Power restored hpAmmo=0/60
+PHOTO 08-005-play.png 8.1 t=29.0 RELAY wp=0 hero=(-0.6, 1.0, 57.6) hp=33 obj=Match the power code
+STEP 8.2 t=30.3 PUMP wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Open the blue valve
+PHOTO 08-006-step.png 8.2 t=30.3 PUMP wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Open the blue valve
+PROBE 8.2 t=36.0 PUMP wp=0 hero=(-3.3, 1.0, 38.8) hp=100 obj=Drain the flooded wing ctx= note=Air restored. Sprint past the last pipe. hpAmmo=0/72
+PHOTO 08-007-play.png 8.2 t=36.0 PUMP wp=0 hero=(-3.3, 1.0, 38.8) hp=100 obj=Drain the flooded wing
+STOP 8.2 t=42.7 PUMP wp=0 hero=(2.5, 1.0, 73.4) hp=100 obj=Draining the lab stick=(0.17, 0.99) prompt= notice=Air restored. Sprint past the last pipe.
+PHOTO 08-008-blocked.png 8.2 t=42.7 PUMP wp=0 hero=(2.5, 1.0, 73.4) hp=100 obj=Draining the lab
+PROBE 8.2 t=43.0 PUMP wp=0 hero=(2.5, 1.0, 73.4) hp=100 obj=Draining the lab ctx= note=Air restored. Sprint past the last pipe. hpAmmo=0/72
+PHOTO 08-009-play.png 8.2 t=43.0 PUMP wp=0 hero=(2.5, 1.0, 73.4) hp=100 obj=Draining the lab
+STEP 8.3 t=43.5 WARD wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Free your brother
+PHOTO 08-010-step.png 8.3 t=43.5 WARD wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Free your brother
+PROBE 8.3 t=50.0 WARD wp=0 hero=(0.8, 1.0, 28.6) hp=91 obj=Free your brother ctx= note=Checkpoint   /   WARD hpAmmo=11/60
+PHOTO 08-011-play.png 8.3 t=50.0 WARD wp=0 hero=(0.8, 1.0, 28.6) hp=91 obj=Free your brother
+PROBE 8.3 t=57.0 WARD wp=0 hero=(-0.1, 1.0, 53.1) hp=91 obj=Escape the pulse ctx= note=Sentinel   /   WARD hpAmmo=10/48
+PHOTO 08-012-play.png 8.3 t=57.0 WARD wp=0 hero=(-0.1, 1.0, 53.1) hp=91 obj=Escape the pulse
+PROBE 8.3 t=64.0 WARD wp=0 hero=(-2.0, 1.0, 31.8) hp=91 obj=Disable Sentinel ctx=PICK UP note=Sentinel   /   WARD hpAmmo=0/36
+PHOTO 08-013-play.png 8.3 t=64.0 WARD wp=0 hero=(-2.0, 1.0, 31.8) hp=91 obj=Disable Sentinel
+PROBE 8.3 t=71.0 WARD wp=0 hero=(-1.7, 1.0, 3.4) hp=91 obj=Escape the pulse ctx= note=Sentinel   /   WARD hpAmmo=0/12
+PHOTO 08-014-play.png 8.3 t=71.0 WARD wp=0 hero=(-1.7, 1.0, 3.4) hp=91 obj=Escape the pulse
+PROBE 8.3 t=78.0 WARD wp=0 hero=(1.4, 1.0, 24.6) hp=63 obj=Free your brother ctx= note=Sentinel   /   WARD hpAmmo=1/0
+PHOTO 08-015-play.png 8.3 t=78.0 WARD wp=0 hero=(1.4, 1.0, 24.6) hp=63 obj=Free your brother
+PROBE 8.3 t=85.0 WARD wp=0 hero=(-4.0, 1.0, 69.3) hp=80 obj=Free your brother ctx= note=Sentinel   /   WARD hpAmmo=1/0
+PHOTO 08-016-play.png 8.3 t=85.0 WARD wp=0 hero=(-4.0, 1.0, 69.3) hp=80 obj=Free your brother
+STOP 8.3 t=86.0 WARD wp=0 hero=(-4.1, 1.0, 69.5) hp=80 obj=Cell open stick=(-0.34, 0.94) prompt= notice=Sentinel   /   WARD
+PHOTO 08-017-blocked.png 8.3 t=86.0 WARD wp=0 hero=(-4.1, 1.0, 69.5) hp=80 obj=Cell open
+RESULT 8 Won seconds=86.8 losses=0 refills=0 stalls=2 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.22 overlap=0/2603 max=0.00 npcs=0 
+STEP 9.0 t=0.0 PLAZA wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Civilians safe   0 / 3
+PROBE 9.0 t=1.0 PLAZA wp=0 hero=(-1.9, 1.0, 9.2) hp=100 obj=Civilians safe   0 / 3 ctx= note=MISSION 9  /  CITY UNDER SIEGE hpAmmo=8/72
+PHOTO 09-000-play.png 9.0 t=1.0 PLAZA wp=0 hero=(-1.9, 1.0, 9.2) hp=100 obj=Civilians safe   0 / 3
+PROBE 9.0 t=8.0 PLAZA wp=0 hero=(0.3, 1.0, 23.7) hp=64 obj=Civilians safe   1 / 3 ctx= note=Evacuation route clear. hpAmmo=0/60
+PHOTO 09-001-play.png 9.0 t=8.0 PLAZA wp=0 hero=(0.3, 1.0, 23.7) hp=64 obj=Civilians safe   1 / 3
+PROBE 9.0 t=15.0 PLAZA wp=0 hero=(1.0, 1.0, 38.2) hp=28 obj=Civilians safe   2 / 3 ctx= note=Evacuation route clear. hpAmmo=10/36
+PHOTO 09-002-play.png 9.0 t=15.0 PLAZA wp=0 hero=(1.0, 1.0, 38.2) hp=28 obj=Civilians safe   2 / 3
+STEP 9.1 t=20.0 SKYBRIDGE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Cross the roofs
+PHOTO 09-003-step.png 9.1 t=20.0 SKYBRIDGE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Cross the roofs
+PROBE 9.1 t=22.0 SKYBRIDGE wp=0 hero=(2.1, 1.0, 17.5) hp=100 obj=Clear this rooftop ctx= note=Checkpoint   /   SKYBRIDGE hpAmmo=7/72
+PHOTO 09-004-play.png 9.1 t=22.0 SKYBRIDGE wp=0 hero=(2.1, 1.0, 17.5) hp=100 obj=Clear this rooftop
+STOP 9.1 t=26.1 SKYBRIDGE wp=0 hero=(-4.1, 1.0, 34.4) hp=100 obj=Clear this rooftop stick=(-0.95, 0.32) prompt= notice=Checkpoint   /   SKYBRIDGE
+PHOTO 09-005-blocked.png 9.1 t=26.1 SKYBRIDGE wp=0 hero=(-4.1, 1.0, 34.4) hp=100 obj=Clear this rooftop
+PROBE 9.1 t=29.0 SKYBRIDGE wp=0 hero=(-1.1, 1.0, 53.9) hp=91 obj=Cross the roofs ctx= note=Checkpoint   /   SKYBRIDGE hpAmmo=4/60
+PHOTO 09-006-play.png 9.1 t=29.0 SKYBRIDGE wp=0 hero=(-1.1, 1.0, 53.9) hp=91 obj=Cross the roofs
+STEP 9.2 t=32.5 GARAGE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Stop traffic   0 / 2
+PHOTO 09-007-step.png 9.2 t=32.5 GARAGE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Stop traffic   0 / 2
+PROBE 9.2 t=36.0 GARAGE wp=0 hero=(-3.9, 1.0, 16.3) hp=91 obj=Stop traffic   0 / 2 ctx= note=Checkpoint   /   GARAGE hpAmmo=0/72
+PHOTO 09-008-play.png 9.2 t=36.0 GARAGE wp=0 hero=(-3.9, 1.0, 16.3) hp=91 obj=Stop traffic   0 / 2
+PROBE 9.2 t=43.0 GARAGE wp=0 hero=(2.0, 1.0, 37.6) hp=64 obj=Stop traffic   1 / 2 ctx= note=Traffic diverted ahead. hpAmmo=0/60
+PHOTO 09-009-play.png 9.2 t=43.0 GARAGE wp=0 hero=(2.0, 1.0, 37.6) hp=64 obj=Stop traffic   1 / 2
+PROBE 9.2 t=50.0 GARAGE wp=0 hero=(0.6, 1.0, 55.7) hp=14 obj=Open the hangar road ctx= note=Traffic diverted ahead. hpAmmo=10/36
+PHOTO 09-010-play.png 9.2 t=50.0 GARAGE wp=0 hero=(0.6, 1.0, 55.7) hp=14 obj=Open the hangar road
+STOP 9.2 t=53.1 GARAGE wp=0 hero=(-3.3, 1.0, 69.5) hp=15 obj=Gate opening stick=(-0.27, 0.96) prompt= notice=Traffic diverted ahead.
+PHOTO 09-011-blocked.png 9.2 t=53.1 GARAGE wp=0 hero=(-3.3, 1.0, 69.5) hp=15 obj=Gate opening
+STEP 9.3 t=53.6 HELIPAD wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Face Commander Voss
+PHOTO 09-012-step.png 9.3 t=53.6 HELIPAD wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Face Commander Voss
+PROBE 9.3 t=57.0 HELIPAD wp=0 hero=(0.0, 1.0, 15.8) hp=91 obj=Face Commander Voss ctx= note=Checkpoint   /   HELIPAD hpAmmo=0/72
+PHOTO 09-013-play.png 9.3 t=57.0 HELIPAD wp=0 hero=(0.0, 1.0, 15.8) hp=91 obj=Face Commander Voss
+PROBE 9.3 t=64.0 HELIPAD wp=0 hero=(0.6, 1.0, 39.4) hp=73 obj=Face Commander Voss ctx= note=Checkpoint   /   HELIPAD hpAmmo=0/60
+PHOTO 09-014-play.png 9.3 t=64.0 HELIPAD wp=0 hero=(0.6, 1.0, 39.4) hp=73 obj=Face Commander Voss
+PROBE 9.3 t=71.0 HELIPAD wp=0 hero=(0.2, 1.0, 64.8) hp=71 obj=Move off the mark ctx= note=Commander Voss   /   HELIPAD hpAmmo=0/48
+PHOTO 09-015-play.png 9.3 t=71.0 HELIPAD wp=0 hero=(0.2, 1.0, 64.8) hp=71 obj=Move off the mark
+PROBE 9.3 t=78.0 HELIPAD wp=0 hero=(-0.6, 1.0, 59.0) hp=20 obj=Defeat Commander Voss ctx= note=Commander Voss   /   HELIPAD hpAmmo=0/24
+PHOTO 09-016-play.png 9.3 t=78.0 HELIPAD wp=0 hero=(-0.6, 1.0, 59.0) hp=20 obj=Defeat Commander Voss
+PROBE 9.3 t=85.0 HELIPAD wp=0 hero=(0.2, 1.0, 79.3) hp=37 obj=Pilot has your brother ctx= note=Commander Voss   /   HELIPAD hpAmmo=6/12
+PHOTO 09-017-play.png 9.3 t=85.0 HELIPAD wp=0 hero=(0.2, 1.0, 79.3) hp=37 obj=Pilot has your brother
+STOP 9.3 t=85.5 HELIPAD wp=0 hero=(0.2, 1.0, 79.3) hp=37 obj=Pilot has your brother stick=(-0.07, 1.00) prompt= notice=Commander Voss   /   HELIPAD
+PHOTO 09-018-blocked.png 9.3 t=85.5 HELIPAD wp=0 hero=(0.2, 1.0, 79.3) hp=37 obj=Pilot has your brother
+RESULT 9 Won seconds=87.4 losses=0 refills=0 stalls=3 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.40 overlap=0/2622 max=0.00 npcs=0 
+STEP 10.0 t=0.0 Entry wp=0 hero=(0.0, 1.0, 4.0) hp=100 obj=Secure runway · 18 / 18 hostiles
+PROBE 10.0 t=1.0 Entry wp=0 hero=(1.5, 1.0, 6.6) hp=100 obj=Secure runway · 18 / 18 hostiles ctx= note=MISSION 10  /  WINGS OF FREEDOM hpAmmo=5/0
+PHOTO 10-000-play.png 10.0 t=1.0 Entry wp=0 hero=(1.5, 1.0, 6.6) hp=100 obj=Secure runway · 18 / 18 hostiles
+PROBE 10.0 t=8.0 Entry wp=0 hero=(5.2, 1.0, 7.0) hp=91 obj=Secure runway · 16 / 18 hostiles ctx= note=Ammo replenished hpAmmo=1/36
+PHOTO 10-001-play.png 10.0 t=8.0 Entry wp=0 hero=(5.2, 1.0, 7.0) hp=91 obj=Secure runway · 16 / 18 hostiles
+PROBE 10.0 t=15.0 Entry wp=0 hero=(4.3, 1.0, 7.0) hp=91 obj=Secure runway · 15 / 18 hostiles ctx= note=Ammo replenished hpAmmo=6/12
+PHOTO 10-002-play.png 10.0 t=15.0 Entry wp=0 hero=(4.3, 1.0, 7.0) hp=91 obj=Secure runway · 15 / 18 hostiles
+STEP 10.0 t=20.1 Depot wp=0 hero=(-8.4, 1.0, 7.0) hp=82 obj=Clear the access depot (6)
+PHOTO 10-003-step.png 10.0 t=20.1 Depot wp=0 hero=(-8.4, 1.0, 7.0) hp=82 obj=Clear the access depot (6)
+PROBE 10.0 t=22.0 Depot wp=0 hero=(-0.9, 1.0, 12.2) hp=82 obj=Clear the access depot (6) ctx=PICK UP note=ENTRY CLEAR / Advance to the access depot hpAmmo=4/0
+PHOTO 10-004-play.png 10.0 t=22.0 Depot wp=0 hero=(-0.9, 1.0, 12.2) hp=82 obj=Clear the access depot (6)
+PROBE 10.0 t=29.0 Depot wp=0 hero=(8.7, 1.0, 29.0) hp=82 obj=Clear the access depot (6) ctx=HEAL note=Ammo replenished hpAmmo=0/48
+PHOTO 10-005-play.png 10.0 t=29.0 Depot wp=0 hero=(8.7, 1.0, 29.0) hp=82 obj=Clear the access depot (6)
+PROBE 10.0 t=36.0 Depot wp=0 hero=(10.1, 1.0, 29.0) hp=82 obj=Clear the access depot (3) ctx= note=Ammo replenished hpAmmo=0/24
+PHOTO 10-006-play.png 10.0 t=36.0 Depot wp=0 hero=(10.1, 1.0, 29.0) hp=82 obj=Clear the access depot (3)
+PROBE 10.0 t=43.0 Depot wp=0 hero=(-9.7, 1.0, 45.0) hp=78 obj=Clear the access depot (1) ctx= note=Ammo replenished hpAmmo=12/0
+PHOTO 10-007-play.png 10.0 t=43.0 Depot wp=0 hero=(-9.7, 1.0, 45.0) hp=78 obj=Clear the access depot (1)
+STEP 10.0 t=46.0 Card wp=0 hero=(-8.8, 1.0, 41.9) hp=71 obj=Collect the hangar access card
+PHOTO 10-008-step.png 10.0 t=46.0 Card wp=0 hero=(-8.8, 1.0, 41.9) hp=71 obj=Collect the hangar access card
+STEP 10.1 t=49.6 Hangar wp=4 hero=(3.6, 1.0, 54.6) hp=100 obj=Defeat hangar defenders (6)
+PHOTO 10-009-step.png 10.1 t=49.6 Hangar wp=4 hero=(3.6, 1.0, 54.6) hp=100 obj=Defeat hangar defenders (6)
+PROBE 10.1 t=50.0 Hangar wp=4 hero=(1.0, 1.0, 56.5) hp=100 obj=Defeat hangar defenders (6) ctx= note=CHECKPOINT 1 SAVED hpAmmo=3/0
+PHOTO 10-010-play.png 10.1 t=50.0 Hangar wp=4 hero=(1.0, 1.0, 56.5) hp=100 obj=Defeat hangar defenders (6)
+PROBE 10.1 t=57.0 Hangar wp=4 hero=(1.1, 1.0, 58.0) hp=91 obj=Defeat hangar defenders (5) ctx= note=Ammo replenished hpAmmo=3/36
+PHOTO 10-011-play.png 10.1 t=57.0 Hangar wp=4 hero=(1.1, 1.0, 58.0) hp=91 obj=Defeat hangar defenders (5)
+PROBE 10.1 t=64.0 Hangar wp=4 hero=(-0.1, 1.0, 58.0) hp=91 obj=Defeat hangar defenders (3) ctx=PICK UP note=Ammo replenished hpAmmo=7/12
+PHOTO 10-012-play.png 10.1 t=64.0 Hangar wp=4 hero=(-0.1, 1.0, 58.0) hp=91 obj=Defeat hangar defenders (3)
+PROBE 10.1 t=71.0 Hangar wp=4 hero=(-0.7, 1.0, 58.0) hp=91 obj=Defeat hangar defenders (1) ctx=PICK UP note=Ammo replenished hpAmmo=4/48
+PHOTO 10-013-play.png 10.1 t=71.0 Hangar wp=4 hero=(-0.7, 1.0, 58.0) hp=91 obj=Defeat hangar defenders (1)
+PROBE 10.1 t=78.0 Hangar wp=4 hero=(-2.8, 1.0, 73.7) hp=91 obj=Open the runway gate ctx= note=Ammo replenished hpAmmo=12/25
+PHOTO 10-014-play.png 10.1 t=78.0 Hangar wp=4 hero=(-2.8, 1.0, 73.7) hp=91 obj=Open the runway gate
+STEP 10.1 t=81.3 Board wp=4 hero=(4.0, 1.0, 85.7) hp=91 obj=Board the fighter on the runway
+PHOTO 10-015-step.png 10.1 t=81.3 Board wp=4 hero=(4.0, 1.0, 85.7) hp=91 obj=Board the fighter on the runway
+STEP 10.2 t=84.0 Takeoff wp=0 hero=(0.6, 1.0, 99.2) hp=240 obj=Runway departure · assisted takeoff
+PHOTO 10-016-step.png 10.2 t=84.0 Takeoff wp=0 hero=(0.6, 1.0, 99.2) hp=240 obj=Runway departure · assisted takeoff
+PROBE 10.2 t=85.0 Takeoff wp=0 hero=(0.6, 1.0, 99.2) hp=240 obj=Runway departure · assisted takeoff ctx= note=CHECKPOINT 2 SAVED hpAmmo=12/25 air=(0.00, 1.53, 478.34) active=0
+PHOTO 10-017-play.png 10.2 t=85.0 Takeoff wp=0 hero=(0.6, 1.0, 99.2) hp=240 obj=Runway departure · assisted takeoff
+STEP 10.2 t=90.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=240 obj=Haven airstrip · 6000 m
+PHOTO 10-018-step.png 10.2 t=90.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=240 obj=Haven airstrip · 6000 m
+PROBE 10.2 t=97.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=240 obj=Haven airstrip · 5737 m ctx= note=CONTROL: New contacts approaching ahead. hpAmmo=12/25 air=(27.78, 62.80, 878.15) active=3
+PHOTO 10-019-play.png 10.2 t=97.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=240 obj=Haven airstrip · 5737 m
+PROBE 10.2 t=109.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=235 obj=Haven airstrip · 5289 m ctx= note=CONTROL: New contacts approaching ahead. hpAmmo=12/25 air=(1.22, 76.22, 1326.59) active=2
+PHOTO 10-020-play.png 10.2 t=109.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=235 obj=Haven airstrip · 5289 m
+PROBE 10.2 t=121.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=235 obj=Haven airstrip · 4839 m ctx= note=CONTROL: New contacts approaching ahead. hpAmmo=12/25 air=(14.26, 60.98, 1776.08) active=2
+PHOTO 10-021-play.png 10.2 t=121.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=235 obj=Haven airstrip · 4839 m
+PROBE 10.2 t=133.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=235 obj=Haven airstrip · 4391 m ctx= note=CONTROL: New contacts approaching ahead. hpAmmo=12/25 air=(42.23, 77.57, 2224.37) active=2
+PHOTO 10-022-play.png 10.2 t=133.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=235 obj=Haven airstrip · 4391 m
+PROBE 10.2 t=145.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=235 obj=Radar · fly low or go west ctx= note=CONTROL: New contacts approaching ahead. hpAmmo=12/25 air=(32.64, 27.17, 2672.76) active=2
+PHOTO 10-023-play.png 10.2 t=145.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=235 obj=Radar · fly low or go west
+PROBE 10.2 t=157.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=230 obj=Radar · fly low or go west ctx= note=CONTROL: New contacts approaching ahead. hpAmmo=12/25 air=(3.40, 27.17, 3120.91) active=2
+PHOTO 10-024-play.png 10.2 t=157.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=230 obj=Radar · fly low or go west
+PROBE 10.2 t=169.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=230 obj=Radar · fly low or go west ctx= note=CONTROL: New contacts approaching ahead. hpAmmo=12/25 air=(9.64, 27.17, 3570.67) active=1
+PHOTO 10-025-play.png 10.2 t=169.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=230 obj=Radar · fly low or go west
+STEP 10.3 t=173.4 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=240 obj=Radar · fly low or go west
+PHOTO 10-026-step.png 10.3 t=173.4 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=240 obj=Radar · fly low or go west
+PROBE 10.3 t=181.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=240 obj=Radar · fly low or go west ctx= note=Optional green ring · hull repair + resupply hpAmmo=12/25 air=(39.55, 27.17, 4018.73) active=2
+PHOTO 10-027-play.png 10.3 t=181.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=240 obj=Radar · fly low or go west
+PROBE 10.3 t=193.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=224 obj=Haven airstrip · 2147 m ctx= note=CONTROL: New contacts approaching ahead. hpAmmo=12/25 air=(36.54, 24.65, 4468.55) active=3
+PHOTO 10-028-play.png 10.3 t=193.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=224 obj=Haven airstrip · 2147 m
+PROBE 10.3 t=205.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=208 obj=Defeat ACE · reach Haven ctx= note=ACE SQUADRON INBOUND · defeat the leader to clear Haven hpAmmo=12/25 air=(6.31, 38.67, 4916.57) active=4
+PHOTO 10-029-play.png 10.3 t=205.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=208 obj=Defeat ACE · reach Haven
+PROBE 10.3 t=217.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=148 obj=Defeat ACE · reach Haven ctx= note=ACE SQUADRON INBOUND · defeat the leader to clear Haven hpAmmo=12/25 air=(6.05, 26.76, 5366.40) active=4
+PHOTO 10-030-play.png 10.3 t=217.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=148 obj=Defeat ACE · reach Haven
+PROBE 10.3 t=229.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=73 obj=Haven airstrip · 801 m ctx= note=Optional green ring · hull repair + resupply hpAmmo=12/25 air=(36.27, 36.18, 5814.43) active=2
+PHOTO 10-031-play.png 10.3 t=229.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=73 obj=Haven airstrip · 801 m
+PROBE 10.3 t=241.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=73 obj=Haven airstrip · 351 m ctx= note=CONTROL: New contacts approaching ahead. hpAmmo=12/25 air=(39.73, 29.56, 6264.24) active=0
+PHOTO 10-032-play.png 10.3 t=241.0 Battle wp=0 hero=(0.6, 1.0, 99.2) hp=73 obj=Haven airstrip · 351 m
+STEP 10.3 t=250.4 Approach wp=0 hero=(0.6, 1.0, 99.2) hp=73 obj=Haven · 420 m · MOVE LEFT
+PHOTO 10-033-step.png 10.3 t=250.4 Approach wp=0 hero=(0.6, 1.0, 99.2) hp=73 obj=Haven · 420 m · MOVE LEFT
+PROBE 10.3 t=253.0 Approach wp=0 hero=(0.6, 1.0, 99.2) hp=73 obj=Haven · 354 m · HOLD LINE ctx= note=HAVEN: Airspace clear. Align with the runway and descend. hpAmmo=12/25 air=(0.13, 19.76, 6682.40) active=0
+PHOTO 10-034-play.png 10.3 t=253.0 Approach wp=0 hero=(0.6, 1.0, 99.2) hp=73 obj=Haven · 354 m · HOLD LINE
+STEP 10.3 t=261.7 Landing wp=0 hero=(0.6, 1.0, 99.2) hp=73 obj=Landing assist · touchdown
+PHOTO 10-035-step.png 10.3 t=261.7 Landing wp=0 hero=(0.6, 1.0, 99.2) hp=73 obj=Landing assist · touchdown
+PROBE 10.3 t=265.0 Landing wp=0 hero=(0.6, 1.0, 99.2) hp=73 obj=Landing assist · touchdown ctx= note=HAVEN: Airspace clear. Align with the runway and descend. hpAmmo=12/25 air=(0.00, 5.81, 7020.25) active=0
+PHOTO 10-036-play.png 10.3 t=265.0 Landing wp=0 hero=(0.6, 1.0, 99.2) hp=73 obj=Landing assist · touchdown
+RESULT 10 Won seconds=270.6 losses=0 refills=4 stalls=0 off=0.00 hidden=0.00 longest=0.00 angle=1.24 flips=0 jump=1.40 overlap=0/2520 max=0.00 npcs=0 travel=6001.132 shots=448 missiles=30 waves=13
+FINISH 1-10

@@ -1,0 +1,146 @@
+TOUR 4-6 graphics=Direct3D11 dt=0.03333334
+FIXTURE separate mission setup 4
+STEP 4.0 t=0.0 TRACKS wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Read tracks   0 / 3
+PROBE 4.0 t=1.0 TRACKS wp=0 hero=(2.4, 1.0, 9.0) hp=100 obj=Read tracks   0 / 3 ctx= note=MISSION 4  /  THE LOST JUNGLE hpAmmo=8/72
+PHOTO 04-000-play.png 4.0 t=1.0 TRACKS wp=0 hero=(2.4, 1.0, 9.0) hp=100 obj=Read tracks   0 / 3
+PROBE 4.0 t=8.0 TRACKS wp=0 hero=(-2.0, 1.0, 26.5) hp=91 obj=Read tracks   1 / 3 ctx=PICK UP note=Fresh tracks by the mud. hpAmmo=4/60
+PHOTO 04-001-play.png 4.0 t=8.0 TRACKS wp=0 hero=(-2.0, 1.0, 26.5) hp=91 obj=Read tracks   1 / 3
+STEP 4.1 t=14.2 WINCH wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Release locks   0 / 2
+PHOTO 04-002-step.png 4.1 t=14.2 WINCH wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Release locks   0 / 2
+PROBE 4.1 t=15.0 WINCH wp=0 hero=(-1.5, 1.0, 7.9) hp=100 obj=Release locks   0 / 2 ctx= note=Checkpoint   /   WINCH hpAmmo=9/72
+PHOTO 04-003-play.png 4.1 t=15.0 WINCH wp=0 hero=(-1.5, 1.0, 7.9) hp=100 obj=Release locks   0 / 2
+PROBE 4.1 t=22.0 WINCH wp=0 hero=(-1.3, 1.0, 21.4) hp=91 obj=Release locks   1 / 2 ctx=PICK UP note=First lock open. Find the second. hpAmmo=4/60
+PHOTO 04-004-play.png 4.1 t=22.0 WINCH wp=0 hero=(-1.3, 1.0, 21.4) hp=91 obj=Release locks   1 / 2
+PROBE 4.1 t=29.0 WINCH wp=0 hero=(4.9, 1.0, 49.0) hp=82 obj=Lower the bridge ctx= note=Both locks open. Reach the winch. hpAmmo=8/48
+PHOTO 04-005-play.png 4.1 t=29.0 WINCH wp=0 hero=(4.9, 1.0, 49.0) hp=82 obj=Lower the bridge
+STOP 4.1 t=32.4 WINCH wp=0 hero=(5.0, 1.0, 65.4) hp=82 obj=Lowering bridge stick=(0.01, 1.00) prompt= notice=Both locks open. Reach the winch.
+PHOTO 04-006-blocked.png 4.1 t=32.4 WINCH wp=0 hero=(5.0, 1.0, 65.4) hp=82 obj=Lowering bridge
+STEP 4.2 t=33.0 FALLS wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the bridge
+PHOTO 04-007-step.png 4.2 t=33.0 FALLS wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the bridge
+PROBE 4.2 t=36.0 FALLS wp=0 hero=(0.0, 1.0, 22.4) hp=100 obj=Outrun the flood ctx= note=Checkpoint   /   FALLS hpAmmo=12/72
+PHOTO 04-008-play.png 4.2 t=36.0 FALLS wp=0 hero=(0.0, 1.0, 22.4) hp=100 obj=Outrun the flood
+PROBE 4.2 t=43.0 FALLS wp=0 hero=(-2.5, 1.0, 57.0) hp=100 obj=Climb to the ridge ctx= note=Checkpoint   /   FALLS hpAmmo=1/72
+PHOTO 04-009-play.png 4.2 t=43.0 FALLS wp=0 hero=(-2.5, 1.0, 57.0) hp=100 obj=Climb to the ridge
+STEP 4.3 t=44.1 RIDGE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Find the Hunter
+PHOTO 04-010-step.png 4.3 t=44.1 RIDGE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Find the Hunter
+PROBE 4.3 t=50.0 RIDGE wp=0 hero=(0.0, 1.0, 28.1) hp=100 obj=Find the Hunter ctx= note=Checkpoint   /   RIDGE hpAmmo=0/72
+PHOTO 04-011-play.png 4.3 t=50.0 RIDGE wp=0 hero=(0.0, 1.0, 28.1) hp=100 obj=Find the Hunter
+PROBE 4.3 t=57.0 RIDGE wp=0 hero=(0.4, 1.0, 47.4) hp=82 obj=Find the Hunter ctx= note=Checkpoint   /   RIDGE hpAmmo=2/60
+PHOTO 04-012-play.png 4.3 t=57.0 RIDGE wp=0 hero=(0.4, 1.0, 47.4) hp=82 obj=Find the Hunter
+PROBE 4.3 t=64.0 RIDGE wp=0 hero=(0.2, 1.0, 55.9) hp=48 obj=Leave the gold mark ctx= note=Hunter   /   RIDGE hpAmmo=11/36
+PHOTO 04-013-play.png 4.3 t=64.0 RIDGE wp=0 hero=(0.2, 1.0, 55.9) hp=48 obj=Leave the gold mark
+PROBE 4.3 t=71.0 RIDGE wp=0 hero=(1.7, 1.0, 61.7) hp=14 obj=Search the map case ctx= note=Hunter   /   RIDGE hpAmmo=2/24
+PHOTO 04-014-play.png 4.3 t=71.0 RIDGE wp=0 hero=(1.7, 1.0, 61.7) hp=14 obj=Search the map case
+PHOTO 04-015-motion.png 4.3 t=71.9 RIDGE wp=0 hero=(2.7, 1.0, 67.2) hp=14 obj=Search the map case
+PHOTO 04-016-motion.png 4.3 t=72.0 RIDGE wp=0 hero=(2.9, 1.0, 68.1) hp=14 obj=Search the map case
+PHOTO 04-017-motion.png 4.3 t=72.2 RIDGE wp=0 hero=(3.1, 1.0, 69.3) hp=14 obj=Search the map case
+PHOTO 04-018-motion.png 4.3 t=72.4 RIDGE wp=0 hero=(3.3, 1.0, 70.4) hp=14 obj=Search the map case
+RESULT 4 Won seconds=72.6 losses=0 refills=0 stalls=1 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.44 overlap=0/2158 max=0.00 npcs=0 
+STEP 5.0 t=0.0 CLIFF wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Cross the broken ridge
+PROBE 5.0 t=1.0 CLIFF wp=0 hero=(0.0, 3.1, 11.1) hp=100 obj=Cross the gap ctx= note=MISSION 5  /  EDGE OF DEATH hpAmmo=10/72
+PHOTO 05-000-play.png 5.0 t=1.0 CLIFF wp=0 hero=(0.0, 3.1, 11.1) hp=100 obj=Cross the gap
+PHOTO 05-001-motion.png 5.0 t=1.2 CLIFF wp=0 hero=(0.0, 3.2, 13.2) hp=100 obj=Cross the gap
+PHOTO 05-002-motion.png 5.0 t=1.3 CLIFF wp=0 hero=(0.0, 2.3, 15.3) hp=100 obj=Cross the gap
+PHOTO 05-003-motion.png 5.0 t=1.5 CLIFF wp=0 hero=(-0.2, 1.0, 17.0) hp=100 obj=Clear this ledge
+PHOTO 05-004-motion.png 5.0 t=1.7 CLIFF wp=0 hero=(-1.2, 1.0, 16.6) hp=100 obj=Clear this ledge
+PHOTO 05-005-motion.png 5.0 t=1.9 CLIFF wp=0 hero=(-1.9, 1.0, 16.2) hp=100 obj=Clear this ledge
+PHOTO 05-006-motion.png 5.0 t=2.0 CLIFF wp=0 hero=(-2.0, 1.0, 15.8) hp=100 obj=Clear this ledge
+PHOTO 05-007-motion.png 5.0 t=2.2 CLIFF wp=0 hero=(-2.0, 1.1, 15.8) hp=100 obj=Cross the broken ridge
+PHOTO 05-008-motion.png 5.0 t=2.4 CLIFF wp=0 hero=(-2.0, 1.0, 16.9) hp=100 obj=Cross the broken ridge
+STEP 5.1 t=7.4 PASS wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Find the climber
+PHOTO 05-009-step.png 5.1 t=7.4 PASS wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Find the climber
+PROBE 5.1 t=8.0 PASS wp=0 hero=(-0.5, 1.0, 6.8) hp=100 obj=Find the climber ctx= note=Checkpoint   /   PASS hpAmmo=10/72
+PHOTO 05-010-play.png 5.1 t=8.0 PASS wp=0 hero=(-0.5, 1.0, 6.8) hp=100 obj=Find the climber
+PHOTO 05-011-motion.png 5.1 t=10.3 PASS wp=0 hero=(-1.2, 1.0, 13.0) hp=82 obj=Find the climber
+PHOTO 05-012-motion.png 5.1 t=10.5 PASS wp=0 hero=(-1.4, 1.0, 14.1) hp=82 obj=Find the climber
+PHOTO 05-013-motion.png 5.1 t=10.7 PASS wp=0 hero=(-1.5, 1.0, 15.2) hp=82 obj=Find the climber
+PHOTO 05-014-motion.png 5.1 t=10.8 PASS wp=0 hero=(-1.6, 1.0, 16.3) hp=82 obj=Find the climber
+PROBE 5.1 t=15.0 PASS wp=0 hero=(-2.2, 1.0, 33.0) hp=100 obj=Climb to the saddle ctx= note=Climber safe. Follow the blue flags. hpAmmo=7/60
+PHOTO 05-015-play.png 5.1 t=15.0 PASS wp=0 hero=(-2.2, 1.0, 33.0) hp=100 obj=Climb to the saddle
+STEP 5.2 t=20.6 CABLE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the zipline
+PHOTO 05-016-step.png 5.2 t=20.6 CABLE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the zipline
+PHOTO 05-017-motion.png 5.2 t=21.8 CABLE wp=0 hero=(-1.9, 3.2, 13.2) hp=100 obj=Cross the gap
+PHOTO 05-018-motion.png 5.2 t=22.0 CABLE wp=0 hero=(-2.0, 2.3, 15.3) hp=100 obj=Cross the gap
+PROBE 5.2 t=22.0 CABLE wp=0 hero=(-2.1, 1.7, 16.1) hp=100 obj=Cross the gap ctx= note=Checkpoint   /   CABLE hpAmmo=10/72
+PHOTO 05-019-play.png 5.2 t=22.0 CABLE wp=0 hero=(-2.1, 1.7, 16.1) hp=100 obj=Cross the gap
+PHOTO 05-020-motion.png 5.2 t=22.2 CABLE wp=0 hero=(-1.9, 1.0, 17.0) hp=100 obj=Clear this ledge
+PHOTO 05-021-motion.png 5.2 t=22.4 CABLE wp=0 hero=(-1.9, 1.0, 16.7) hp=100 obj=Clear this ledge
+PHOTO 05-022-motion.png 5.2 t=22.5 CABLE wp=0 hero=(-2.0, 1.0, 16.4) hp=100 obj=Clear this ledge
+PHOTO 05-023-motion.png 5.2 t=22.7 CABLE wp=0 hero=(-2.0, 1.0, 16.0) hp=100 obj=Clear this ledge
+PHOTO 05-024-motion.png 5.2 t=22.9 CABLE wp=0 hero=(-1.8, 1.0, 16.2) hp=100 obj=Reach the zipline
+PROBE 5.2 t=29.0 CABLE wp=0 hero=(-1.1, 1.0, 57.4) hp=100 obj=Reach the zipline ctx= note=Checkpoint   /   CABLE hpAmmo=0/72
+PHOTO 05-025-play.png 5.2 t=29.0 CABLE wp=0 hero=(-1.1, 1.0, 57.4) hp=100 obj=Reach the zipline
+STEP 5.3 t=35.7 STATION wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Outrun the avalanche
+PHOTO 05-026-step.png 5.3 t=35.7 STATION wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Outrun the avalanche
+PROBE 5.3 t=36.0 STATION wp=0 hero=(0.0, 1.0, 4.0) hp=100 obj=Outrun the avalanche ctx= note=Checkpoint   /   STATION hpAmmo=12/72
+PHOTO 05-027-play.png 5.3 t=36.0 STATION wp=0 hero=(0.0, 1.0, 4.0) hp=100 obj=Outrun the avalanche
+PHOTO 05-028-motion.png 5.3 t=37.4 STATION wp=0 hero=(0.0, 1.0, 13.2) hp=100 obj=Duck under the beam
+PHOTO 05-029-motion.png 5.3 t=37.6 STATION wp=0 hero=(0.0, 1.0, 14.3) hp=100 obj=Outrun the avalanche
+PHOTO 05-030-motion.png 5.3 t=37.8 STATION wp=0 hero=(0.0, 1.0, 15.4) hp=100 obj=Outrun the avalanche
+PHOTO 05-031-motion.png 5.3 t=37.9 STATION wp=0 hero=(0.0, 1.0, 16.5) hp=100 obj=Outrun the avalanche
+PROBE 5.3 t=43.0 STATION wp=0 hero=(0.0, 1.0, 53.8) hp=100 obj=Outrun the avalanche ctx= note=Checkpoint   /   STATION hpAmmo=12/72
+PHOTO 05-032-play.png 5.3 t=43.0 STATION wp=0 hero=(0.0, 1.0, 53.8) hp=100 obj=Outrun the avalanche
+RESULT 5 Won seconds=46.1 losses=0 refills=0 stalls=0 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=0.47 overlap=0/1371 max=0.00 npcs=0 
+STEP 6.0 t=0.0 COACH 8 wp=0 hero=(0.0, 1.0, 3.0) hp=100 obj=Find the key carrier
+PROBE 6.0 t=1.0 COACH 8 wp=0 hero=(0.5, 1.0, 9.5) hp=100 obj=Find the key carrier ctx=PICK UP note=MISSION 6  /  MIDNIGHT EXPRESS hpAmmo=8/72
+PHOTO 06-000-play.png 6.0 t=1.0 COACH 8 wp=0 hero=(0.5, 1.0, 9.5) hp=100 obj=Find the key carrier
+PROBE 6.0 t=8.0 COACH 8 wp=0 hero=(0.0, 1.0, 36.9) hp=91 obj=Unlock the blue hatch ctx=PICK UP note=Keycard found. Reach the blue hatch. hpAmmo=2/60
+PHOTO 06-001-play.png 6.0 t=8.0 COACH 8 wp=0 hero=(0.0, 1.0, 36.9) hp=91 obj=Unlock the blue hatch
+STEP 6.1 t=10.2 SLEEPER wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Passengers safe   0 / 3
+PHOTO 06-002-step.png 6.1 t=10.2 SLEEPER wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Passengers safe   0 / 3
+PROBE 6.1 t=15.0 SLEEPER wp=0 hero=(1.0, 1.0, 26.1) hp=100 obj=Passengers safe   1 / 3 ctx= note=Checkpoint   /   SLEEPER hpAmmo=0/72
+PHOTO 06-003-play.png 6.1 t=15.0 SLEEPER wp=0 hero=(1.0, 1.0, 26.1) hp=100 obj=Passengers safe   1 / 3
+PROBE 6.1 t=22.0 SLEEPER wp=0 hero=(-0.7, 1.0, 46.8) hp=73 obj=Seal the rear coach ctx= note=Everyone is aboard. Seal the coach. hpAmmo=5/48
+PHOTO 06-004-play.png 6.1 t=22.0 SLEEPER wp=0 hero=(-0.7, 1.0, 46.8) hp=73 obj=Seal the rear coach
+STEP 6.2 t=23.4 COUPLING wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Release locks   0 / 2
+PHOTO 06-005-step.png 6.2 t=23.4 COUPLING wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Release locks   0 / 2
+PROBE 6.2 t=29.0 COUPLING wp=0 hero=(0.4, 1.0, 33.2) hp=100 obj=Release locks   1 / 2 ctx= note=Checkpoint   /   COUPLING hpAmmo=0/72
+PHOTO 06-006-play.png 6.2 t=29.0 COUPLING wp=0 hero=(0.4, 1.0, 33.2) hp=100 obj=Release locks   1 / 2
+PHOTO 06-007-motion.png 6.2 t=34.8 COUPLING wp=0 hero=(-0.6, 1.0, 57.4) hp=74 obj=Rear cars released
+SHIFT 6.2 t=34.9 COUPLING wp=0 hero=(-0.6, 1.0, 57.4) hp=74 obj=Rear cars released dist=4.078309
+SHIFT 6.2 t=34.9 COUPLING wp=0 hero=(-0.6, 1.0, 57.4) hp=74 obj=Rear cars released dist=4.343997
+SHIFT 6.2 t=34.9 COUPLING wp=0 hero=(-0.6, 1.0, 57.4) hp=74 obj=Rear cars released dist=3.201218
+SHIFT 6.2 t=35.0 COUPLING wp=0 hero=(-0.6, 1.0, 57.4) hp=74 obj=Rear cars released dist=2.542288
+PHOTO 06-008-motion.png 6.2 t=35.0 COUPLING wp=0 hero=(-0.6, 1.0, 57.4) hp=74 obj=Rear cars released
+PHOTO 06-009-motion.png 6.2 t=35.2 COUPLING wp=0 hero=(-0.6, 1.0, 57.4) hp=74 obj=Rear cars released
+PHOTO 06-010-motion.png 6.2 t=35.3 COUPLING wp=0 hero=(-0.6, 1.0, 57.4) hp=74 obj=Rear cars released
+PHOTO 06-011-motion.png 6.2 t=35.5 COUPLING wp=0 hero=(-0.6, 1.0, 57.4) hp=74 obj=Rear cars released
+PHOTO 06-012-motion.png 6.2 t=35.7 COUPLING wp=0 hero=(-0.6, 1.0, 57.4) hp=74 obj=Rear cars released
+STOP 6.2 t=35.7 COUPLING wp=0 hero=(-0.6, 1.0, 57.4) hp=74 obj=Rear cars released stick=(-0.16, 0.99) prompt=PICK UP notice=Both locks free. Reach the coupler.
+PHOTO 06-013-blocked.png 6.2 t=35.7 COUPLING wp=0 hero=(-0.6, 1.0, 57.4) hp=74 obj=Rear cars released
+PHOTO 06-014-motion.png 6.2 t=35.8 COUPLING wp=0 hero=(-0.6, 1.0, 57.4) hp=74 obj=Rear cars released
+PHOTO 06-015-motion.png 6.2 t=36.0 COUPLING wp=0 hero=(-0.6, 1.0, 57.4) hp=74 obj=Rear cars released
+PROBE 6.2 t=36.0 COUPLING wp=0 hero=(-0.6, 1.0, 57.4) hp=74 obj=Rear cars released ctx=PICK UP note=Both locks free. Reach the coupler. hpAmmo=0/60
+PHOTO 06-016-play.png 6.2 t=36.0 COUPLING wp=0 hero=(-0.6, 1.0, 57.4) hp=74 obj=Rear cars released
+PHOTO 06-017-motion.png 6.2 t=36.2 COUPLING wp=0 hero=(-0.6, 1.0, 57.4) hp=74 obj=Rear cars released
+PHOTO 06-018-motion.png 6.2 t=36.3 COUPLING wp=0 hero=(-0.6, 1.0, 57.4) hp=74 obj=Rear cars released
+STEP 6.3 t=36.5 ENGINE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the engine
+PHOTO 06-019-step.png 6.3 t=36.5 ENGINE wp=0 hero=(0.0, 1.1, 3.0) hp=100 obj=Reach the engine
+PROBE 6.3 t=43.0 ENGINE wp=0 hero=(0.0, 1.0, 40.6) hp=100 obj=Reach the engine ctx=PICK UP note=Checkpoint   /   ENGINE hpAmmo=0/72
+PHOTO 06-020-play.png 6.3 t=43.0 ENGINE wp=0 hero=(0.0, 1.0, 40.6) hp=100 obj=Reach the engine
+PROBE 6.3 t=50.0 ENGINE wp=0 hero=(-1.8, 1.0, 54.2) hp=91 obj=Conductor exposed ctx= note=Conductor   /   ENGINE hpAmmo=9/48
+PHOTO 06-021-play.png 6.3 t=50.0 ENGINE wp=0 hero=(-1.8, 1.0, 54.2) hp=91 obj=Conductor exposed
+PROBE 6.3 t=57.0 ENGINE wp=0 hero=(-3.0, 1.0, 34.9) hp=63 obj=Leave the ring ctx= note=Conductor   /   ENGINE hpAmmo=0/36
+PHOTO 06-022-play.png 6.3 t=57.0 ENGINE wp=0 hero=(-3.0, 1.0, 34.9) hp=63 obj=Leave the ring
+PHOTO 06-023-motion.png 6.3 t=63.7 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express
+SHIFT 6.3 t=63.7 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express dist=3.30959
+SHIFT 6.3 t=63.8 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express dist=2.784451
+PHOTO 06-024-motion.png 6.3 t=63.9 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express
+PROBE 6.3 t=64.0 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express ctx= note=Conductor   /   ENGINE hpAmmo=2/24
+PHOTO 06-025-play.png 6.3 t=64.0 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express
+PHOTO 06-026-motion.png 6.3 t=64.0 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express
+PHOTO 06-027-motion.png 6.3 t=64.2 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express
+PHOTO 06-028-motion.png 6.3 t=64.4 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express
+PHOTO 06-029-motion.png 6.3 t=64.6 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express
+STOP 6.3 t=64.6 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express stick=(0.00, 1.00) prompt= notice=Conductor   /   ENGINE
+PHOTO 06-030-blocked.png 6.3 t=64.6 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express
+PHOTO 06-031-motion.png 6.3 t=64.7 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express
+PHOTO 06-032-motion.png 6.3 t=64.9 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express
+PHOTO 06-033-motion.png 6.3 t=65.1 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express
+PHOTO 06-034-motion.png 6.3 t=65.3 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express
+PHOTO 06-035-motion.png 6.3 t=65.4 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express
+PHOTO 06-036-motion.png 6.3 t=65.6 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express
+PHOTO 06-037-motion.png 6.3 t=65.8 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express
+PHOTO 06-038-motion.png 6.3 t=66.0 ENGINE wp=0 hero=(0.0, 1.0, 63.4) hp=76 obj=Stopping the express
+RESULT 6 Won seconds=66.1 losses=0 refills=0 stalls=2 off=0.00 hidden=0.00 longest=0.00 angle=0.00 flips=0 jump=4.34 overlap=0/1974 max=0.00 npcs=0 
+FINISH 4-6

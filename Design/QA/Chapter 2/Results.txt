@@ -1,0 +1,27 @@
+BREAKOUT  /  CHAPTER 2  /  THE HIDDEN WAR
+Windows x64 development player. Unity 6000.6.11f1.
+Campaign test with simulated input and 30 steps per simulated second.
+The driver retried M18 after a collision in the Hall of Echoes.
+
+Build
+DHAKA_ACTION_BUILD_PASSED
+
+Continuous run
+EC PASSED 11 ticks=3233 losses=0 checks=11
+EC PASSED 12 ticks=2778 losses=0 checks=20
+EC PASSED 13 ticks=3632 losses=0 checks=29
+EC PASSED 14 ticks=3019 losses=0 checks=38
+EC PASSED 15 ticks=3207 losses=0 checks=47
+EC PASSED 16 ticks=4519 losses=0 checks=56
+EC PASSED 17 ticks=4395 losses=0 checks=65
+EC LOST 0 Stay wide of the arms Read the chimes. Match three bars, then one, then two.
+EC PASSED 18 ticks=3711 losses=1 checks=75
+EC PASSED 19 ticks=4221 losses=0 checks=84
+EC PASSED 20 ticks=7558 losses=0 checks=95
+EC CAMPAIGN PASSED checks=105
+
+Focused checks
+TEN_PASSED checks=355
+MOBILE_CONTROL_PASSED checks=47
+EC MAP PASSED
+EC RESTORE PASSED checks=58

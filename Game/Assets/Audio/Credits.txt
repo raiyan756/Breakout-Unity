@@ -1,0 +1,16 @@
+﻿Dhaka Morning — original instrumental loop
+Created for A Day in Dhaka, 30 November 2026.
+
+A 60-second loop with newly composed pentatonic phrases, synthesized
+flute-like melody, plucked-string accompaniment and soft percussion.
+Generated directly as PCM audio. No sampled recordings or existing songs
+were used. Intended as Bengali folk-inspired background ambience.
+
+Font
+Hind Siliguri Regular by the contributors credited in ../Fonts/OFL.txt.
+Source https://github.com/google/fonts/tree/main/ofl/hindsiliguri
+Distributed with its SIL Open Font License.
+
+Bangla shaping
+The UI uses Unity 6.6 UI Toolkit's text shaping with the bundled font.
+https://docs.unity.com/en-us/engine/6000.6/manual/uitoolkits/uielements/uie-work-with-text/uie-get-started-with-text
